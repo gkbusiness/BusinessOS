@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BusinessOS — a unified workspace for digital business operations.">
+  <meta name="theme-color" content="#0b1020">
+  <title>BusinessOS — Business, in one workspace</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="BusinessOS home">
+      <span class="brand-mark">B</span><span>Business<span class="brand-muted">OS</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#platform" data-i18n="navPlatform">Platform</a>
+      <a href="#modules" data-i18n="navModules">Modules</a>
+      <a href="#roadmap" data-i18n="navRoadmap">Roadmap</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">◐</button>
+      <button class="language-button" id="languageToggle">हिंदी</button>
+      <button class="menu-button" id="menuToggle" aria-label="Open navigation">☰</button>
+      <a class="button button-small button-primary" href="#modules" data-i18n="explore">Explore platform</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="platform">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">THE BUSINESS OPERATING SYSTEM</span></div>
+        <h1 data-i18n="heroTitle">One connected workspace.<br><span>More control over business.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">A unified platform concept for websites, customers, projects, growth, intelligence and day-to-day operations.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#modules" data-i18n="exploreModules">Explore modules <span>↗</span></a>
+          <a class="button button-quiet" href="docs/MASTER-BLUEPRINT.md" data-i18n="readBlueprint">Read master blueprint</a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span><span data-i18n="prototypeNote">Foundation preview · Planned features are clearly labelled</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative BusinessOS dashboard preview">
+        <div class="window">
+          <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>BusinessOS / Overview</span><span class="window-pill">Preview</span></div>
+          <div class="mock-content">
+            <div class="mock-heading"><div><small>WORKSPACE OVERVIEW</small><h3>Your business, connected.</h3></div><div class="avatar">BO</div></div>
+            <div class="metric-grid">
+              <div class="metric"><small>Projects</small><b>—</b><span>Connect a backend to load data</span></div>
+              <div class="metric"><small>Customer requests</small><b>—</b><span>Live data not connected</span></div>
+              <div class="metric"><small>Growth activity</small><b>—</b><span>Analytics not connected</span></div>
+            </div>
+            <div class="mock-lower">
+              <div class="mock-panel"><div class="panel-title">Workspace activity <span>Illustrative</span></div><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="mock-panel"><div class="panel-title">Next steps</div><p>Define requirements</p><p>Configure workspace</p><p>Connect secure services</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-chip chip-one">✦ Modular platform</div><div class="floating-chip chip-two">◎ Hindi + English</div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><span>BUILT AROUND</span><b>Clarity</b><b>Security</b><b>Adaptability</b><b>Useful automation</b><b>Human control</b></section>
+
+    <section class="section" id="modules">
+      <div class="section-heading"><div><div class="eyebrow">THE ECOSYSTEM</div><h2 data-i18n="modulesTitle">A connected set of business modules</h2></div><p data-i18n="modulesDescription">This directory records the intended scope. Cards marked Planned are specifications, not working software.</p></div>
+      <div class="module-grid" id="moduleGrid"></div>
+    </section>
+
+    <section class="section roadmap-section" id="roadmap">
+      <div class="section-heading"><div><div class="eyebrow">BUILD WITH GOVERNANCE</div><h2 data-i18n="roadmapTitle">From foundation to reliable platform</h2></div><p data-i18n="roadmapDescription">Build in dependency order. Security and quality are part of the product, not last-minute add-ons.</p></div>
+      <div class="roadmap">
+        <article><span>01</span><h3>Foundation</h3><p>Design system, bilingual shell, requirements registry, repository discipline.</p><small>Current starter</small></article>
+        <article><span>02</span><h3>Identity & data</h3><p>Secure auth, roles, tenant boundaries, database schema, audit trail.</p><small>Next engineering phase</small></article>
+        <article><span>03</span><h3>Core workflows</h3><p>Customer portal, projects, CRM, requests, files, support and billing foundations.</p><small>Planned</small></article>
+        <article><span>04</span><h3>Intelligence & scale</h3><p>AI gateway, knowledge retrieval, automation, integrations, analytics and quality gates.</p><small>Planned</small></article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="eyebrow">BUSINESSOS QUALITY PROMISE</div>
+      <h2>Every screen should earn its place.</h2>
+      <p>Professional design, honest status labels, accessible interactions and tested functionality before release.</p>
+      <a class="button button-primary" href="docs/MASTER-BLUEPRINT.md">Open the complete specification ↗</a>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">B</span><span>Business<span class="brand-muted">OS</span></span></a><span>© <span id="year"></span> BusinessOS · Foundation preview</span><a href="docs/SECURITY-AND-PRIVACY.md">Security & privacy</a></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
