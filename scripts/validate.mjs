@@ -14,7 +14,7 @@ const htmlFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".html" &
 const cssFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".css");
 const jsFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".js");
 
-for (const path of ["index.html", "styles.css", "app.js", "public-pages.css", "public-pages.js", "supabase/schema.sql", "auth.html", "auth.js", "supabase-config.js", "supabase/migrations/202612210001_auth_tenant_integrity.sql", "AUTHENTICATION-SETUP-HI.md"]) {
+for (const path of ["index.html", "styles.css", "app.js", "public-pages.css", "public-pages.js", "supabase/schema.sql", "auth.html", "auth.js", "supabase-config.js", "supabase/migrations/202612210001_auth_tenant_integrity.sql", "AUTHENTICATION-SETUP-HI.md", "admin.html", "admin.css", "admin.js", "supabase/migrations/202612210002_admin_control_center.sql", "supabase/functions/admin-invite/index.ts", "supabase/functions/admin-update-member/index.ts", "ADMIN-CONTROL-SETUP-HI.md"]) {
   if (!existsSync(join(root, path))) fail(`Required file is missing: ${path}`);
 }
 const sqlFiles = ["supabase/schema.sql", "supabase/migrations/202612210001_auth_tenant_integrity.sql"];
@@ -69,6 +69,14 @@ for (const file of htmlFiles.filter((p) => p !== "index.html" && p !== "auth.htm
 }
 const authPage = read("auth.html");
 if (!authPage.includes('type="module" src="auth.js"')) fail("Authentication page is not wired to auth.js");
+const adminPage = read("admin.html");
+if (!adminPage.includes('type="module" src="admin.js"') || !adminPage.includes('href="admin.css"')) fail("Admin Control Center assets are not wired");
+if (!read("workspace.html").includes('href="admin.html"') || !read("workspace.js").includes('workspace-admin-link')) fail("Workspace admin entry point is missing");
+for (const file of ["supabase/functions/admin-invite/index.ts", "supabase/functions/admin-update-member/index.ts"]) {
+  const source = read(file);
+  if (!source.includes("SUPABASE_SERVICE_ROLE_KEY") || !source.includes("auth.getUser") || !source.includes("memberships")) fail("Admin Edge Function is missing required server-side authorization: " + file);
+  if (source.includes("sb_secret_")) fail("A secret key literal must never be committed: " + file);
+}
 if (!read("auth.js").includes("signInWithPassword") || !read("auth.js").includes("signUp") || !read("auth.js").includes("resetPasswordForEmail") || !read("auth.js").includes("onAuthStateChange")) fail("Authentication flows are incomplete");
 const publicConfig = read("supabase-config.js");
 if (!publicConfig.includes("export const SUPABASE_URL =") || !publicConfig.includes("export const SUPABASE_ANON_KEY =")) fail("Supabase public config exports are missing");
