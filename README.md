@@ -28,7 +28,7 @@ GitHub Pages → Settings → Pages → Deploy from a branch → `main` → `/(r
 
 ## Status and requirements
 
-Read `FEATURE-STATUS.md` and `REMAINING-IMPLEMENTATION-REGISTER.md` before calling any module complete. The register lists implementation status, remaining acceptance evidence and external prerequisites.
+Use `PAGE-REGISTRY.md` as the authoritative 561-page identity/route list and `PAGE-IMPLEMENTATION-TRACKER.md` for per-page evidence. Read `FEATURE-STATUS.md` and `REMAINING-IMPLEMENTATION-REGISTER.md` before calling any module complete. The register lists implementation status, remaining acceptance evidence and external prerequisites.
 
 ## Non-negotiable engineering rules
 
