@@ -21,7 +21,7 @@ const sqlFiles = ["supabase/schema.sql", "supabase/migrations/202612210001_auth_
 for (const file of sqlFiles) {
   const sql = read(file);
   if ((sql.match(/\$\$/g) || []).length % 2 !== 0) fail(`SQL dollar-quoted function body is not closed: ${file}`);
-  if (/\\bas\\s+\\$(?:\\s|begin)|\\n\\$(?:;|\\s)/i.test(sql)) fail(`Invalid single-dollar function delimiter: ${file}`);
+  if (/\bas\s+\$(?:\s|begin)|\n\$(?:;|\s)/i.test(sql)) fail(`Invalid single-dollar function delimiter: \${file}`);
 }
 
 for (const file of cssFiles) {
