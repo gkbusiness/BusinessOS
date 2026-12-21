@@ -1,39 +1,18 @@
-# BusinessOS — GitHub-ready foundation
+# BusinessOS
 
-> **Project status: Foundation / prototype.** This repository is a clean starting point for the BusinessOS platform. It is not yet a complete production SaaS, and the UI must not be represented as proof that every planned feature is functional.
+A connected business operating system and digital business platform. India-first, mobile-first and designed for international expansion.
 
-## Included
-- Responsive, bilingual (Hindi/English) BusinessOS public dashboard shell.
-- Top navigation; no permanent left sidebar.
-- Light/dark theme toggle.
-- Feature directory with planned/blueprint status labels.
-- Master blueprint and requirements register covering the discussed ecosystem.
-- Architecture, security, privacy, release, and implementation documentation.
+> **Current status: public website foundation / early development.** This is not yet a complete production SaaS. Admin, customer, staff, CRM, billing, AI, Website Studio and automation capabilities remain planned until individually implemented and tested.
 
-## Not yet implemented
-Real authentication, database persistence, tenant isolation, payments, CRM workflows, website publishing, AI inference, integrations, automation execution, analytics ingestion, backups, and production security. These require backend services and testing.
+## Public website
+Root-level index.html, styles.css and app.js form a static, human-authored website. No AI website generator or build step is used. Includes responsive top navigation, mobile bottom navigation, local light/dark preference, FAQ disclosures and restrained scroll reveals. Workspace artwork is illustrative, not live business data.
 
-## Run locally
-Open `index.html` in a browser, or use GitHub Pages after uploading the repository.
+## GitHub Pages deployment
+Repository Settings → Pages → Deploy from a branch → choose main and /(root) → Save. Wait for deployment and test on mobile and desktop. GitHub Pages serves static frontend only; it cannot host the database, authentication server, AI inference or privileged backend actions.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `businessos`.
-2. Upload the contents of this folder (not the ZIP itself).
-3. In **Settings → Pages**, choose **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then save.
-5. Wait for GitHub Pages to publish the site.
+## Repository rules
+Preserve requirements and docs; no silent feature removal. No permanent sidebar. Root-level files preferred; do not weaken security to force flat structure. Never commit secrets. No fake testimonials, customer logos, usage metrics, payment confirmations or live integrations. Label demo data and planned features.
 
-## Important deployment warning
-GitHub Pages hosts static frontend files only. Never put API keys, passwords, database credentials, private customer data, or secret configuration in this repository. A production backend must be deployed separately.
+Read MASTER-BLUEPRINT.md, BUILD-PLAN.md, ARCHITECTURE.md, DESIGN-SYSTEM.md, BACKEND-IMPLEMENTATION.md, SECURITY-AND-PRIVACY.md and REQUIREMENTS-REGISTER.md before extending the product.
 
-## Project rules
-- Product name: **BusinessOS**.
-- No permanent left sidebar.
-- Hindi + English across the whole platform.
-- Free/open-source-first; no paid external API dependency as a design goal.
-- Do not invent testimonials, customers, revenue, metrics, or completed features.
-- Mark features as Planned, Designed, In Development, Functional, Tested, Approved, Released, or Deprecated.
-- Human approval for sensitive actions.
-- No production release without security, accessibility, responsive, functional, and human review.
-
-See `docs/` for the master specification.
+Open index.html in a modern browser for local preview. Google Fonts are optional; system fallbacks are provided.
