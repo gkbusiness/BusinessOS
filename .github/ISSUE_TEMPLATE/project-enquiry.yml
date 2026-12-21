@@ -1,0 +1,29 @@
+name: Project enquiry
+description: Ask about a future BusinessOS project or partnership.
+title: "[Project enquiry]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form creates a **public GitHub issue**. Do not include passwords, payment details, private customer information, government IDs or confidential business documents.
+  - type: input
+    id: topic
+    attributes:
+      label: What would you like to discuss?
+      placeholder: Website project, partnership, product question
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Brief summary
+      description: Share only information you are comfortable making public.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand this submission is publicly visible on GitHub.
+          required: true

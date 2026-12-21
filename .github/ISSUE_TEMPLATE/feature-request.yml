@@ -1,0 +1,20 @@
+name: Product feedback
+description: Suggest an improvement for the BusinessOS public website or roadmap.
+title: "[Product feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form creates a public issue. Do not post confidential business information or personal contact details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should be solved?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would a helpful solution look like?
+    validations:
+      required: true

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4faf5">
+<meta name="robots" content="noindex,nofollow">
+<title>Workspace · BusinessOS</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="workspace.css">\n<script src="public-pages.js" defer></script>
+<script>
+try{if(localStorage.getItem("businessos-theme")==="dark")document.documentElement.classList.add("dark-theme")}catch(e){}
+</script>
+</head>
+<body class="workspace-body">
+<header class="workspace-header">
+<a class="brand" href="index.html"><span class="mark">B</span> BusinessOS</a>
+<div class="workspace-header-actions">
+<a id="workspace-admin-link" class="workspace-back" href="admin.html" hidden>Admin Control Center</a><a class="workspace-back" href="index.html">Public website</a>
+<button id="workspace-signout" class="workspace-signout" type="button">Sign out</button>
+</div>
+</header>
+<main class="workspace-main">
+<section class="workspace-welcome">
+<div><span class="eyebrow">BUSINESSOS WORKSPACE</span><h1 id="workspace-title">Your workspace</h1><p id="workspace-subtitle">Your business records, organized in one place.</p></div>
+<label class="workspace-picker-label" for="workspace-picker">Workspace<select id="workspace-picker" disabled><option>Loading…</option></select></label>
+</section>
+<div id="workspace-message" class="workspace-message" role="status" aria-live="polite"></div>
+<section id="workspace-loading" class="workspace-panel"><p>Checking your secure session…</p></section>
+<section id="workspace-no-membership" class="workspace-panel" hidden>
+<h2>Create your first workspace</h2>
+<p>A workspace belongs to your account. The account that creates it becomes its initial Owner. No extra administrator rights are granted to other users.</p>
+<form id="create-workspace-form" class="workspace-form">
+<label>Workspace name<input name="name" minlength="2" maxlength="120" required placeholder="My Business"></label>
+<button class="workspace-primary" type="submit">Create workspace</button>
+</form>
+</section>
+<section id="workspace-content" hidden>
+<div class="workspace-stats" id="workspace-stats" aria-live="polite"></div>
+<div class="workspace-layout">
+<aside class="workspace-nav" aria-label="Workspace modules">
+<button type="button" data-table="leads" class="active" aria-current="page">Leads</button>
+<button type="button" data-table="customers">Customers</button>
+<button type="button" data-table="projects">Projects</button>
+<button type="button" data-table="tasks">Tasks</button>
+</aside>
+<section class="workspace-panel workspace-records">
+<div class="workspace-records-head"><div><span class="eyebrow">WORKSPACE DATA</span><h2 id="records-title">Leads</h2><p id="records-description">Manage enquiries and sales opportunities.</p></div><span id="workspace-role" class="workspace-role"></span></div>
+<form id="record-form" class="workspace-form record-form"></form>
+<div class="workspace-table-wrap"><table class="workspace-table"><thead id="records-head"></thead><tbody id="records-body"><tr><td>Loading records…</td></tr></tbody></table></div>
+<p class="workspace-footnote">Records shown here are fetched from Supabase and filtered by database Row Level Security. No sample business data is inserted.</p>
+</section>
+</div>
+</section>
+<footer class="workspace-footer">BusinessOS · Secure workspace foundation · <a href="AUTHENTICATION-SETUP-HI.md">Setup guide</a></footer>
+</main>
+<script type="module" src="workspace.js"></script>
+</body>
+</html>
