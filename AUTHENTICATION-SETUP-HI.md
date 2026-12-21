@@ -2,7 +2,7 @@
 
 ## वर्तमान स्थिति
 
-Authentication code branch par taiyar hai, lekin **abhi live/connected nahi hai**. Repository mein Supabase URL aur publishable key jaanbujhkar blank hain. Jab tak aap apna Supabase project configure nahi karte, form koi account request network par send nahi karega.
+Authentication code branch par taiyar hai, lekin **abhi live/connected nahi hai**. Public signup legal review aur server-verified consent capture tak default roop se band hai. Repository mein Supabase URL aur publishable key jaanbujhkar blank hain. Jab tak aap apna Supabase project configure nahi karte, form koi account request network par send nahi karega.
 
 ## 1. Supabase project
 
@@ -31,7 +31,7 @@ Authentication → URL Configuration:
   - `https://gkbusiness.github.io/BusinessOS/auth.html?mode=recovery`
 - Local testing ke liye apne local server ka exact URL add karein, jaise `http://localhost:5500/auth.html` aur `http://localhost:5500/auth.html?mode=recovery`.
 
-Email confirmation enabled rakhein. Production ke liye Supabase Auth email delivery/SMTP limits aur sender domain verify karein. Default test email delivery ko production-grade email service na samjhein.
+Email confirmation enabled rakhein. Supabase Auth CAPTCHA/bot protection aur rate limits configure karein. Production ke liye SMTP/email delivery limits aur sender domain verify karein. Default test email delivery ko production-grade email service na samjhein.
 
 ## 4. Public client config
 
@@ -61,4 +61,4 @@ Yeh dono browser mein visible hote hain. Inka safe hona RLS aur database policie
 
 Sign-in does not automatically grant Admin, Owner or Super Admin access. New users have no tenant until a secure workspace onboarding flow is implemented. Admin dashboard, staff/customer portals, invitations, role assignment, MFA policy, private enquiry intake and production monitoring are not yet implemented.
 
-The account page explicitly does not redirect to a fake dashboard. Supabase project configuration and live end-to-end verification are required before marking Authentication as Functional or Tested.
+Public registration is intentionally disabled in `supabase-config.js` until approved legal terms and server-verified consent capture exist. Do not switch `ALLOW_PUBLIC_SIGNUP` to true before those controls are implemented and reviewed.\n\nThe account page explicitly does not redirect to a fake dashboard. Supabase project configuration and live end-to-end verification are required before marking Authentication as Functional or Tested.
