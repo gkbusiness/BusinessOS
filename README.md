@@ -13,6 +13,6 @@ Repository Settings → Pages → Deploy from a branch → choose main and /(roo
 ## Repository rules
 Preserve requirements and docs; no silent feature removal. No permanent sidebar. Root-level files preferred; do not weaken security to force flat structure. Never commit secrets. No fake testimonials, customer logos, usage metrics, payment confirmations or live integrations. Label demo data and planned features.
 
-Read MASTER-BLUEPRINT.md, BUILD-PLAN.md, ARCHITECTURE.md, DESIGN-SYSTEM.md, BACKEND-IMPLEMENTATION.md, SECURITY-AND-PRIVACY.md and REQUIREMENTS-REGISTER.md before extending the product.
+Read MASTER-BLUEPRINT.md, BUILD-PLAN.md, ARCHITECTURE.md, DESIGN-SYSTEM.md, BACKEND-IMPLEMENTATION.md, SECURITY-AND-PRIVACY.md, REQUIREMENTS-REGISTER.md and SUPABASE-SETUP-HI.md before extending the product. The initial Supabase schema is in `supabase/schema.sql`; it must be applied and tested in a fresh Supabase project before any backend feature is considered live.
 
 Open index.html in a modern browser for local preview. Google Fonts are optional; system fallbacks are provided.
