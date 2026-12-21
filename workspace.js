@@ -125,7 +125,7 @@ async function loadModule() {
     if(active)button.setAttribute("aria-current","page");else button.removeAttribute("aria-current");
   });
   renderForm();
-  tableBody.replaceChildren(element("tr")).firstChild.append(element("td","Loading records…"));
+  const loadingRow=element("tr");loadingRow.append(element("td","Loading records…"));tableBody.replaceChildren(loadingRow);
   try {
     if(activeModule==="tasks") {
       const {data:projects,error:projectError}=await supabase.from("projects").select("id,name").eq("tenant_id",activeTenant).order("created_at",{ascending:false});
