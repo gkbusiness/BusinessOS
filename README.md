@@ -1,29 +1,41 @@
 # BusinessOS
 
-A connected business operating system and digital business platform. India-first, mobile-first and designed for international expansion.
+A connected business operating system and digital business platform. India-first, mobile-first, Hindi/English and designed for progressive international expansion.
 
-> **Current status: early development.** The public website foundation is implemented on the development branch. BusinessOS is not yet a complete production SaaS. Admin, customer, staff, CRM, billing, AI, Website Studio and automation capabilities remain planned until individually implemented and tested.
+> **Current status: early development, not a production SaaS.** The public website and early Auth/workspace/tenant-admin source are in the repository. Most enterprise modules remain planned or in development. Code presence is not live deployment.
 
-## Public website — Point 1
+## Public website
 
-The static public website includes Home, About, Platform, Solutions, Industries, Experience Center concept, Portfolio status, Pricing status, FAQ, Help Center, Journal, Contact, legal-document drafts and bilingual Hindi/English page support. It includes responsive desktop/mobile navigation, local light/dark theme, reduced-motion-aware reveal effects, basic SEO metadata, JSON-LD, sitemap, robots and a 404 page.
+The public site includes Home, About, Platform, Solutions, Industries, FAQ, Help Center, Journal, Contact, policy drafts, SEO metadata, sitemap, robots and 404. Dedicated About and FAQ pages are `about.html` and `faq.html`. Desktop/mobile navigation and footer link to About, FAQ and Admin Control Center.
 
-Public enquiry, bug and product-feedback forms create GitHub issues. **These submissions are public, not private. Do not submit passwords, personal IDs, payment details or confidential customer information.** No private contact inbox or CRM integration is connected.
+Public enquiry/bug/feature forms create GitHub issues. These submissions are public, not a private CRM inbox. Do not submit confidential or personal information.
 
-Privacy, Terms, Service, Refund and Data Lifecycle pages are drafts only. They require qualified legal review and verified business identity/contact details before being treated as final policies or before customer data/payment collection begins.
+The Experience Center is a concept, pricing/checkout is deferred, and no portfolio/testimonials are fabricated. Legal documents are drafts and need qualified review.
 
-The Experience Center is a concept gallery, not a live builder. Pricing is not active. Portfolio content is not fabricated. An initial Supabase Auth integration is now in development: see `auth.html` and `AUTHENTICATION-SETUP-HI.md`. It remains disconnected until the owner configures a Supabase Project URL and publishable key.
+## Auth, workspace and Admin
 
-See [PUBLIC-WEBSITE-CHECKLIST.md](PUBLIC-WEBSITE-CHECKLIST.md) for the public-site implementation record and [AUTHENTICATION-SETUP-HI.md](AUTHENTICATION-SETUP-HI.md) for the Point 2 setup.
+- `auth.html` / `auth.js`: Supabase Auth UI; not connected until project configuration and email setup.
+- `workspace.html` / `workspace.js`: starter workspace CRUD for Leads, Customers, Projects and Tasks; requires live Supabase configuration and migrations.
+- `admin.html` / `admin.js`: tenant settings, member list, invitation/role controls and audit viewer; requires migrations and deployed Edge Functions.
+- `supabase/schema.sql` and migrations: starter schema, tenant integrity and tenant-admin settings. This is not the full domain schema.
+- `supabase-config.js`: intentionally blank public Project URL/key. Public signup remains disabled. Never put a service-role/secret key in browser code or Git.
 
-## GitHub Pages deployment
+Setup instructions: `AUTHENTICATION-SETUP-HI.md` and `ADMIN-CONTROL-SETUP-HI.md`.
 
-Repository Settings → Pages → Deploy from a branch → choose main and /(root) → Save. Wait for deployment and test on mobile and desktop. GitHub Pages serves static frontend only; it cannot host the database, authentication server, AI inference or privileged backend actions.
+## Deployment
 
-## Repository rules
+GitHub Pages → Settings → Pages → Deploy from a branch → `main` → `/(root)`. Wait for the deployment workflow and test the deployed URL on Android and desktop. GitHub Pages serves static frontend only; database, Auth, Edge Functions and AI require a backend.
 
-Preserve requirements and docs; no silent feature removal. No permanent sidebar. Root-level files preferred; do not weaken security to force flat structure. Never commit secrets. No fake testimonials, customer logos, usage metrics, payment confirmations or live integrations. Label planned features and illustrative content.
+## Status and requirements
 
-Read MASTER-BLUEPRINT.md, BUILD-PLAN.md, ARCHITECTURE.md, DESIGN-SYSTEM.md, BACKEND-IMPLEMENTATION.md, SECURITY-AND-PRIVACY.md, REQUIREMENTS-REGISTER.md and SUPABASE-SETUP-HI.md before extending the product. The initial Supabase schema is in `supabase/schema.sql`, with tenant-integrity migration in `supabase/migrations/`. Apply and test both in a fresh Supabase project before any backend feature is considered live. Never place service-role keys in browser files.
+Read `FEATURE-STATUS.md` and `REMAINING-IMPLEMENTATION-REGISTER.md` before calling any module complete. The register lists implementation status, remaining acceptance evidence and external prerequisites.
 
-Open index.html in a modern browser for local preview. Google Fonts are optional; system fallbacks are provided.
+## Non-negotiable engineering rules
+
+- Preserve the BusinessOS name, green theme and existing requirements.
+- No permanent left sidebar; desktop horizontal navigation and mobile-adaptive controls.
+- No fake customers, testimonials, revenue, metrics, payment confirmations or AI claims.
+- Mark illustrative data and planned features clearly.
+- Enforce tenant isolation, RLS, server-side authorization, validation and audit.
+- Never commit secrets. Human approval for sensitive actions.
+- No production release before functional, security, accessibility, responsive, performance and operational tests.
