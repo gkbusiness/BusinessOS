@@ -19,13 +19,13 @@ Status is evidence-based. The public website implementation is on the developmen
 | Accessibility | In Development | Skip link, semantic landmarks, focus styles and reduced motion; full audit pending |
 | Pricing / checkout | Deferred | No approved plan configuration or payment integration |
 | Portfolio / testimonials | Deferred | No verified client work; no fabricated case studies |
-| Registration / login | Planned — Point 2 | No Supabase Auth integration yet |
+| Registration / login | In Development — Point 2 | Supabase Auth UI and client flows added; project URL/key blank, so not live or end-to-end tested |
 | Admin, customer and staff portals | Planned | No complete authenticated application |
-| Database / RLS / tenancy | In Development | Initial Supabase schema exists; not live-tested |
+| Database / RLS / tenancy | In Development | Initial schema plus tenant relationship integrity migration; not run against a live project |
 | CRM / projects / billing | Planned | No live workflows |
 | AI gateway and agents | Planned | No provider or secure inference connection |
 | Website Studio / Experience Center engine | Planned | Concept presentation only; no builder engine |
 | Automation / analytics | Planned | No execution engine or production analytics |
-| Production release | Not Released | Requires browser, accessibility, legal, privacy, security and deployment gates |
+| Authentication release | Not Released | Requires owner Supabase configuration, email delivery settings and end-to-end security tests |\n| Production release | Not Released | Requires browser, accessibility, legal, privacy, security and deployment gates |
 
 Functional status requires actual behavior. Tested requires repeatable test evidence. Released requires production deployment and approval. Illustrative content, planned features and legal drafts must remain clearly labelled.
