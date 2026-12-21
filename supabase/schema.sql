@@ -44,13 +44,13 @@ returns trigger
 language plpgsql
 security definer
 set search_path = ''
-as $
+as $$
 begin
   insert into public.memberships(tenant_id,user_id,role,status)
   values(new.id,new.created_by,'owner','active');
   return new;
 end;
-$;
+$$;
 
 drop trigger if exists tenant_creator_membership on public.tenants;
 create trigger tenant_creator_membership
