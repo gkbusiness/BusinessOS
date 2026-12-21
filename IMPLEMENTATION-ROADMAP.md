@@ -1,58 +1,15 @@
-# Implementation roadmap
+# BusinessOS Implementation Roadmap
 
-## Phase 0 — Repository foundation (this starter)
-- Establish GitHub repository, naming, docs and design direction.
-- Publish static preview only.
-- Create requirements register and issue tracker.
+0. Foundation: preserve files/prompts; consolidate requirements, roles, workflows, entities, constraints and acceptance criteria.
+1. Public site: original responsive landing page, top navigation, mobile bottom navigation, no sidebar, human-authored code, SEO/accessibility/browser QA.
+2. Design/motion: tokens, component contracts, motion utilities, reduced-motion support, performance budgets and visual regression.
+3. Backend/identity: PostgreSQL schema/migrations, Auth, profiles, roles, permissions, tenant model, RLS, server authorization, audit and secure storage.
+4. Admin Control Center: Owner/Super Admin/Admin/Manager configuration, scoped permissions, governance and audit.
+5. Customer/Staff: portals, staff workspace, files, support, tasks, approvals and collaboration.
+6. Business operations: CRM, lead pipeline, onboarding, quotations, orders, milestones, invoices, payments, expenses, booking and notifications.
+7. Website Studio/Experience Center: CMS, page builder, preview/publishing lifecycle, demo registry, design labs and Level 5 gates.
+8. Growth/Academies: Growth OS, sales intelligence, marketing workflows and learning platforms.
+9. AI/automation: secure provider-independent gateway, specialist agents, retrieval, evaluation, cost controls, workflow engine and human approvals.
+10. Enterprise readiness: security, accessibility, performance, monitoring, backups, disaster recovery, integration verification, rollback and owner approval.
 
-## Phase 1 — Design system
-- Finalize logo assets, typography, color tokens, spacing, components and responsive navigation.
-- Build accessible component patterns and Hindi/English translation dictionary.
-- Add visual regression and reduced-motion checks.
-
-## Phase 2 — Backend and identity
-- Select backend/database hosting after cost and security review.
-- Implement secure authentication, password reset, MFA option, sessions and role-based access.
-- Define tenant model and enforce tenant isolation server-side.
-- Add audit logs, rate limits, backups and data lifecycle controls.
-
-## Phase 3 — Core operations
-- Customer signup and portal.
-- Admin and staff workspaces with scoped permissions.
-- Projects, tasks, files, requests, proposals, approvals and support.
-- CRM leads and customer profiles.
-- Billing integration only after provider, compliance and fee review.
-
-## Phase 4 — Website Studio and Experience Center
-- Build page/section schema, preview and publishing pipeline.
-- Add industry templates and truthful demo registry.
-- Add device, language, accessibility and quality checks.
-- Add domain/hosting handover and backup workflows.
-
-## Phase 5 — Growth and Academy
-- CRM-connected content and campaign planning.
-- Official/authorized integrations only.
-- Separate internal Growth Academy from customer User Academy.
-- Human approval for external communication and spending.
-
-## Phase 6 — AI and automation
-- Add model gateway and approved local model options.
-- Add retrieval over verified BusinessOS documentation.
-- Evaluate Hindi/English, grounding, hallucinations, tool permissions and latency.
-- Add agent workflows only with scoped tools and approval gates.
-
-## Phase 7 — Enterprise readiness
-- Security review, privacy review, disaster recovery drill, performance tests, accessibility audit, browser/device matrix, monitoring and rollback.
-- Release only after owner approval and documented evidence.
-
-## Definition of done for each feature
-1. Requirement ID and user value recorded.
-2. UX and Hindi/English copy reviewed.
-3. Permissions and data scope documented.
-4. Backend and frontend implemented.
-5. Loading, empty, error and success states implemented.
-6. Automated tests and manual review completed.
-7. Accessibility, mobile and performance checked.
-8. Security and privacy implications reviewed.
-9. Documentation and changelog updated.
-10. Approved release recorded.
+Definition of done: requirement ID, design, implementation, authorization, error states, tests, evidence, documentation and release approval. A mock screen is not functional delivery.
