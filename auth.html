@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4faf5">
+<meta name="robots" content="noindex,nofollow">
+<title>Sign in · BusinessOS</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.auth-shell{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;background:var(--bg)}
+.auth-top{height:72px;padding:0 max(22px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.auth-top .brand{font:800 19px var(--display);color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:9px}
+.auth-top .mark{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#16834b;color:#fff}
+.auth-top a.back{font-size:12px;color:var(--muted);text-decoration:none}
+.auth-main{width:min(100% - 36px,460px);margin:54px auto 70px}
+.auth-intro{text-align:center;margin-bottom:28px}.auth-intro .eyebrow{color:var(--brand);font-size:10px;font-weight:800;letter-spacing:.13em}
+.auth-intro h1{font:800 clamp(28px,6vw,38px) var(--display);letter-spacing:-.045em;margin:12px 0 8px}
+.auth-intro p{font-size:13px;color:var(--muted);line-height:1.7}
+.auth-card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 18px 55px #123b250d}
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;background:var(--soft);border-radius:12px;margin-bottom:22px}
+.auth-tabs button{border:0;border-radius:9px;padding:11px;background:transparent;color:var(--muted);font:700 12px var(--body);cursor:pointer}
+.auth-tabs button[aria-selected=true]{background:var(--bg);color:var(--ink);box-shadow:0 2px 8px #123b2510}
+.auth-form{display:grid;gap:14px}.auth-form[hidden],.auth-panel[hidden]{display:none}
+.auth-field{display:grid;gap:7px}.auth-field label{font-size:11px;font-weight:700;color:var(--ink)}
+.auth-field input{width:100%;height:46px;padding:0 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:14px var(--body)}
+.auth-field input:focus{outline:3px solid #55b97855;border-color:var(--brand)}
+.auth-primary{width:100%;min-height:47px;border:0;border-radius:11px;background:#16834b;color:white;font:800 13px var(--body);cursor:pointer;margin-top:3px}
+.auth-primary:disabled{opacity:.6;cursor:wait}
+.auth-meta{display:flex;justify-content:flex-end}.auth-meta button,.auth-switch{border:0;background:none;color:var(--brand);font:700 11px var(--body);cursor:pointer;padding:4px 0}
+.auth-message{display:none;padding:12px 13px;border-radius:10px;background:var(--soft);color:var(--ink);font-size:12px;line-height:1.65;margin:0 0 14px}
+.auth-message[data-kind=error]{display:block;background:#fff0ed;color:#963a2c}.auth-message[data-kind=success],.auth-message[data-kind=info]{display:block}
+.auth-note{font-size:10px;color:var(--muted);line-height:1.7;margin:17px 0 0;text-align:center}
+.auth-account{display:grid;gap:12px}.auth-user{padding:13px;background:var(--soft);border-radius:11px;font-size:12px;overflow-wrap:anywhere}
+.auth-footer{text-align:center;padding:20px;font-size:10px;color:var(--muted)}
+.dark-theme .auth-card{box-shadow:0 18px 55px #0003}.dark-theme .auth-message[data-kind=error]{background:#3b211d;color:#ffd0c6}
+@media(max-width:520px){.auth-main{margin-top:34px}.auth-card{padding:19px}.auth-top{height:64px}}
+</style>
+<script>
+try{if(localStorage.getItem("businessos-theme")==="dark")document.documentElement.classList.add("dark-theme")}catch(e){}
+</script>
+</head>
+<body>
+<div class="auth-shell">
+<header class="auth-top"><a class="brand" href="index.html"><span class="mark">B</span> BusinessOS</a><a class="back" href="index.html">← Back to website</a></header>
+<main class="auth-main">
+<div class="auth-intro"><span class="eyebrow">SECURE WORKSPACE ACCESS</span><h1 id="auth-heading">Welcome to BusinessOS</h1><p id="auth-subheading">Sign in or create your account to continue.</p></div>
+<section class="auth-card" aria-label="Account access">
+<div id="config-warning" class="auth-message" role="status" data-kind="info">Authentication is not connected yet. Add your Supabase Project URL and publishable key in <code>supabase-config.js</code> after creating your Supabase project. Do not add a service-role key.</div>
+<div id="auth-message" class="auth-message" role="status" aria-live="polite"></div>
+<div id="auth-forms">
+<div class="auth-tabs" role="tablist" aria-label="Account action"><button id="tab-login" type="button" role="tab" aria-selected="true" aria-controls="login-form">Sign in</button><button id="tab-signup" type="button" role="tab" aria-selected="false" aria-controls="signup-form">Create account</button></div>
+<form id="login-form" class="auth-form">
+<div class="auth-field"><label for="login-email">Email address</label><input id="login-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+<div class="auth-field"><label for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" minlength="8" required></div>
+<div class="auth-meta"><button id="forgot-link" type="button">Forgot password?</button></div>
+<button class="auth-primary" type="submit">Sign in securely</button>
+</form>
+<form id="signup-form" class="auth-form" hidden>
+<div class="auth-field"><label for="signup-name">Full name</label><input id="signup-name" name="full_name" type="text" autocomplete="name" minlength="2" maxlength="100" required></div>
+<div class="auth-field"><label for="signup-email">Email address</label><input id="signup-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+<div class="auth-field"><label for="signup-password">Create password</label><input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required aria-describedby="password-help"><small id="password-help">Use at least 10 characters. Never reuse a password from another service.</small></div>
+<button class="auth-primary" type="submit">Create account</button>
+</form>
+<form id="recovery-form" class="auth-form" hidden>
+<div class="auth-field"><label for="recovery-email">Account email</label><input id="recovery-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+<button class="auth-primary" type="submit">Send password reset link</button>
+<button class="auth-switch" id="back-to-login" type="button">Back to sign in</button>
+</form>
+<form id="new-password-form" class="auth-form" hidden>
+<div class="auth-field"><label for="new-password">New password</label><input id="new-password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required></div>
+<button class="auth-primary" type="submit">Update password</button>
+</form>
+</div>
+<div id="signed-in-panel" class="auth-panel" hidden>
+<div class="auth-account"><h2>You're signed in</h2><p class="auth-user" id="signed-in-email"></p><p class="auth-note">Authentication is connected. The BusinessOS admin workspace is being built in the next implementation phase; no admin permissions are implied by signing in.</p><button id="signout-button" class="auth-primary" type="button">Sign out</button></div>
+</div>
+</section>
+<p class="auth-note">By creating an account, you acknowledge that BusinessOS is under development. Review the <a href="privacy.html">Privacy draft</a> and <a href="terms.html">Terms draft</a>. These documents require legal review before production onboarding.</p>
+</main>
+<footer class="auth-footer">© <span id="year"></span> BusinessOS · Secure access foundation</footer>
+</div>
+<script type="module" src="auth.js"></script>
+</body></html>
