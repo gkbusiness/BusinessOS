@@ -1,6 +1,6 @@
-# BusinessOS — 558-page route registry
+# BusinessOS — 561-page route registry
 
-> **Planning registry, not a claim that 558 pages are implemented.** All entries are planned page identities. Existing repository pages remain separately tracked in `FEATURE-STATUS.md` and `REMAINING-IMPLEMENTATION-REGISTER.md`. Route names are proposed stable URL slugs; confirm collisions and implementation status before creating page files.
+> **Planning registry, not a claim that 561 pages are implemented.** All 561 entries are planned page identities. Existing repository pages remain separately tracked in `FEATURE-STATUS.md` and `REMAINING-IMPLEMENTATION-REGISTER.md`. Route names are proposed stable URL slugs; confirm collisions and implementation status before creating page files.
 
 ## Page contract (required for every route)
 
@@ -160,7 +160,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 132 | Release Controls | `/release-controls` | Planned |
 | 133 | Admin Help | `/admin-help` | Planned |
 
-### 04 Customer Experience Platform — pages 134–170 (37)
+### 04 Customer Experience Platform — pages 134–173 (40)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -205,7 +205,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 172 | Data Export | `/data-export` | Planned |
 | 173 | Account Closure | `/account-closure` | Planned |
 
-### 05 Staff Workspace — pages 171–190 (20)
+### 05 Staff Workspace — pages 174–193 (20)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -230,7 +230,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 192 | Knowledge Base | `/knowledge-base` | Planned |
 | 193 | Staff Profile | `/staff-profile` | Planned |
 
-### 06 CRM & Sales Intelligence — pages 191–216 (26)
+### 06 CRM & Sales Intelligence — pages 194–219 (26)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -261,7 +261,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 218 | Conversion Analytics | `/conversion-analytics` | Planned |
 | 219 | Sales Reports | `/sales-reports` | Planned |
 
-### 07 Sales & Quotation Management — pages 217–231 (15)
+### 07 Sales & Quotation Management — pages 220–234 (15)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -281,7 +281,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 233 | Quote Expiry Queue | `/quote-expiry-queue` | Planned |
 | 234 | Sales Handover | `/sales-handover` | Planned |
 
-### 08 Project & Delivery Operations — pages 232–253 (22)
+### 08 Project & Delivery Operations — pages 235–256 (22)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -308,7 +308,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 255 | Project Reports | `/project-reports` | Planned |
 | 256 | Project Archive | `/project-archive` | Planned |
 
-### 09 Website & Digital Experience Studio — pages 254–279 (26)
+### 09 Website & Digital Experience Studio — pages 257–282 (26)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -339,7 +339,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 281 | Domain Connection | `/domain-connection` | Planned |
 | 282 | Website QA | `/website-qa` | Planned |
 
-### 10 BusinessOS Experience Center — pages 280–299 (20)
+### 10 BusinessOS Experience Center — pages 283–302 (20)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -364,7 +364,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 301 | Demo Feedback | `/demo-feedback` | Planned |
 | 302 | Experience Analytics | `/experience-analytics` | Planned |
 
-### 11 Business Operations Suite — pages 300–318 (19)
+### 11 Business Operations Suite — pages 303–321 (19)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -388,7 +388,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 320 | Operations Reports | `/operations-reports` | Planned |
 | 321 | Operations Settings | `/operations-settings` | Planned |
 
-### 12 Finance, Subscription & Billing — pages 319–344 (26)
+### 12 Finance, Subscription & Billing — pages 322–347 (26)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -419,7 +419,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 346 | Payment Provider Settings | `/payment-provider-settings` | Planned |
 | 347 | Billing Audit | `/billing-audit` | Planned |
 
-### 13 Growth OS & Marketing Studio — pages 345–364 (20)
+### 13 Growth OS & Marketing Studio — pages 348–367 (20)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -444,7 +444,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 366 | Growth Experiments | `/growth-experiments` | Planned |
 | 367 | Campaign Analytics | `/campaign-analytics` | Planned |
 
-### 14 Smart Order & Customer Guidance Center — pages 365–381 (17)
+### 14 Smart Order & Customer Guidance Center — pages 368–384 (17)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -466,7 +466,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 383 | Order Status | `/order-status` | Planned |
 | 384 | Order Help | `/order-help` | Planned |
 
-### 15 Academies & Learning Platform — pages 382–399 (18)
+### 15 Academies & Learning Platform — pages 385–402 (18)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -489,7 +489,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 401 | Learner Directory | `/learner-directory` | Planned |
 | 402 | Academy Analytics | `/academy-analytics` | Planned |
 
-### 16 AI Enterprise Intelligence Platform — pages 400–423 (24)
+### 16 AI Enterprise Intelligence Platform — pages 403–426 (24)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -518,7 +518,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 425 | AI Cost Controls | `/ai-cost-controls` | Planned |
 | 426 | AI Feature Access | `/ai-feature-access` | Planned |
 
-### 17 Motion & Design Intelligence System — pages 424–434 (11)
+### 17 Motion & Design Intelligence System — pages 427–437 (11)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -534,7 +534,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 436 | Visual Regression Review | `/visual-regression-review` | Planned |
 | 437 | Design System Changelog | `/design-system-changelog` | Planned |
 
-### 18 Domain, Hosting & Deployment — pages 435–448 (14)
+### 18 Domain, Hosting & Deployment — pages 438–451 (14)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -553,7 +553,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 450 | Renewal Tracker | `/renewal-tracker` | Planned |
 | 451 | Handover Records | `/handover-records` | Planned |
 
-### 19 Customer Success & Support — pages 449–462 (14)
+### 19 Customer Success & Support — pages 452–465 (14)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -572,7 +572,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 464 | Escalation Queue | `/escalation-queue` | Planned |
 | 465 | Support Analytics | `/support-analytics` | Planned |
 
-### 20 Automation Engine — pages 463–479 (17)
+### 20 Automation Engine — pages 466–482 (17)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -594,7 +594,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 481 | Automation Monitoring | `/automation-monitoring` | Planned |
 | 482 | Automation Audit | `/automation-audit` | Planned |
 
-### 21 Governance, Security & Compliance — pages 480–495 (16)
+### 21 Governance, Security & Compliance — pages 483–498 (16)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -615,7 +615,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 497 | Incident Detail | `/incident-detail` | Planned |
 | 498 | Security Audit Reports | `/security-audit-reports` | Planned |
 
-### 22 Developer & Integration Platform — pages 496–511 (16)
+### 22 Developer & Integration Platform — pages 499–514 (16)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -636,7 +636,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 513 | System Diagnostics | `/system-diagnostics` | Planned |
 | 514 | Developer Settings | `/developer-settings` | Planned |
 
-### 23 Global Design Intelligence System — pages 512–523 (12)
+### 23 Global Design Intelligence System — pages 515–526 (12)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -653,7 +653,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 525 | Visual QA Dashboard | `/visual-qa-dashboard` | Planned |
 | 526 | Design Approval Queue | `/design-approval-queue` | Planned |
 
-### 24 Internal Management & Organization — pages 524–535 (12)
+### 24 Internal Management & Organization — pages 527–538 (12)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
@@ -670,7 +670,7 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 537 | Internal Documents | `/internal-documents` | Planned |
 | 538 | Organization Reports | `/organization-reports` | Planned |
 
-### 25 Global Utilities & System Pages — pages 536–558 (23)
+### 25 Global Utilities & System Pages — pages 539–561 (23)
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
