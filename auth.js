@@ -102,6 +102,7 @@ function setBusy(form, busy) {
   button.textContent = busy ? "Please wait…" : button.dataset.originalText;
 }
 function showMode(mode) {
+  if (mode === "signup" && !ALLOW_PUBLIC_SIGNUP) mode = "login";
   activeMode = mode;
   clearMessage();
   $("login-form").hidden = mode !== "login";
@@ -169,7 +170,8 @@ if (!isSupabaseConfigured()) {
   });
 
   $("tab-login").addEventListener("click", () => showMode("login"));
-  $("tab-signup").addEventListener("click", () => showMode("signup"));
+  $("tab-signup").addEventListener("click", () => { if (ALLOW_PUBLIC_SIGNUP) showMode("signup"); });
+  if (!ALLOW_PUBLIC_SIGNUP) { $("tab-signup").hidden = true; $("tab-signup").disabled = true; $("auth-forms").querySelector(".auth-tabs").style.gridTemplateColumns = "1fr"; }
   $("forgot-link").addEventListener("click", () => showMode("recovery"));
   $("back-to-login").addEventListener("click", () => showMode("login"));
 
@@ -276,4 +278,5 @@ if (!isSupabaseConfigured()) {
   if (sessionData?.session?.user) showSignedIn(sessionData.session.user);
   else if (new URLSearchParams(location.search).get("mode") === "recovery") showMode("new-password");
   else showMode("login");
+  if (!sessionData?.session?.user && !ALLOW_PUBLIC_SIGNUP) showMessage("New account registration is paused until legal approval and secure consent recording are complete.", "info");
 }
