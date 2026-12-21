@@ -28,4 +28,9 @@ Status is evidence-based. The public website implementation is on the developmen
 | Automation / analytics | Planned | No execution engine or production analytics |
 | Authentication release | Not Released | Requires owner Supabase configuration, email delivery settings and end-to-end security tests |\n| Production release | Not Released | Requires browser, accessibility, legal, privacy, security and deployment gates |
 
+
+| Tenant Admin Control Center | In Development | Admin page, workspace settings, member list, protected Edge Function source and audit viewer added; Supabase migration and function deployment required |
+| Tenant member invitations / role changes | In Development | Server-side Edge Functions enforce Owner/Admin rules; live email and endpoint tests pending |
+| Global Super Admin controls | Planned | No Super Admin bootstrap or cross-tenant console is provisioned |
+
 Functional status requires actual behavior. Tested requires repeatable test evidence. Released requires production deployment and approval. Illustrative content, planned features and legal drafts must remain clearly labelled.
