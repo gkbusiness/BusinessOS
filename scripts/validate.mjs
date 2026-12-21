@@ -20,7 +20,7 @@ for (const path of ["index.html", "styles.css", "app.js", "public-pages.css", "p
 const sqlFiles = ["supabase/schema.sql", "supabase/migrations/202612210001_auth_tenant_integrity.sql"];
 for (const file of sqlFiles) {
   const sql = read(file);
-  if ((sql.match(/\\$\\$/g) || []).length % 2 !== 0) fail(`SQL dollar-quoted function body is not closed: ${file}`);
+  if ((sql.match(/\$\$/g) || []).length % 2 !== 0) fail(`SQL dollar-quoted function body is not closed: ${file}`);
   if (/\\bas\\s+\\$(?:\\s|begin)|\\n\\$(?:;|\\s)/i.test(sql)) fail(`Invalid single-dollar function delimiter: ${file}`);
 }
 
