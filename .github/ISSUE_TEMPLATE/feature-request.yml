@@ -1,7 +1,6 @@
 name: Product feedback
 description: Suggest an improvement for the BusinessOS public website or roadmap.
 title: "[Product feedback]: "
-labels: ["product-feedback"]
 body:
   - type: markdown
     attributes:
