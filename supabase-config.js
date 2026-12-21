@@ -9,7 +9,8 @@ function isPublicKey(key) {
   const parts = key.split(".");
   if (parts.length !== 3) return false;
   try {
-    const payload = JSON.parse(atob(parts[1].replace(/-/g, "+").replace(/_/g, "/")));
+    const encoded = parts[1].replace(/-/g, "+").replace(/_/g, "/");
+    const payload = JSON.parse(atob(encoded.padEnd(Math.ceil(encoded.length / 4) * 4, "=")));
     return payload.role === "anon";
   } catch {
     return false;
