@@ -38,13 +38,13 @@ try{if(localStorage.getItem("businessos-theme")==="dark")document.documentElemen
 <section id="workspace-content" hidden>
 <div class="workspace-stats" id="workspace-stats" aria-live="polite"></div>
 <div class="workspace-layout">
-<aside class="workspace-nav" aria-label="Workspace modules">
-<button type="button" data-table="leads" class="active" aria-current="page">Leads</button>
-<button type="button" data-table="customers">Customers</button>
-<button type="button" data-table="projects">Projects</button>
-<button type="button" data-table="tasks">Tasks</button>
-</aside>
-<section class="workspace-panel workspace-records">
+<nav class="workspace-nav" role="tablist" aria-label="Workspace modules">
+<button id="tab-leads" type="button" data-table="leads" class="active" role="tab" aria-selected="true" aria-controls="workspace-records-panel" tabindex="0">Leads</button>
+<button id="tab-customers" type="button" data-table="customers" role="tab" aria-selected="false" aria-controls="workspace-records-panel" tabindex="-1">Customers</button>
+<button id="tab-projects" type="button" data-table="projects" role="tab" aria-selected="false" aria-controls="workspace-records-panel" tabindex="-1">Projects</button>
+<button id="tab-tasks" type="button" data-table="tasks" role="tab" aria-selected="false" aria-controls="workspace-records-panel" tabindex="-1">Tasks</button>
+</nav>
+<section id="workspace-records-panel" class="workspace-panel workspace-records" role="tabpanel" aria-labelledby="tab-leads" tabindex="0">
 <div class="workspace-records-head"><div><span class="eyebrow">WORKSPACE DATA</span><h2 id="records-title">Leads</h2><p id="records-description">Manage enquiries and sales opportunities.</p></div><span id="workspace-role" class="workspace-role"></span></div>
 <form id="record-form" class="workspace-form record-form"></form>
 <div class="workspace-table-wrap"><table class="workspace-table"><thead id="records-head"></thead><tbody id="records-body"><tr><td>Loading records…</td></tr></tbody></table></div>

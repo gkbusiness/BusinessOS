@@ -122,6 +122,8 @@ async function loadModule() {
   moduleButtons.forEach(button=>{
     const active=button.dataset.table===activeModule;
     button.classList.toggle("active",active);
+    button.setAttribute("aria-selected",String(active));
+    button.tabIndex=active?0:-1;
     if(active)button.setAttribute("aria-current","page");else button.removeAttribute("aria-current");
   });
   renderForm();
@@ -170,7 +172,20 @@ async function selectTenant(tenantId) {
   await loadModule();
 }
 picker.addEventListener("change",()=>selectTenant(picker.value));
-moduleButtons.forEach(button=>button.addEventListener("click",()=>{activeModule=button.dataset.table;loadModule();}));
+moduleButtons.forEach((button,index)=>{
+  button.addEventListener("click",()=>{activeModule=button.dataset.table;loadModule();});
+  button.addEventListener("keydown",event=>{
+    let nextIndex;
+    if(event.key==="ArrowRight"||event.key==="ArrowDown")nextIndex=(index+1)%moduleButtons.length;
+    else if(event.key==="ArrowLeft"||event.key==="ArrowUp")nextIndex=(index-1+moduleButtons.length)%moduleButtons.length;
+    else if(event.key==="Home")nextIndex=0;
+    else if(event.key==="End")nextIndex=moduleButtons.length-1;
+    else return;
+    event.preventDefault();
+    moduleButtons[nextIndex].focus();
+    moduleButtons[nextIndex].click();
+  });
+});
 recordForm.addEventListener("submit",async event=>{
   event.preventDefault();hideMessage();
   if(!activeTenant)return;
