@@ -227,10 +227,7 @@ with check (public.has_tenant_role(id,array['owner','super_admin','admin']::publ
 create policy "Members read memberships in tenant" on public.memberships
 for select to authenticated using (public.is_active_member(tenant_id));
 -- Membership creation/invitation and role changes must be performed by trusted server-side admin workflows.
-create policy "Tenant admins manage memberships" on public.memberships
-for all to authenticated
-using (public.has_tenant_role(tenant_id,array['owner','super_admin','admin']::public.member_role[]))
-with check (public.has_tenant_role(tenant_id,array['owner','super_admin','admin']::public.member_role[]));
+-- Membership writes are withheld from browser clients. Use a validated server-side invitation/role workflow.
 
 create policy "Members read customers" on public.customers
 for select to authenticated using (public.is_active_member(tenant_id));
@@ -288,7 +285,7 @@ for select to authenticated using (public.has_tenant_role(tenant_id,array['owner
 
 grant select,update on public.profiles to authenticated;
 grant select,insert,update on public.tenants to authenticated;
-grant select,insert,update,delete on public.memberships to authenticated;
+grant select on public.memberships to authenticated;
 grant select,insert,update,delete on public.customers to authenticated;
 grant select,insert,update,delete on public.leads to authenticated;
 grant select,insert,update,delete on public.projects to authenticated;
