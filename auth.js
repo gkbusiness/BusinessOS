@@ -11,12 +11,75 @@ const subheading = $("auth-subheading");
 const year = $("year");
 if (year) year.textContent = String(new Date().getFullYear());
 
+const hindi = {
+  "← Back to website":"← वेबसाइट पर वापस जाएँ",
+  "SECURE WORKSPACE ACCESS":"सुरक्षित वर्कस्पेस एक्सेस",
+  "Welcome to BusinessOS":"BusinessOS में आपका स्वागत है",
+  "Sign in or create your account to continue.":"जारी रखने के लिए साइन इन करें या अकाउंट बनाएँ।",
+  "Sign in":"साइन इन","Create account":"अकाउंट बनाएँ",
+  "Email address":"ईमेल पता","Password":"पासवर्ड","Full name":"पूरा नाम",
+  "Create password":"पासवर्ड बनाएँ","Use at least 10 characters. Never reuse a password from another service.":"कम से कम 10 अक्षर रखें। किसी दूसरी सेवा का पुराना पासवर्ड दोबारा उपयोग न करें।",
+  "Forgot password?":"पासवर्ड भूल गए?","Sign in securely":"सुरक्षित साइन इन","Create account":"अकाउंट बनाएँ",
+  "Account email":"अकाउंट ईमेल","Send password reset link":"पासवर्ड रीसेट लिंक भेजें","Back to sign in":"साइन इन पर वापस जाएँ",
+  "New password":"नया पासवर्ड","Update password":"पासवर्ड अपडेट करें",
+  "You're signed in":"आप साइन इन हैं","Sign out":"साइन आउट",
+  "By creating an account, you acknowledge that BusinessOS is under development.":"अकाउंट बनाकर आप स्वीकार करते हैं कि BusinessOS अभी विकासाधीन है।",
+  "Privacy draft":"प्राइवेसी ड्राफ्ट","Terms draft":"शर्तों का ड्राफ्ट",
+  "Authentication is not connected yet. Add your Supabase Project URL and publishable key in":"Authentication अभी कनेक्ट नहीं है। Supabase Project URL और publishable key यहाँ जोड़ें",
+  "Authentication is not connected. The account forms will become active after Supabase configuration.":"Authentication कनेक्ट नहीं है। Supabase सेटअप के बाद अकाउंट फ़ॉर्म सक्रिय होंगे।",
+  "Authentication is not connected. The account forms will become active after Supabase configuration. No account data was sent.":"Authentication कनेक्ट नहीं है। Supabase सेटअप के बाद अकाउंट फ़ॉर्म सक्रिय होंगे। कोई अकाउंट डेटा नहीं भेजा गया।",
+  "Account request received. Check your email and use the verification link to activate sign-in.":"अकाउंट अनुरोध मिल गया। ईमेल में आए verification link से साइन इन सक्रिय करें।",
+  "If the account exists and email delivery is enabled, a password reset link will arrive shortly.":"यदि अकाउंट मौजूद है और ईमेल डिलीवरी चालू है, तो पासवर्ड रीसेट लिंक जल्द आएगा।",
+  "Please verify your email using the link sent to your inbox before signing in.":"साइन इन से पहले अपने ईमेल में आए लिंक से ईमेल verify करें।",
+  "Email or password is incorrect.":"ईमेल या पासवर्ड सही नहीं है।",
+  "Too many attempts. Please wait a while before trying again.":"बहुत अधिक प्रयास हुए हैं। दोबारा कोशिश करने से पहले थोड़ा इंतज़ार करें।",
+  "The request could not be completed. Check your details and try again.":"अनुरोध पूरा नहीं हुआ। विवरण जाँचकर फिर कोशिश करें।",
+  "Please wait…":"कृपया प्रतीक्षा करें…",
+  "Your account was created and a session is active.":"आपका अकाउंट बन गया है और सेशन सक्रिय है।",
+  "Password updated. Your account is ready to use.":"पासवर्ड अपडेट हो गया है। आपका अकाउंट उपयोग के लिए तैयार है।",
+  "You have been signed out.":"आप साइन आउट हो गए हैं।",
+  "Email link verified and your session is active.":"ईमेल लिंक verify हो गया है और आपका सेशन सक्रिय है।",
+  "Secure password reset session verified. Enter your new password.":"सुरक्षित पासवर्ड रीसेट सेशन verify हो गया है। नया पासवर्ड दर्ज करें।",
+  "Authentication is connected. The BusinessOS admin workspace is being built in the next implementation phase; no admin permissions are implied by signing in.":"Authentication कनेक्ट है। BusinessOS Admin Workspace अगले चरण में बनाया जा रहा है। केवल साइन इन करने से Admin अनुमति नहीं मिलती।",
+  "Your account session is active.":"आपका अकाउंट सेशन सक्रिय है।",
+  "Welcome":"स्वागत है"
+};
+const english = Object.fromEntries(Object.entries(hindi).map(([key,value])=>[value,key]));
+let language = "en";
+try { language = localStorage.getItem("businessos-language") === "hi" ? "hi" : "en"; } catch {}
+const translate = (value) => language === "hi" ? (hindi[value] || value) : (english[value] || value);
+function applyLanguage() {
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node;
+  while ((node = walker.nextNode())) {
+    const raw = node.nodeValue;
+    const trimmed = raw.trim();
+    if (!trimmed) continue;
+    const translated = translate(trimmed);
+    if (translated !== trimmed) node.nodeValue = raw.replace(trimmed, translated);
+  }
+  document.documentElement.lang = language;
+  document.title = language === "hi" ? "BusinessOS · सुरक्षित अकाउंट एक्सेस" : "Sign in · BusinessOS";
+  const toggle = $("auth-language-toggle");
+  if (toggle) {
+    toggle.textContent = language === "hi" ? "English" : "हिंदी";
+    toggle.setAttribute("aria-label", language === "hi" ? "Switch to English" : "हिंदी में बदलें");
+  }
+}
+const languageToggle = $("auth-language-toggle");
+if (languageToggle) languageToggle.addEventListener("click", () => {
+  language = language === "hi" ? "en" : "hi";
+  try { localStorage.setItem("businessos-language", language); } catch {}
+  applyLanguage();
+});
+applyLanguage();
+
 let supabase = null;
 let activeMode = "login";
 let recoverySession = false;
 
 function showMessage(text, kind = "info") {
-  message.textContent = text;
+  message.textContent = translate(text);
   message.dataset.kind = kind;
   message.style.display = "block";
 }
@@ -44,15 +107,15 @@ function showMode(mode) {
   $("tab-login").tabIndex = mode === "login" ? 0 : -1;
   $("tab-signup").tabIndex = mode === "signup" ? 0 : -1;
   $("auth-forms").querySelector(".auth-tabs").hidden = mode === "recovery" || mode === "new-password";
-  heading.textContent = mode === "signup" ? "Create your BusinessOS account" : mode === "recovery" ? "Reset your password" : mode === "new-password" ? "Choose a new password" : "Welcome to BusinessOS";
-  subheading.textContent = mode === "signup" ? "Use an email address you can verify." : mode === "recovery" ? "We’ll send a secure password reset link if the account is eligible." : mode === "new-password" ? "Choose a new password for your account." : "Sign in to your workspace.";
+  heading.textContent = translate(mode === "signup" ? "Create your BusinessOS account" : mode === "recovery" ? "Reset your password" : mode === "new-password" ? "Choose a new password" : "Welcome to BusinessOS");
+  subheading.textContent = translate(mode === "signup" ? "Use an email address you can verify." : mode === "recovery" ? "We’ll send a secure password reset link if the account is eligible." : mode === "new-password" ? "Choose a new password for your account." : "Sign in to your workspace.");
 }
 function showSignedIn(user) {
   forms.hidden = true;
   signedInPanel.hidden = false;
   $("signed-in-email").textContent = user.email || "Authenticated account";
-  heading.textContent = "Welcome";
-  subheading.textContent = "Your account session is active.";
+  heading.textContent = translate("Welcome");
+  subheading.textContent = translate("Your account session is active.");
 }
 function showSignedOut() {
   forms.hidden = false;
