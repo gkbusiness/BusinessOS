@@ -153,6 +153,7 @@ if (!isSupabaseConfigured()) {
   $("back-to-login").addEventListener("click", () => showMode("login"));
   showMode(new URLSearchParams(location.search).get("mode") === "recovery" ? "new-password" : "login");
 } else {
+  configWarning.style.display = "none";
   supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
     auth: {
       autoRefreshToken: true,
