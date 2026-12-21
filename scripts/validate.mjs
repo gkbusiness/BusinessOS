@@ -14,7 +14,7 @@ const htmlFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".html" &
 const cssFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".css");
 const jsFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".js");
 
-for (const path of ["index.html", "styles.css", "app.js", "public-pages.css", "public-pages.js", "supabase/schema.sql", "auth.html", "auth.js", "supabase-config.js", "supabase/migrations/202612210001_auth_tenant_integrity.sql"]) {
+for (const path of ["index.html", "styles.css", "app.js", "public-pages.css", "public-pages.js", "supabase/schema.sql", "auth.html", "auth.js", "supabase-config.js", "supabase/migrations/202612210001_auth_tenant_integrity.sql", "AUTHENTICATION-SETUP-HI.md"]) {
   if (!existsSync(join(root, path))) fail(`Required file is missing: ${path}`);
 }
 const sql = read("supabase/schema.sql");
