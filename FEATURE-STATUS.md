@@ -11,6 +11,8 @@ Last repository audit: 21 December 2026. This document distinguishes code presen
 
 ## 1. Public BusinessOS website
 
+All 561 registry entries are now searchable in the public page directory. A shared route shell resolves the 557 unique route slugs, preserving the four documented duplicate routes with explicit page-ID selection. Because GitHub Pages serves missing paths through `404.html`, these route shells still return HTTP 404 and are not production/SEO-ready 200 routes. All business workflows remain separately tracked below; shell presence is not feature completion.
+
 | Requirement | Evidence-based status | Remaining acceptance work |
 |---|---|---|
 | Home / Platform / Solutions / Industries | Code present | Android + desktop browser QA |
