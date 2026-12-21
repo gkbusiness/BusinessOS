@@ -4,7 +4,20 @@
 export const SUPABASE_URL = "";
 export const SUPABASE_ANON_KEY = "";
 
+function isPublicKey(key) {
+  if (key.startsWith("sb_publishable_")) return true;
+  const parts = key.split(".");
+  if (parts.length !== 3) return false;
+  try {
+    const payload = JSON.parse(atob(parts[1].replace(/-/g, "+").replace(/_/g, "/")));
+    return payload.role === "anon";
+  } catch {
+    return false;
+  }
+}
+
 export const isSupabaseConfigured = () =>
   /^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(SUPABASE_URL) &&
   SUPABASE_ANON_KEY.length > 20 &&
-  !SUPABASE_ANON_KEY.includes("YOUR_");
+  !SUPABASE_ANON_KEY.startsWith("sb_secret_") &&
+  isPublicKey(SUPABASE_ANON_KEY);
