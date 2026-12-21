@@ -32,3 +32,22 @@ Use one row per independently testable requirement. Expand the register as imple
 
 ## Status policy
 Do not move a requirement to Functional without implementation evidence. Do not move it to Tested without test results. Do not move it to Released without approval and a version.
+
+## Public website acceptance requirements (Point 1)
+
+| ID | Area | Requirement | Status | Acceptance evidence |
+|---|---|---|---|---|
+| PUB-001 | Public website | Home, About, Platform, Solutions and Industries pages/sections | Implemented | `index.html`; static validation |
+| PUB-002 | Public website | Honest pricing, portfolio and Experience Center availability states | Implemented | No fabricated prices, testimonials or customer work |
+| PUB-003 | Public website | Hindi and English language switching | Implemented | `app.js`, `public-pages.js`; human proofreading pending |
+| PUB-004 | Public website | Responsive desktop and mobile navigation | Implemented | `index.html`, `styles.css`, `app.js`; device QA pending |
+| PUB-005 | Public website | Help Center and product FAQ | Implemented (static) | `help/index.html`; no ticket backend |
+| PUB-006 | Public website | Journal / educational resources | Implemented (static) | `blog/`; no CMS |
+| PUB-007 | Public website | Project enquiry and website feedback | Functional (public) | GitHub issue forms; no private CRM persistence |
+| PUB-008 | Legal | Privacy, Terms, Service, Refund and Data Lifecycle documents | Drafted | Qualified legal review and verified business details required |
+| PUB-009 | SEO | Metadata, canonical, structured data, sitemap, robots and 404 | Implemented foundation | Static validation; custom domain must be reverified |
+| PUB-010 | Accessibility | Semantic structure, skip link, focus visibility and reduced motion | Foundation implemented | Full keyboard, screen-reader, contrast and device audit pending |
+| PUB-011 | Identity | Registration and login from public site | Deferred to Point 2 | Real Supabase Auth and session tests required |
+| PUB-012 | Release | Public website production release | Not Released | Browser/device QA, legal review, deployment verification and approval |
+
+See `PUBLIC-WEBSITE-CHECKLIST.md` for the full implementation and release-blocker record.
