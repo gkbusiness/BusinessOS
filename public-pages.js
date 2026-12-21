@@ -111,7 +111,38 @@ const hi={
 "Responsive previews are useful, but actual Android and iOS devices reveal keyboard, viewport, touch and performance issues that a desktop simulation may miss.":"रेस्पॉन्सिव प्रीव्यू उपयोगी हैं, लेकिन असली Android और iOS डिवाइस कीबोर्ड, व्यूपोर्ट, टच और परफॉर्मेंस की वे समस्याएँ दिखाते हैं जो डेस्कटॉप सिमुलेशन में छूट सकती हैं।",
 "BusinessOS is being designed mobile-first; its complete application experience is still under development.":"BusinessOS को मोबाइल-फर्स्ट बनाया जा रहा है; इसका पूरा एप्लिकेशन अनुभव अभी विकासाधीन है।",
 "← More BusinessOS guides":"← BusinessOS की और गाइड"
+
+,"Privacy Policy — BusinessOS":"प्राइवेसी नीति — BusinessOS"
+,"Terms of Service — BusinessOS":"सेवा की शर्तें — BusinessOS"
+,"Service & Delivery Policy — BusinessOS":"सेवा और डिलीवरी नीति — BusinessOS"
+,"Cancellation & Refund Policy — BusinessOS":"रद्दीकरण और रिफंड नीति — BusinessOS"
+,"Data Lifecycle Policy — BusinessOS":"डेटा जीवनचक्र नीति — BusinessOS"
+,"Help Center — BusinessOS":"सहायता केंद्र — BusinessOS"
+,"Insights & Guides — BusinessOS":"जानकारी और गाइड — BusinessOS"
+,"Why connected business workflows matter — BusinessOS":"जुड़े हुए बिज़नेस वर्कफ़्लो क्यों ज़रूरी हैं — BusinessOS"
+,"Building business software with security from day one — BusinessOS":"पहले दिन से सुरक्षित बिज़नेस सॉफ़्टवेयर बनाना — BusinessOS"
+,"What mobile-first should mean for business software — BusinessOS":"बिज़नेस सॉफ़्टवेयर में मोबाइल-फर्स्ट का अर्थ — BusinessOS"
+,"Platform":"प्लेटफ़ॉर्म","Blog":"ब्लॉग","21 December 2026":"21 दिसंबर 2026",
+"1. Current website status":"1. वेबसाइट की वर्तमान स्थिति","2. Data we may process in future":"2. भविष्य में प्रोसेस किया जा सकने वाला डेटा",
+"4. Sharing and processors":"4. डेटा साझा करना और प्रोसेसर","6. Security":"6. सुरक्षा","7. Children":"7. बच्चे","8. Contact and complaints":"8. संपर्क और शिकायतें","9. Changes":"9. बदलाव",
+"Terms of Service":"सेवा की शर्तें","2. Future account responsibilities":"2. भविष्य के अकाउंट की ज़िम्मेदारियाँ","3. Acceptable use":"3. स्वीकार्य उपयोग","5. Availability and changes":"5. उपलब्धता और बदलाव","6. Fees, taxes and cancellation":"6. शुल्क, टैक्स और रद्दीकरण","8. Contact":"8. संपर्क",
+"1. Scope confirmation":"1. कार्य का दायरा तय करना","3. Review and approval":"3. समीक्षा और मंज़ूरी","4. Delivery and handover":"4. डिलीवरी और हैंडओवर","5. Support":"5. सहायता",
+"2. Before payment launch":"2. भुगतान शुरू करने से पहले","3. Future refund handling":"3. भविष्य में रिफंड प्रक्रिया","4. Contact":"4. संपर्क",
+"Data Lifecycle Policy":"डेटा जीवनचक्र नीति","2. Access and correction":"2. डेटा एक्सेस और सुधार","3. Deletion":"3. डेटा हटाना","4. Retention schedule":"4. डेटा रखने की अवधि","5. Audit and security records":"5. ऑडिट और सुरक्षा रिकॉर्ड","6. Incident handling":"6. घटना प्रबंधन",
+"Help and product guidance":"सहायता और उत्पाद मार्गदर्शन",
+"BusinessOS is an India-first business operating system project intended to connect customer relationships, projects, team workflows, websites and operations.":"BusinessOS भारत-केंद्रित बिज़नेस ऑपरेटिंग सिस्टम परियोजना है, जिसका उद्देश्य ग्राहक संबंध, प्रोजेक्ट, टीम वर्कफ़्लो, वेबसाइट और संचालन को जोड़ना है।",
+"Not yet. Authentication and account lifecycle are part of a later implementation phase.":"अभी नहीं। लॉगिन और अकाउंट प्रबंधन अगले विकास चरण में हैं।",
+"Use the public GitHub project enquiry form. Submissions become public repository issues, so do not include confidential information, personal identifiers, passwords or sensitive customer data.":"सार्वजनिक GitHub प्रोजेक्ट पूछताछ फ़ॉर्म का उपयोग करें। सबमिशन सार्वजनिक रिपॉज़िटरी इश्यू बनते हैं, इसलिए गोपनीय जानकारी, निजी पहचान, पासवर्ड या संवेदनशील ग्राहक डेटा न डालें।",
+"Are AI, billing or customer portals available?":"क्या AI, बिलिंग या ग्राहक पोर्टल उपलब्ध हैं?",
+"Report a website issue ↗":"वेबसाइट समस्या बताएँ ↗",
+"Visit the BusinessOS updates and guides ↗":"BusinessOS अपडेट और गाइड देखें ↗",
+"Legal and data questions":"कानूनी और डेटा संबंधी सवाल","Privacy":"प्राइवेसी","Terms":"शर्तें","Service":"सेवा","Refunds":"रिफंड","and":"और","Data lifecycle":"डेटा जीवनचक्र",
+"BusinessOS Help Center":"BusinessOS सहायता केंद्र","Ideas for more connected work":"बेहतर जुड़े हुए काम के विचार",
+"PRODUCT GUIDE":"उत्पाद गाइड","ENGINEERING GUIDE":"इंजीनियरिंग गाइड","DESIGN GUIDE":"डिज़ाइन गाइड",
+"BusinessOS Journal · Product guide":"BusinessOS जर्नल · उत्पाद गाइड","BusinessOS Journal · Engineering guide":"BusinessOS जर्नल · इंजीनियरिंग गाइड","BusinessOS Journal · Design guide":"BusinessOS जर्नल · डिज़ाइन गाइड"
+
 };
+const originalTitle=document.title;
 const originals=new WeakMap();
 const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
 let node;while((node=walker.nextNode()))originals.set(node,node.nodeValue);
@@ -124,7 +155,7 @@ const setLanguage=lang=>{
   else n.nodeValue=original;
  }
  document.documentElement.lang=lang;
- document.title=lang==="hi"?"BusinessOS — सहायता और दस्तावेज़":"BusinessOS — Help and product guidance";
+ document.title=lang==="hi"?(hi[originalTitle]||originalTitle):originalTitle;
  try{localStorage.setItem("businessos-language",lang);}catch(_){}
  const btn=document.getElementById("public-language");
  if(btn){btn.textContent=lang==="hi"?"English":"हिंदी";btn.setAttribute("aria-label",lang==="hi"?"Switch to English":"हिंदी में बदलें");}
