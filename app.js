@@ -44,7 +44,7 @@ const hi={
  "A more connected way to run your business.":"अपने व्यवसाय को चलाने का एक अधिक जुड़ा हुआ तरीका।",
  "Explore BusinessOS ↗":"BusinessOS देखें ↗","Platform":"प्लेटफ़ॉर्म","Solutions":"समाधान","Industries":"उद्योग",
  "Experience":"एक्सपीरियंस","Pricing":"कीमत","Resources":"संसाधन","Journal":"जर्नल","Help":"सहायता","Help Center":"सहायता केंद्र",
- "Talk to us ↗":"बात करें ↗","● THE CONNECTED BUSINESS WORKSPACE":"● एकीकृत बिज़नेस वर्कस्पेस",
+ "Talk to us ↗":"बात करें ↗","Sign in":"साइन इन","● THE CONNECTED BUSINESS WORKSPACE":"● एकीकृत बिज़नेस वर्कस्पेस",
  "All your business work.":"आपके व्यवसाय का सारा काम।","One clear direction.":"एक स्पष्ट दिशा।",
  "Bring customers, projects, websites and everyday operations into one thoughtfully connected workspace.":"ग्राहकों, प्रोजेक्ट, वेबसाइट और रोज़मर्रा के काम को एक सुव्यवस्थित वर्कस्पेस में जोड़ें।",
  "See what’s possible ↓":"और जानें ↓","Designed for the people building businesses.":"व्यवसाय बनाने वाले लोगों के लिए बनाया गया।",
