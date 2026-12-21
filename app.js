@@ -122,7 +122,41 @@ const hi={
  "PRODUCT":"प्रोडक्ट","COMPANY":"कंपनी","PROJECT":"प्रोजेक्ट","About":"परिचय","Portfolio status":"पोर्टफोलियो स्थिति",
  "Policies":"नीतियाँ","GitHub repository":"GitHub रिपॉज़िटरी","Pricing status":"कीमत की स्थिति","Contact":"संपर्क",
  "Built with clarity. Designed for growth.":"स्पष्टता के साथ निर्मित। विकास के लिए डिज़ाइन।",
- "Skip to content":"मुख्य सामग्री पर जाएँ","Open navigation":"मेन्यू खोलें","Close navigation":"मेन्यू बंद करें"
+ "Skip to content":"मुख्य सामग्री पर जाएँ","Open navigation":"मेन्यू खोलें","Close navigation":"मेन्यू बंद करें",
+
+ "Business is connected.":"व्यवसाय आपस में जुड़े होते हैं।","Your tools should be too.":"आपके टूल भी जुड़े होने चाहिए।",
+ "A clearer view":"ज़्यादा स्पष्ट नज़रिया","of your business.":"आपके व्यवसाय का।","Useful AI, close":"काम का AI, आपके","to the work.":"काम के करीब।","to web experience.":"वेब अनुभव तक।",
+ "Every part of work":"काम के हर हिस्से","has a place.":"की अपनी जगह है।",
+ "Milestones, tasks, files, reviews, approvals and handover.":"माइलस्टोन, काम, फ़ाइलें, समीक्षा, मंज़ूरी और हैंडओवर।",
+ "Assigned work for sales, delivery, design, support and finance roles.":"सेल्स, डिलीवरी, डिज़ाइन, सहायता और वित्त टीम के लिए काम।",
+ "Business Assistant, Marketing Studio, Caption Generator and Website Studio assistance.":"बिज़नेस असिस्टेंट, मार्केटिंग स्टूडियो, कैप्शन जनरेटर और वेबसाइट स्टूडियो सहायता।",
+ "Campaign planning, sales intelligence, customer guidance and insights.":"अभियान योजना, बिक्री जानकारी, ग्राहक मार्गदर्शन और विश्लेषण।",
+ "Orders, quotations, invoices, expenses, subscriptions and support.":"ऑर्डर, कोटेशन, इनवॉइस, खर्च, सब्सक्रिप्शन और सहायता।",
+ "One flexible foundation.":"एक लचीला आधार।","Enquiries, proposals, delivery and client approvals.":"पूछताछ, प्रस्ताव, डिलीवरी और ग्राहक की मंज़ूरी।",
+ "Creative businesses":"क्रिएटिव व्यवसाय","Portfolio, project collaboration and design reviews.":"पोर्टफोलियो, प्रोजेक्ट सहयोग और डिज़ाइन समीक्षा।",
+ "Product catalogues, orders and customer support.":"प्रोडक्ट कैटलॉग, ऑर्डर और ग्राहक सहायता।",
+ "Academy content, cohorts and learner progress.":"अकादमी सामग्री, बैच और सीखने की प्रगति।",
+ "Explore the possibilities.":"संभावनाएँ देखें।","Find your direction.":"अपनी दिशा चुनें।",
+ "Visual styles, typography and color exploration":"विज़ुअल स्टाइल, टाइपोग्राफी और रंगों की खोज",
+ "Make space":"जगह बनाएँ","for ideas.":"विचारों के लिए।","Objects with":"उपयोगी","purpose.":"चीज़ें।",
+ "Built around":"लोगों के लिए","people.":"बना।","A place to":"आगे बढ़ने","grow.":"की जगह।",
+ "Honest progress.":"ईमानदार प्रगति।","No invented case studies.":"बनावटी केस स्टडी नहीं।",
+ "Powerful when you need it.":"ज़रूरत पर शक्तिशाली।","Clear when you don’t.":"बाकी समय सरल।",
+ "Security and permissions from the foundation":"शुरुआत से सुरक्षा और अनुमतियाँ",
+ "Start with clarity.":"स्पष्टता से शुरुआत।","Grow with confidence.":"विश्वास के साथ आगे बढ़ें।",
+ "Questions,":"सवाल,","answered.":"जवाब सहित।",
+ "An India-first project to build a connected business workspace for customers, projects, websites and operations.":"ग्राहकों, प्रोजेक्ट, वेबसाइट और संचालन को जोड़ने वाला बिज़नेस वर्कस्पेस बनाने की भारत-केंद्रित पहल।",
+ "No. This is the public website foundation. Admin, CRM, customer portals, AI, billing and other modules are still being built.":"नहीं। यह सार्वजनिक वेबसाइट का आधार है। एडमिन, CRM, ग्राहक पोर्टल, AI, बिलिंग और अन्य मॉड्यूल अभी बनाए जा रहे हैं।",
+ "The product is being designed mobile-first, with responsive Android, iPhone, tablet and desktop layouts.":"इसे मोबाइल-फर्स्ट बनाया जा रहा है, ताकि Android, iPhone, टैबलेट और डेस्कटॉप पर सही चले।",
+ "No. Providers, backend services, access controls and tests must be configured before these capabilities can be called live.":"नहीं। इन्हें लाइव कहने से पहले प्रोवाइडर, बैकएंड सेवाएँ, एक्सेस कंट्रोल और टेस्ट पूरे होने चाहिए।",
+ "Registration, login, checkout and payment processing are not active on this website.":"इस वेबसाइट पर रजिस्ट्रेशन, लॉगिन, चेकआउट और भुगतान प्रक्रिया सक्रिय नहीं है।",
+ "Use the public GitHub repository to review progress and report a technical issue.":"प्रगति देखने और तकनीकी समस्या बताने के लिए सार्वजनिक GitHub रिपॉज़िटरी का उपयोग करें।",
+ "Privacy draft":"प्राइवेसी ड्राफ्ट","Terms draft":"शर्तों का ड्राफ्ट","Service policy":"सेवा नीति","Refund policy":"रिफंड नीति","Data lifecycle":"डेटा जीवनचक्र",
+ "Build a clearer way":"काम का बेहतर","to work.":"तरीका बनाएँ।","Report website issue":"वेबसाइट समस्या बताएँ",
+ "A connected workspace for the work behind your business.":"आपके व्यवसाय के काम के लिए एक जुड़ा हुआ वर्कस्पेस।",
+ "Experience Center":"एक्सपीरियंस सेंटर","Portfolio status":"पोर्टफोलियो स्थिति","Pricing status":"कीमत की स्थिति",
+ "Home":"होम","About":"परिचय","Contact":"संपर्क","GitHub repository":"GitHub रिपॉज़िटरी"
+
 };
 const translateTextNodes=(lang)=>{
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
