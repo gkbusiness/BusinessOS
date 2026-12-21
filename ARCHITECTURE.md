@@ -1,23 +1,11 @@
-# Technical architecture direction
+# BusinessOS Architecture
 
-## Start simple
-Use a modular monolith initially. Separate modules by domain, but deploy fewer services until scale and team needs justify separation.
+Start with a modular monolith and clear domain boundaries; avoid premature microservices. Separate the static public frontend from authenticated app surfaces and privileged backend operations.
 
-## Logical layers
-1. Presentation: public site, admin, customer, staff and Experience Center interfaces.
-2. API/application: authentication, authorization, validation, workflows and orchestration.
-3. Domain modules: CRM, projects, billing, website studio, AI, academy, growth and analytics.
-4. Infrastructure: database, object storage, queue, email, search, monitoring, backups and model runtime.
+Layers: (1) Experience — Public website, Admin, Customer, Staff, Website Studio, Experience Center. (2) Applications — CRM, projects, orders, quotations, billing, support, booking, marketing, academies, automation. (3) Shared services — identity, tenancy, permissions, localization, notifications, search, files, billing, configuration, audit. (4) Data — PostgreSQL, migrations, constraints, indexes, tenant ownership, RLS. (5) Integrations — email, payments, AI, analytics, storage. (6) Operations — logs, metrics, backups, restore, rate limits, secrets and release controls.
 
-## Candidate stack (not a final decision)
-- Frontend: HTML/CSS/JavaScript for first static foundation; React only when component complexity warrants it.
-- Backend: Python/FastAPI or Node.js.
-- Database: PostgreSQL for production; SQLite only for local prototype.
-- AI: local model runtime on suitable PC/server; retrieval over curated documentation.
-- Version control: Git and GitHub.
+Candidate stack: semantic HTML/CSS/JS for public static site; React + TypeScript + Vite for complex app surfaces only when justified. Supabase PostgreSQL/Auth/Storage/Edge Functions as candidate backend. GitHub Pages is static hosting only. Use dev/staging/prod separation, migrations and tests.
 
-## Deployment boundaries
-GitHub Pages can publish static files. It cannot run a private database, server-side authentication, background jobs or local LLM inference. Deploy backend and database separately. Evaluate free-tier limits, data location, backups, uptime, security and future cost before choosing a provider.
+Every tenant-owned record needs explicit ownership. Membership and role checks must be enforced server-side and in database policies. Never trust a browser-supplied tenant ID without membership verification. Secrets are server-side only. Privileged operations require validation, authorization, rate limits and audit events.
 
-## API keys
-All secrets belong on the server, never in frontend JavaScript or GitHub Pages files.
+Flat root preferred for directly uploadable website files. Backend platforms may require their own conventions; document them instead of forcing insecure layouts.
