@@ -12,9 +12,9 @@ Public enquiry, bug and product-feedback forms create GitHub issues. **These sub
 
 Privacy, Terms, Service, Refund and Data Lifecycle pages are drafts only. They require qualified legal review and verified business identity/contact details before being treated as final policies or before customer data/payment collection begins.
 
-The Experience Center is a concept gallery, not a live builder. Pricing is not active. Portfolio content is not fabricated. Registration/login is deferred to Point 2 and will require real Supabase Auth.
+The Experience Center is a concept gallery, not a live builder. Pricing is not active. Portfolio content is not fabricated. An initial Supabase Auth integration is now in development: see `auth.html` and `AUTHENTICATION-SETUP-HI.md`. It remains disconnected until the owner configures a Supabase Project URL and publishable key.
 
-See [PUBLIC-WEBSITE-CHECKLIST.md](PUBLIC-WEBSITE-CHECKLIST.md) for the implementation record, automated checks and release blockers.
+See [PUBLIC-WEBSITE-CHECKLIST.md](PUBLIC-WEBSITE-CHECKLIST.md) for the public-site implementation record and [AUTHENTICATION-SETUP-HI.md](AUTHENTICATION-SETUP-HI.md) for the Point 2 setup.
 
 ## GitHub Pages deployment
 
@@ -24,6 +24,6 @@ Repository Settings → Pages → Deploy from a branch → choose main and /(roo
 
 Preserve requirements and docs; no silent feature removal. No permanent sidebar. Root-level files preferred; do not weaken security to force flat structure. Never commit secrets. No fake testimonials, customer logos, usage metrics, payment confirmations or live integrations. Label planned features and illustrative content.
 
-Read MASTER-BLUEPRINT.md, BUILD-PLAN.md, ARCHITECTURE.md, DESIGN-SYSTEM.md, BACKEND-IMPLEMENTATION.md, SECURITY-AND-PRIVACY.md, REQUIREMENTS-REGISTER.md and SUPABASE-SETUP-HI.md before extending the product. The initial Supabase schema is in `supabase/schema.sql`; it must be applied and tested in a fresh Supabase project before any backend feature is considered live.
+Read MASTER-BLUEPRINT.md, BUILD-PLAN.md, ARCHITECTURE.md, DESIGN-SYSTEM.md, BACKEND-IMPLEMENTATION.md, SECURITY-AND-PRIVACY.md, REQUIREMENTS-REGISTER.md and SUPABASE-SETUP-HI.md before extending the product. The initial Supabase schema is in `supabase/schema.sql`, with tenant-integrity migration in `supabase/migrations/`. Apply and test both in a fresh Supabase project before any backend feature is considered live. Never place service-role keys in browser files.
 
 Open index.html in a modern browser for local preview. Google Fonts are optional; system fallbacks are provided.
