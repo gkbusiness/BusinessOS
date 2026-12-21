@@ -14,7 +14,7 @@ Status is evidence-based. The public site is a static foundation; it is not the 
 | Hindi/English localization | Planned | Full translation system not implemented |
 | Admin authentication | Planned | No backend/auth connection |
 | Customer and staff portals | Planned | No identity or persistent application data |
-| Database / RLS / tenancy | Planned | No live database connected |
+| Database / RLS / tenancy | In Development | Initial Supabase schema and tenant-aware RLS authored in `supabase/schema.sql`; not yet executed or security-tested in a live project |
 | CRM / projects / billing | Planned | No live workflows |
 | AI gateway and agents | Planned | No provider or secure inference connection |
 | Website Studio / Experience Center | Planned | Concept presentation only; no live builder/demo engine |
