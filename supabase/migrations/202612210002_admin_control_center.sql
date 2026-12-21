@@ -40,3 +40,18 @@ create policy "Tenant admins read member profiles" on public.profiles for select
       and theirs.user_id=profiles.id and theirs.status in ('active','invited','suspended'))
 );
 -- Membership mutations remain unavailable to browser clients. Deploy the Edge Functions documented in ADMIN-CONTROL-SETUP-HI.md.
+
+-- Prevent tenant reassignment and derive audit actor from the verified JWT.
+create or replace function public.protect_tenant_settings_identity()
+returns trigger language plpgsql set search_path = '' as $$
+begin
+  if new.tenant_id is distinct from old.tenant_id then
+    raise exception 'tenant settings cannot be moved between workspaces' using errcode = '42501';
+  end if;
+  new.updated_by := (select auth.uid());
+  return new;
+end;
+$$;
+drop trigger if exists tenant_settings_protect_identity on public.tenant_settings;
+create trigger tenant_settings_protect_identity before update on public.tenant_settings
+for each row execute function public.protect_tenant_settings_identity();
