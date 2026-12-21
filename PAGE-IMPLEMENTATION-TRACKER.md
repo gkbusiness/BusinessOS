@@ -1,6 +1,8 @@
 # BusinessOS — Page-by-page Implementation Tracker
 
-> Generated from `PAGE-REGISTRY.md` on 21 December 2026. This is an evidence-based tracking baseline, not a claim that any page is released.
+> Updated 21 December 2026 after adding a shared directory and route shell. This is an evidence-based tracking baseline, not a claim that any page is released.
+>
+> **Route-shell update:** all 561 page IDs are loaded from `page-registry.js`; the directory at `pages/` lists all 561 entries and 557 unique route slugs. The four duplicate routes remain unchanged and are selectable by `?pageId=`. Missing route paths currently render through GitHub Pages `404.html`; they therefore still return an HTTP 404 response and are not SEO-ready canonical 200 pages. Each shell explicitly says `Code Present — route shell only`; it does not represent a completed workflow.
 
 ## Audit summary
 
@@ -11,7 +13,9 @@
 | Missing IDs | 0 |
 | Duplicate IDs | 0 |
 | Duplicate route values requiring resolution | 4 |
-| Existing HTML files in repository | 58 |
+| Existing standalone HTML files in repository | 58 |
+| Registry-backed route shell entries | 561 |
+| Unique route slugs in shared route shell | 557 |
 | Existing exact-slug file candidates | Calculated per row below; candidate is not functional evidence |
 | Page contracts completed | 0 / 561 |
 | Pages independently verified as Released | 0 / 561 |
@@ -19,10 +23,10 @@
 ## Important status interpretation
 
 - `Registry status` is copied from the original registry and is not independently verified.
-- `Implementation status` is only `Code Present` when an existing filename is an exact route-slug match or a conservative known alias; otherwise it is `Planned`. `Code Present` means source candidate only, never functional completion.
+- `Implementation status` in the original row-by-row table remains based on the source candidates audited before route-shell generation. The shared shell now provides a navigable registry page for every ID, but it is not a page-specific business implementation. `Code Present` means source candidate or route shell only, never functional completion.
 - `Specification coverage` is `4/39` (page ID, exact page name, route and division are populated; the remaining 35 fields need page-specific specification) until all required page-specific fields are written and reviewed.
 - `Test status` remains `Not run` until a page-level test has actually executed with evidence.
-- No empty placeholder page is counted as implemented or released.
+- The shared route shell is not counted as a page-specific implementation or as a Released page. It is intentionally transparent about missing workflows and backend integrations.
 - Existing green theme, shared assets, current Auth/Admin/Workspace functionality and existing route names must be preserved.
 
 ## Required per-page specification contract (39 fields)
