@@ -16,56 +16,56 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 
 | ID | Page | Proposed route | Status |
 |---:|---|---|---|
-| 1 | Home | `/home` | Planned |
-| 2 | About BusinessOS | `/about-businessos` | Planned |
-| 3 | Platform Overview | `/platform-overview` | Planned |
-| 4 | Solutions Overview | `/solutions-overview` | Planned |
-| 5 | Industries | `/industries` | Planned |
-| 6 | Pricing Overview | `/pricing-overview` | Planned |
-| 7 | Pricing Calculator | `/pricing-calculator` | Planned |
-| 8 | Service Catalog | `/service-catalog` | Planned |
-| 9 | Service Detail | `/service-detail` | Planned |
-| 10 | Portfolio | `/portfolio` | Planned |
-| 11 | Portfolio Detail | `/portfolio-detail` | Planned |
-| 12 | Case Studies | `/case-studies` | Planned |
-| 13 | Case Study Detail | `/case-study-detail` | Planned |
-| 14 | Experience Center | `/experience-center` | Planned |
-| 15 | Demo Gallery | `/demo-gallery` | Planned |
-| 16 | Feature Explorer | `/feature-explorer` | Planned |
-| 17 | Compare Plans | `/compare-plans` | Planned |
-| 18 | Request a Website | `/request-a-website` | Planned |
-| 19 | Get a Proposal | `/get-a-proposal` | Planned |
-| 20 | Book Consultation | `/book-consultation` | Planned |
-| 21 | Project Readiness | `/project-readiness` | Planned |
-| 22 | Requirements Guide | `/requirements-guide` | Planned |
-| 23 | Smart Order | `/smart-order` | Planned |
-| 24 | Contact | `/contact` | Planned |
-| 25 | FAQ | `/faq` | Planned |
-| 26 | Help Center | `/help-center` | Planned |
-| 27 | Help Article | `/help-article` | Planned |
-| 28 | Journal | `/journal` | Planned |
-| 29 | Article Detail | `/article-detail` | Planned |
-| 30 | Announcements | `/announcements` | Planned |
-| 31 | Careers | `/careers` | Planned |
-| 32 | Partner Program | `/partner-program` | Planned |
-| 33 | Become a Partner | `/become-a-partner` | Planned |
-| 34 | Customer Stories | `/customer-stories` | Planned |
-| 35 | Trust Center | `/trust-center` | Planned |
-| 36 | Security Overview | `/security-overview` | Planned |
-| 37 | Privacy Policy | `/privacy-policy` | Planned |
-| 38 | Terms of Service | `/terms-of-service` | Planned |
-| 39 | Cookie Policy | `/cookie-policy` | Planned |
-| 40 | Refund Policy | `/refund-policy` | Planned |
-| 41 | Cancellation Policy | `/cancellation-policy` | Planned |
-| 42 | Data Processing Notice | `/data-processing-notice` | Planned |
-| 43 | Ownership & Handover Policy | `/ownership-handover-policy` | Planned |
-| 44 | AI Disclosure | `/ai-disclosure` | Planned |
-| 45 | Accessibility Statement | `/accessibility-statement` | Planned |
-| 46 | Sitemap | `/sitemap` | Planned |
-| 47 | Search Results | `/search-results` | Planned |
-| 48 | Language Selection | `/language-selection` | Planned |
-| 49 | 404 Not Found | `/404-not-found` | Planned |
-| 50 | Maintenance Notice | `/maintenance-notice` | Planned |
+| 1 | Home | `/home` | Code Present |
+| 2 | About BusinessOS | `/about-businessos` | Code Present |
+| 3 | Platform Overview | `/platform-overview` | Code Present |
+| 4 | Solutions Overview | `/solutions-overview` | Code Present |
+| 5 | Industries | `/industries` | Code Present |
+| 6 | Pricing Overview | `/pricing-overview` | Code Present |
+| 7 | Pricing Calculator | `/pricing-calculator` | Code Present |
+| 8 | Service Catalog | `/service-catalog` | Code Present |
+| 9 | Service Detail | `/service-detail` | Code Present |
+| 10 | Portfolio | `/portfolio` | Code Present |
+| 11 | Portfolio Detail | `/portfolio-detail` | Code Present |
+| 12 | Case Studies | `/case-studies` | Code Present |
+| 13 | Case Study Detail | `/case-study-detail` | Code Present |
+| 14 | Experience Center | `/experience-center` | Code Present |
+| 15 | Demo Gallery | `/demo-gallery` | Code Present |
+| 16 | Feature Explorer | `/feature-explorer` | Code Present |
+| 17 | Compare Plans | `/compare-plans` | Code Present |
+| 18 | Request a Website | `/request-a-website` | Code Present |
+| 19 | Get a Proposal | `/get-a-proposal` | Code Present |
+| 20 | Book Consultation | `/book-consultation` | Code Present |
+| 21 | Project Readiness | `/project-readiness` | Code Present |
+| 22 | Requirements Guide | `/requirements-guide` | Code Present |
+| 23 | Smart Order | `/smart-order` | Code Present |
+| 24 | Contact | `/contact` | Code Present |
+| 25 | FAQ | `/faq` | Code Present |
+| 26 | Help Center | `/help-center` | Code Present |
+| 27 | Help Article | `/help-article` | Code Present |
+| 28 | Journal | `/journal` | Code Present |
+| 29 | Article Detail | `/article-detail` | Code Present |
+| 30 | Announcements | `/announcements` | Code Present |
+| 31 | Careers | `/careers` | Code Present |
+| 32 | Partner Program | `/partner-program` | Code Present |
+| 33 | Become a Partner | `/become-a-partner` | Code Present |
+| 34 | Customer Stories | `/customer-stories` | Code Present |
+| 35 | Trust Center | `/trust-center` | Code Present |
+| 36 | Security Overview | `/security-overview` | Code Present |
+| 37 | Privacy Policy | `/privacy-policy` | Code Present |
+| 38 | Terms of Service | `/terms-of-service` | Code Present |
+| 39 | Cookie Policy | `/cookie-policy` | Code Present |
+| 40 | Refund Policy | `/refund-policy` | Code Present |
+| 41 | Cancellation Policy | `/cancellation-policy` | Code Present |
+| 42 | Data Processing Notice | `/data-processing-notice` | Code Present |
+| 43 | Ownership & Handover Policy | `/ownership-handover-policy` | Code Present |
+| 44 | AI Disclosure | `/ai-disclosure` | Code Present |
+| 45 | Accessibility Statement | `/accessibility-statement` | Code Present |
+| 46 | Sitemap | `/sitemap` | Code Present |
+| 47 | Search Results | `/search-results` | Code Present |
+| 48 | Language Selection | `/language-selection` | Code Present |
+| 49 | 404 Not Found | `/404-not-found` | Code Present |
+| 50 | Maintenance Notice | `/maintenance-notice` | Code Present |
 
 ### 02 Authentication & Identity — pages 51–68 (18)
 
@@ -697,6 +697,10 @@ Planned · Designed · In Development · Code Present · Setup Blocked · Tested
 | 559 | Cookie Preferences | `/cookie-preferences` | Planned |
 | 560 | Data Portability | `/data-portability` | Planned |
 | 561 | System Changelog | `/system-changelog` | Planned |
+
+## Public website first-slice note
+
+Pages 1–50 have a public route/page shell in the repository (existing pages retained; new public route templates added under `pages/`). `Code Present` confirms files exist only; it does not mean every form is connected to a backend, translated, legally approved, or production-tested. Related workflows remain subject to the feature and release registers.
 
 ## Registry count and implementation rule
 
