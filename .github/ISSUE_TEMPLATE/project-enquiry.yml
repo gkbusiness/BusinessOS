@@ -1,7 +1,6 @@
 name: Project enquiry
 description: Ask about a future BusinessOS project or partnership.
 title: "[Project enquiry]: "
-labels: ["public-enquiry"]
 body:
   - type: markdown
     attributes:
@@ -21,13 +20,6 @@ body:
       description: Share only information you are comfortable making public.
     validations:
       required: true
-  - type: input
-    id: reply
-    attributes:
-      label: Public reply preference (optional)
-      description: Do not post your personal email or phone number here. A private contact channel is not configured yet.
-    validations:
-      required: false
   - type: checkboxes
     id: consent
     attributes:
