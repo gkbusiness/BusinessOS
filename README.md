@@ -6,7 +6,7 @@ A connected business operating system and digital business platform. India-first
 
 ## Public website
 
-The public site includes Home, About, Platform, Solutions, Industries, FAQ, Help Center, Journal, Contact, policy drafts, SEO metadata, sitemap, robots and 404. Dedicated About and FAQ pages are `about.html` and `faq.html`. Desktop/mobile navigation and footer link to About, FAQ and Admin Control Center.
+The public site includes Home, About, Platform, Solutions, Industries, FAQ, Help Center, Journal, Contact, policy drafts, SEO metadata, sitemap, robots and 404. The `pages/` directory now lists all 561 page-registry entries across 25 divisions; registry-backed route shells are rendered by the shared `404.html` fallback where a standalone route file is not yet present. Dedicated About and FAQ pages are `about.html` and `faq.html`. Desktop/mobile navigation and footer link to About, FAQ and Admin Control Center.
 
 Public enquiry/bug/feature forms create GitHub issues. These submissions are public, not a private CRM inbox. Do not submit confidential or personal information.
 
