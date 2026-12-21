@@ -2,15 +2,19 @@
 
 A connected business operating system and digital business platform. India-first, mobile-first and designed for international expansion.
 
-> **Current status: public website foundation / early development.** This is not yet a complete production SaaS. Admin, customer, staff, CRM, billing, AI, Website Studio and automation capabilities remain planned until individually implemented and tested.
+> **Current status: early development.** The public website foundation is implemented on the development branch. BusinessOS is not yet a complete production SaaS. Admin, customer, staff, CRM, billing, AI, Website Studio and automation capabilities remain planned until individually implemented and tested.
 
-## Public website
+## Public website — Point 1
 
-Root-level `index.html`, `styles.css` and `app.js` form a static, human-authored website. The current public foundation includes Home, About, Platform, Solutions, Industries, Experience Center concept, Portfolio status, Pricing status, FAQ/Help, Legal status and Contact sections; responsive navigation; local light/dark preference; a Hindi/English toggle for primary navigation and hero copy; and reduced-motion-aware reveal effects.
+The static public website includes Home, About, Platform, Solutions, Industries, Experience Center concept, Portfolio status, Pricing status, FAQ, Help Center, Journal, Contact, legal-document drafts and bilingual Hindi/English page support. It includes responsive desktop/mobile navigation, local light/dark theme, reduced-motion-aware reveal effects, basic SEO metadata, JSON-LD, sitemap, robots and a 404 page.
 
-**Important limitations:** Hindi translation is not yet complete across the full page. Contact enquiries are not persisted. Registration, login, checkout, subscription, payment, blog/CMS, searchable help and legal documents are not active. The workspace preview is illustrative and intentionally shows no fabricated business metrics. The portfolio does not claim unverified customer work.
+Public enquiry, bug and product-feedback forms create GitHub issues. **These submissions are public, not private. Do not submit passwords, personal IDs, payment details or confidential customer information.** No private contact inbox or CRM integration is connected.
 
-See [PUBLIC-WEBSITE-CHECKLIST.md](PUBLIC-WEBSITE-CHECKLIST.md) for the Point 1 acceptance record and exit gate.
+Privacy, Terms, Service, Refund and Data Lifecycle pages are drafts only. They require qualified legal review and verified business identity/contact details before being treated as final policies or before customer data/payment collection begins.
+
+The Experience Center is a concept gallery, not a live builder. Pricing is not active. Portfolio content is not fabricated. Registration/login is deferred to Point 2 and will require real Supabase Auth.
+
+See [PUBLIC-WEBSITE-CHECKLIST.md](PUBLIC-WEBSITE-CHECKLIST.md) for the implementation record, automated checks and release blockers.
 
 ## GitHub Pages deployment
 
