@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4faf5"><meta name="description" content="Frequently asked questions about BusinessOS features, availability, accounts, privacy and development."><title>FAQ · BusinessOS</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="public-pages.css"><script src="public-pages.js" defer></script>
+</head>
+<body>
+<header class="public-header"><a class="brand" href="index.html"><span class="mark">B</span> BusinessOS</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="help/">Help</a><a href="admin.html">Admin</a></nav></header>
+<main class="public-page">
+<span class="eyebrow">BUSINESSOS · FAQ</span><h1>Frequently asked questions.</h1>
+<p>Clear answers about the product, current availability and what is needed before features can go live.</p>
+<div class="doc-warning">BusinessOS is under active development. Do not treat planned capabilities as available services.</div>
+<h2>Product and availability</h2>
+<details><summary>What is BusinessOS?</summary><p>BusinessOS is an India-first project to build a modular business operating system connecting customers, projects, websites, teams and operations.</p></details>
+<details><summary>Is the complete BusinessOS platform live?</summary><p>No. The public website is available as a static site. The broader SaaS platform is still being built and tested in stages.</p></details>
+<details><summary>Which features are available now?</summary><p>The repository includes public website pages and an early authentication, workspace and tenant-admin foundation. Backend use requires Supabase setup, migrations, deployed Edge Functions and verification.</p></details>
+<details><summary>Are CRM, customer portal, billing and AI tools working?</summary><p>These are not confirmed as production-ready. They must be implemented, connected to secure backend services and tested before being labelled live.</p></details>
+<details><summary>Does the Experience Center provide a live website builder?</summary><p>No. The current Experience Center content is illustrative. A live configurable builder is a future capability.</p></details>
+<h2>Accounts and administration</h2>
+<details><summary>How do I create an account?</summary><p>Use the Sign in link on the home page. Account registration requires a configured Supabase project and approved authentication settings.</p></details>
+<details><summary>Where is the Admin Control Center?</summary><p>Open <a href="admin.html">Admin Control Center</a>. It requires an authenticated account with an active Owner or Admin membership. The page link does not grant administrative permission.</p></details>
+<details><summary>Why might Admin show a setup or access message?</summary><p>The Supabase project URL and public key must be configured, required SQL migrations applied, and the admin-invite and admin-update-member Edge Functions deployed with server-side secrets. The service-role key must never be placed in browser code.</p></details>
+<h2>Privacy, payments and support</h2>
+<details><summary>Are payments or subscriptions active?</summary><p>No. Checkout and payment collection are not active. Do not send payment details through public GitHub forms.</p></details>
+<details><summary>Are the legal policy pages final?</summary><p>No. They are drafts and require qualified legal review and verified business details before customer onboarding or data collection.</p></details>
+<details><summary>How can I report a website problem?</summary><p>Use the public repository issue templates. Submissions are public, so do not include passwords, identity documents, financial details or confidential information.</p></details>
+<p><a href="index.html">← Back to BusinessOS home</a> · <a href="about.html">About BusinessOS →</a></p>
+</main>
+<footer class="public-footer">BusinessOS · Built with clarity. Designed for growth.</footer>
+</body></html>
