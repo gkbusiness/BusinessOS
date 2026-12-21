@@ -13,7 +13,7 @@ Fresh/empty BusinessOS project mein:
 
 ## 3. Authentication settings
 1. Authentication → Providers mein Email provider enable karo.
-2. Email confirmation enabled rakho.
+2. Email confirmation enabled rakho. Supabase Auth CAPTCHA/bot protection aur rate limits configure karo. Public signup code mein default se disabled hai; legal approval aur server-verified consent capture ke baad hi enable karna.
 3. Authentication → URL Configuration mein Site URL `https://gkbusiness.github.io/BusinessOS/` set karo.
 4. Redirect allowlist mein `https://gkbusiness.github.io/BusinessOS/auth.html` aur `https://gkbusiness.github.io/BusinessOS/auth.html?mode=recovery` add karo.
 5. Local testing ke liye exact local server URL add karo, jaise `http://localhost:5500/auth.html` aur recovery URL.
