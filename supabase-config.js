@@ -3,6 +3,8 @@
 // Never put service_role or secret keys in this file.
 export const SUPABASE_URL = "";
 export const SUPABASE_ANON_KEY = "";
+// Keep public registration disabled until approved legal terms and server-verified consent capture exist.
+export const ALLOW_PUBLIC_SIGNUP = false;
 
 function isPublicKey(key) {
   if (key.startsWith("sb_publishable_")) return true;
