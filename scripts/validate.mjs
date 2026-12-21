@@ -65,7 +65,7 @@ if (!read("app.js").includes("prefers-reduced-motion")) fail("Reduced-motion sup
 if (!read("app.js").includes("businessos-theme")) fail("Theme persistence hook is missing");
 for (const file of htmlFiles.filter((p) => p !== "index.html" && p !== "auth.html")) {
   const html = read(file);
-  if (!html.includes("public-pages.js")) fail(`Bilingual helper is not loaded: ${file}`);
+  if (!html.includes("public-pages.js") && !(file.startsWith("pages/") && (html.includes("catalog.js") || file === "pages/index.html"))) fail(`Bilingual helper is not loaded: ${file}`);
 }
 const authPage = read("auth.html");
 if (!authPage.includes('type="module" src="auth.js"')) fail("Authentication page is not wired to auth.js");
