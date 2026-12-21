@@ -72,7 +72,7 @@ if (!authPage.includes('type="module" src="auth.js"')) fail("Authentication page
 if (!read("auth.js").includes("signInWithPassword") || !read("auth.js").includes("signUp") || !read("auth.js").includes("resetPasswordForEmail") || !read("auth.js").includes("onAuthStateChange")) fail("Authentication flows are incomplete");
 const publicConfig = read("supabase-config.js");
 if (!publicConfig.includes("export const SUPABASE_URL =") || !publicConfig.includes("export const SUPABASE_ANON_KEY =")) fail("Supabase public config exports are missing");
-const configuredKey = (publicConfig.split("export const SUPABASE_ANON_KEY = ")[1]?.split(";")[0] || "").replaceAll("\\\"","").replaceAll("'","").trim();
+const configuredKey = (publicConfig.split("export const SUPABASE_ANON_KEY = ")[1]?.split(";")[0] || "").trim().slice(1, -1);
 if (configuredKey.startsWith("sb_secret_")) fail("A Supabase secret key must never appear in browser config");
 if (configuredKey.split(".").length === 3) {
   try {
