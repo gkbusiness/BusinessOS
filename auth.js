@@ -1,5 +1,5 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-import { SUPABASE_URL, SUPABASE_ANON_KEY, isSupabaseConfigured } from "./supabase-config.js";
+import { SUPABASE_URL, SUPABASE_ANON_KEY, ALLOW_PUBLIC_SIGNUP, isSupabaseConfigured } from "./supabase-config.js";
 
 const $ = (id) => document.getElementById(id);
 const message = $("auth-message");
@@ -148,8 +148,8 @@ if (!isSupabaseConfigured()) {
     });
   }
   $("tab-login").addEventListener("click", () => showMode("login"));
-  $("tab-signup").addEventListener("click", () => showMode("signup"));
-  $("forgot-link").addEventListener("click", () => showMode("recovery"));
+  $("tab-signup").addEventListener("click", () => { if (ALLOW_PUBLIC_SIGNUP) showMode("signup"); });
+  if (!ALLOW_PUBLIC_SIGNUP) {\n    $("tab-signup").hidden = true;\n    $("tab-signup").disabled = true;\n    $("auth-forms").querySelector(".auth-tabs").style.gridTemplateColumns = "1fr";\n  }\n  $("forgot-link").addEventListener("click", () => showMode("recovery"));
   $("back-to-login").addEventListener("click", () => showMode("login"));
   showMode(new URLSearchParams(location.search).get("mode") === "recovery" ? "new-password" : "login");
 } else {
