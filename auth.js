@@ -149,7 +149,12 @@ if (!isSupabaseConfigured()) {
   }
   $("tab-login").addEventListener("click", () => showMode("login"));
   $("tab-signup").addEventListener("click", () => { if (ALLOW_PUBLIC_SIGNUP) showMode("signup"); });
-  if (!ALLOW_PUBLIC_SIGNUP) {\n    $("tab-signup").hidden = true;\n    $("tab-signup").disabled = true;\n    $("auth-forms").querySelector(".auth-tabs").style.gridTemplateColumns = "1fr";\n  }\n  $("forgot-link").addEventListener("click", () => showMode("recovery"));
+  if (!ALLOW_PUBLIC_SIGNUP) {
+    $("tab-signup").hidden = true;
+    $("tab-signup").disabled = true;
+    $("auth-forms").querySelector(".auth-tabs").style.gridTemplateColumns = "1fr";
+  }
+  $("forgot-link").addEventListener("click", () => showMode("recovery"));
   $("back-to-login").addEventListener("click", () => showMode("login"));
   showMode(new URLSearchParams(location.search).get("mode") === "recovery" ? "new-password" : "login");
 } else {
