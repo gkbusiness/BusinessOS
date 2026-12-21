@@ -38,6 +38,26 @@ create table public.memberships (
 
 create index memberships_user_tenant_idx on public.memberships(user_id,tenant_id);
 
+-- The tenant creator becomes its first owner atomically.
+create or replace function public.add_tenant_creator_as_owner()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $
+begin
+  insert into public.memberships(tenant_id,user_id,role,status)
+  values(new.id,new.created_by,'owner','active');
+  return new;
+end;
+$;
+
+drop trigger if exists tenant_creator_membership on public.tenants;
+create trigger tenant_creator_membership
+after insert on public.tenants
+for each row execute procedure public.add_tenant_creator_as_owner();
+
+
 create table public.customers (
   id uuid primary key default gen_random_uuid(),
   tenant_id uuid not null references public.tenants(id) on delete cascade,
@@ -257,8 +277,8 @@ create policy "Admins delete tasks" on public.tasks
 for delete to authenticated using (public.has_tenant_role(tenant_id,array['owner','super_admin','admin']::public.member_role[]));
 
 -- Public form accepts enquiries; only trusted backend/admin may read them.
-create policy "Anyone can submit contact enquiry" on public.contact_enquiries
-for insert to anon,authenticated with check (true);
+-- Public enquiries must be submitted through a rate-limited Edge Function.
+-- Do not grant direct anonymous table writes from the browser.
 create policy "No public enquiry reads" on public.contact_enquiries
 for select to authenticated using (false);
 
@@ -273,7 +293,7 @@ grant select,insert,update,delete on public.customers to authenticated;
 grant select,insert,update,delete on public.leads to authenticated;
 grant select,insert,update,delete on public.projects to authenticated;
 grant select,insert,update,delete on public.tasks to authenticated;
-grant insert on public.contact_enquiries to anon,authenticated;
+-- Contact enquiry inserts are intentionally withheld from browser roles.
 grant select on public.activity_logs to authenticated;
 
 -- Never place the Supabase service_role key in browser JavaScript.
