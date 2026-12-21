@@ -1,42 +1,48 @@
 # Supabase setup for BusinessOS (Hindi)
 
 ## 1. Project banao
-1. Supabase dashboard par account/project create karo.
-2. Region choose karte waqt apne users ke kareeb region ko preference do.
-3. Strong database password ko password manager mein rakho; GitHub par kabhi commit mat karo.
-4. Project ready hone par SQL Editor kholo.
+1. Supabase dashboard par naya project create karo.
+2. Region apne primary users ke kareeb choose karo; availability, data residency aur pricing verify karo.
+3. Strong database password password manager mein rakho; GitHub par kabhi commit mat karo.
 
-## 2. Database schema lagao
-1. Repository ke `supabase/schema.sql` ko kholo.
-2. Poora SQL copy karke Supabase SQL Editor mein paste karo.
-3. Run karne se pehle confirm karo ki yeh naya/empty BusinessOS project hai. Existing production database par bina migration review ke mat chalao.
-4. Run karo aur output/errors check karo.
-5. Table Editor mein profiles, tenants, memberships, customers, leads, projects, tasks, contact_enquiries aur activity_logs tables verify karo.
-6. Authentication settings mein email confirmation aur redirect URLs ko apne actual deployed domain ke mutabik configure karo.
+## 2. Database schema aur migration
+Fresh/empty BusinessOS project mein:
+1. SQL Editor kholo aur `supabase/schema.sql` run karo.
+2. Phir `supabase/migrations/202612210001_auth_tenant_integrity.sql` run karo.
+3. Tables, RLS aur triggers verify karo. Existing production DB par bina migration review ke base schema dobara mat chalao.
 
-## 3. Keys ka sahi istemal
-- Browser mein sirf Supabase Project URL aur anon/publishable key use ki ja sakti hai; RLS policies ke bina data access enable mat karo.
-- `service_role` / secret key sirf trusted server-side Edge Functions ya secret manager mein rahegi.
-- Koi bhi key, password ya customer data GitHub commit mein mat daalo.
-- Is repository mein abhi production Supabase credentials configured nahi hain.
+## 3. Authentication settings
+1. Authentication → Providers mein Email provider enable karo.
+2. Email confirmation enabled rakho.
+3. Authentication → URL Configuration mein Site URL `https://gkbusiness.github.io/BusinessOS/` set karo.
+4. Redirect allowlist mein `https://gkbusiness.github.io/BusinessOS/auth.html` aur `https://gkbusiness.github.io/BusinessOS/auth.html?mode=recovery` add karo.
+5. Local testing ke liye exact local server URL add karo, jaise `http://localhost:5500/auth.html` aur recovery URL.
+6. Production se pehle custom SMTP/email sender, sender-domain verification aur delivery limits review karo.
 
-## 4. Important security behavior
-- Tenant creator automatically first Owner membership paata hai.
-- Tenant-owned records RLS aur membership helper functions se protected hain.
-- Contact enquiry table par direct browser insert intentionally disabled hai. Public form ko rate-limited Supabase Edge Function ke through implement karna hoga.
-- Membership invitation/role changes ko production mein trusted admin Edge Function se karna hai.
-- Service-role key kabhi frontend JavaScript mein nahi.
+## 4. Browser client configuration
+Repository mein `supabase-config.js` kholo:
+- `SUPABASE_URL` mein Project URL.
+- `SUPABASE_ANON_KEY` mein publishable key (ya legacy anon/public key).
 
-## 5. Abhi kya implemented nahi hai
-Schema starter scope hai: authentication profile trigger, tenants/memberships, customers, leads, projects, tasks, contact enquiries aur activity log. Quotations, invoices, payment provider, support, notifications, AI usage, automation, file storage policies aur Website Studio tables agle migrations mein aayenge.
+Yeh public browser configuration hai. **Service-role/secret key kabhi yahan nahi.** Privileged keys sirf server-side secret manager/Edge Functions mein.
+
+## 5. Security behavior
+- Auth user create hone par profile trigger profile record banata hai.
+- Tenant creator first Owner membership paata hai.
+- Membership/role writes browser se blocked hain.
+- Project/customer/task/assignee relationships same tenant mein validate hote hain.
+- Public contact enquiries ke liye direct anonymous table writes disabled hain; rate-limited Edge Function abhi implement honi baaki hai.
+
+Detailed steps and test checklist: `AUTHENTICATION-SETUP-HI.md`.
 
 ## 6. Verification checklist
-- [ ] SQL fresh Supabase project mein error-free execute hua.
-- [ ] New Auth user ka profile trigger verify hua.
-- [ ] Tenant create karne par creator Owner membership verify hui.
-- [ ] Do alag test users/tenants se cross-tenant read/write denial test hua.
-- [ ] Anonymous browser se private tables access denied.
-- [ ] Secret scan mein koi credential commit nahi.
-- [ ] Backup/restore and migration rollback process documented.
+- [ ] Base schema and migration execute without error.
+- [ ] Email signup, verification, sign-in, reset and sign-out work.
+- [ ] Session persists and expires as expected.
+- [ ] New user profile trigger works.
+- [ ] Anonymous access to private tables is denied.
+- [ ] Cross-tenant read/write and cross-tenant foreign references fail.
+- [ ] Browser cannot create/promote memberships.
+- [ ] No secret keys are present in client files or Git history.
 
-Schema ko production-ready declare karne se pehle Supabase project par actual execution aur security tests zaroori hain.
+Supabase project credentials have not yet been configured in this repository. Until real end-to-end checks pass, Authentication remains In Development, not Functional/Released.
