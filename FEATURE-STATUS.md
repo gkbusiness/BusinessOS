@@ -1,27 +1,31 @@
 # BusinessOS Feature Status
 
-Status is evidence-based. The repository currently contains a public website foundation and an initial backend schema; it is not a complete production SaaS.
+Status is evidence-based. The public website implementation is on the development branch; the full BusinessOS application is not a production SaaS.
 
 | Area | Status | Evidence / limitation |
 |---|---|---|
-| Public website structure | In Development | Home, About, Platform, Solutions, Industries, Experience Center, Portfolio status, Pricing status, FAQ/Help, Legal status and Contact sections authored; visual/browser QA pending |
-| Public website contact workflow | Planned | No persistent enquiry form or configured business contact endpoint |
-| Public website registration/login | Planned | No real identity integration |
-| Public website SEO | In Development | Description and Open Graph metadata added; sitemap, robots, canonical and structured data pending |
-| Responsive desktop top navigation | In Development | No permanent sidebar; desktop top navigation authored; device QA pending |
-| Responsive mobile navigation | Functional (static) | Expand/collapse and close behavior authored; real-device QA pending |
-| Mobile bottom navigation | Functional (static) | In-page anchors authored; real-device QA pending |
-| Light/dark theme | Functional (local) | Browser localStorage; not account-synced; cross-browser QA pending |
-| Hindi/English | In Development | Language toggle works for primary navigation and hero copy only; full-page translation is incomplete |
-| Scroll reveal motion | Functional (basic) | IntersectionObserver and reduced-motion fallback authored; performance QA pending |
-| Accessibility | In Development | Skip link, semantic landmarks and visible focus styles; keyboard/screen-reader/contrast testing pending |
-| Admin authentication | Planned | No backend/auth connection |
-| Customer and staff portals | Planned | No identity or persistent application data |
-| Database / RLS / tenancy | In Development | Initial Supabase schema authored; not executed or security-tested in a live project |
+| Public website content | Implemented | Home, About, Platform, Solutions, Industries, Experience concept, Portfolio status, Pricing status, FAQ, Help, Journal and Contact sections |
+| Public project enquiry | Functional (public) | GitHub issue form; submissions are public, not private CRM records |
+| Website bug / product feedback | Functional (public) | GitHub issue templates |
+| Help Center | Functional (static) | Static FAQs and product availability information; no search/ticket backend |
+| Journal / Blog | Functional (static) | Three original articles; no CMS |
+| Legal documents | Drafted, not approved | Privacy, Terms, Service, Refund and Data Lifecycle drafts; legal review and verified business details required |
+| Hindi/English public pages | Implemented | Main site and secondary pages use local bilingual text dictionaries; proofreading remains |
+| SEO foundation | Implemented | Description, Open Graph, canonical, JSON-LD, sitemap, robots and 404 |
+| Responsive desktop navigation | Implemented | Horizontal navigation; browser/device QA pending |
+| Mobile menu and bottom navigation | Functional (static) | Local in-page navigation behavior; device QA pending |
+| Light/dark theme | Functional (local) | Browser localStorage; not account-synced |
+| Scroll reveal motion | Functional (basic) | IntersectionObserver and reduced-motion fallback |
+| Accessibility | In Development | Skip link, semantic landmarks, focus styles and reduced motion; full audit pending |
+| Pricing / checkout | Deferred | No approved plan configuration or payment integration |
+| Portfolio / testimonials | Deferred | No verified client work; no fabricated case studies |
+| Registration / login | Planned — Point 2 | No Supabase Auth integration yet |
+| Admin, customer and staff portals | Planned | No complete authenticated application |
+| Database / RLS / tenancy | In Development | Initial Supabase schema exists; not live-tested |
 | CRM / projects / billing | Planned | No live workflows |
 | AI gateway and agents | Planned | No provider or secure inference connection |
-| Website Studio / Experience Center | Planned | Concept presentation only; no live builder/demo engine |
+| Website Studio / Experience Center engine | Planned | Concept presentation only; no builder engine |
 | Automation / analytics | Planned | No execution engine or production analytics |
-| Production release | Planned | No production release approval or full QA evidence |
+| Production release | Not Released | Requires browser, accessibility, legal, privacy, security and deployment gates |
 
-Functional status requires real behavior. Tested requires repeatable test evidence. Released requires production deployment and approval. Synthetic or illustrative content must remain labelled.
+Functional status requires actual behavior. Tested requires repeatable test evidence. Released requires production deployment and approval. Illustrative content, planned features and legal drafts must remain clearly labelled.
