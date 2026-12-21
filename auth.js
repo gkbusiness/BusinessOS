@@ -15,6 +15,8 @@ const hindi = {
   "← Back to website":"← वेबसाइट पर वापस जाएँ",
   "SECURE WORKSPACE ACCESS":"सुरक्षित वर्कस्पेस एक्सेस",
   "Welcome to BusinessOS":"BusinessOS में आपका स्वागत है",
+  "Authentication is not connected. The account forms will become active after Supabase configuration.":"Authentication कनेक्ट नहीं है। Supabase सेटअप के बाद लॉगिन और रिकवरी उपलब्ध होंगे; नया रजिस्ट्रेशन अभी बंद है.",
+  "New account registration is paused until legal approval and secure consent recording are complete.":"कानूनी मंज़ूरी और सुरक्षित consent रिकॉर्डिंग पूरी होने तक नया रजिस्ट्रेशन बंद है.",
   "Create your BusinessOS account":"अपना BusinessOS अकाउंट बनाएँ",
   "Use an email address you can verify.":"ऐसा ईमेल पता दें जिसे आप verify कर सकें।",
   "We’ll send a secure password reset link if the account is eligible.":"यदि अकाउंट उपलब्ध है तो सुरक्षित पासवर्ड रीसेट लिंक भेजेंगे।",
@@ -158,6 +160,7 @@ if (!isSupabaseConfigured()) {
   $("forgot-link").addEventListener("click", () => showMode("recovery"));
   $("back-to-login").addEventListener("click", () => showMode("login"));
   showMode(new URLSearchParams(location.search).get("mode") === "recovery" ? "new-password" : "login");
+  showMessage("Authentication is not connected. The account forms will become active after Supabase configuration.", "info");
 } else {
   configWarning.style.display = "none";
   supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
