@@ -1,7 +1,6 @@
 name: Public website bug
 description: Report a reproducible issue on the BusinessOS public website.
 title: "[Website bug]: "
-labels: ["website-bug"]
 body:
   - type: markdown
     attributes:
