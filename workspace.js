@@ -162,6 +162,8 @@ async function selectTenant(tenantId) {
   const membership=memberships.find(item=>item.tenant_id===tenantId);
   if(!membership)return;
   activeTenant=tenantId;activeRole=membership.role;
+  const adminLink=$("workspace-admin-link");
+  if(adminLink)adminLink.hidden=!['owner','admin'].includes(activeRole);
   picker.value=tenantId;
   $("workspace-title").textContent=membership.tenants.name;
   $("workspace-role").textContent=membership.role.replaceAll("_"," ");
