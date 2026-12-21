@@ -139,7 +139,10 @@ const hi={
 "Legal and data questions":"कानूनी और डेटा संबंधी सवाल","Privacy":"प्राइवेसी","Terms":"शर्तें","Service":"सेवा","Refunds":"रिफंड","and":"और","Data lifecycle":"डेटा जीवनचक्र",
 "BusinessOS Help Center":"BusinessOS सहायता केंद्र","Ideas for more connected work":"बेहतर जुड़े हुए काम के विचार",
 "PRODUCT GUIDE":"उत्पाद गाइड","ENGINEERING GUIDE":"इंजीनियरिंग गाइड","DESIGN GUIDE":"डिज़ाइन गाइड",
-"BusinessOS Journal · Product guide":"BusinessOS जर्नल · उत्पाद गाइड","BusinessOS Journal · Engineering guide":"BusinessOS जर्नल · इंजीनियरिंग गाइड","BusinessOS Journal · Design guide":"BusinessOS जर्नल · डिज़ाइन गाइड"
+"BusinessOS Journal · Product guide":"BusinessOS जर्नल · उत्पाद गाइड","BusinessOS Journal · Engineering guide":"BusinessOS जर्नल · इंजीनियरिंग गाइड" ,"BusinessOS Journal · Design guide":"BusinessOS जर्नल · डिज़ाइन गाइड",
+". Please avoid posting private information or security vulnerabilities in a public issue; responsible disclosure instructions must be added before security reports are invited.":"। सार्वजनिक इश्यू में निजी जानकारी या सुरक्षा कमजोरी पोस्ट न करें। सुरक्षा रिपोर्ट आमंत्रित करने से पहले जिम्मेदार खुलासे के निर्देश जोड़ना ज़रूरी है।",
+". These are not final legal policies and must be reviewed before customer onboarding.":"। ये अंतिम कानूनी नीतियाँ नहीं हैं और ग्राहक जोड़ने से पहले इनकी समीक्षा आवश्यक है।",
+"Help Center":"सहायता केंद्र"
 
 };
 const originalTitle=document.title;
