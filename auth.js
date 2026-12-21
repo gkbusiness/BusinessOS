@@ -137,8 +137,8 @@ if (!isSupabaseConfigured()) {
       showSignedIn(result.user);
       showMessage("Your account was created and a session is active.", "success");
     } else {
-      showMessage("Account request received. Check your email and use the verification link to activate sign-in.", "success");
       showMode("login");
+      showMessage("Account request received. Check your email and use the verification link to activate sign-in.", "success");
     }
   });
 
@@ -166,8 +166,8 @@ if (!isSupabaseConfigured()) {
     setBusy(form, false);
     if (error) return showMessage(friendlyError(error), "error");
     recoverySession = false;
-    showMessage("Password updated. Your account is ready to use.", "success");
     showMode("login");
+    showMessage("Password updated. Your account is ready to use.", "success");
   });
 
   $("signout-button").addEventListener("click", async () => {
