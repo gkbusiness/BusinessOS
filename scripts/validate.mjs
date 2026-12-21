@@ -14,7 +14,7 @@ const htmlFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".html" &
 const cssFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".css");
 const jsFiles = walk(".").filter((p) => extname(p).toLowerCase() === ".js");
 
-for (const path of ["index.html", "styles.css", "app.js", "public-pages.css", "public-pages.js", "supabase/schema.sql"]) {
+for (const path of ["index.html", "styles.css", "app.js", "public-pages.css", "public-pages.js", "supabase/schema.sql", "auth.html", "auth.js", "supabase-config.js", "supabase/migrations/202612210001_auth_tenant_integrity.sql"]) {
   if (!existsSync(join(root, path))) fail(`Required file is missing: ${path}`);
 }
 const sql = read("supabase/schema.sql");
@@ -59,10 +59,15 @@ if (!home.includes('href="styles.css"') || !home.includes('src="app.js"')) fail(
 if (!home.includes('id="language-toggle"') || !read("app.js").includes("const hi=")) fail("Main-site bilingual language toggle is missing");
 if (!read("app.js").includes("prefers-reduced-motion")) fail("Reduced-motion support is missing");
 if (!read("app.js").includes("businessos-theme")) fail("Theme persistence hook is missing");
-for (const file of htmlFiles.filter((p) => p !== "index.html")) {
+for (const file of htmlFiles.filter((p) => p !== "index.html" && p !== "auth.html")) {
   const html = read(file);
   if (!html.includes("public-pages.js")) fail(`Bilingual helper is not loaded: ${file}`);
 }
+const authPage = read("auth.html");
+if (!authPage.includes('type="module" src="auth.js"')) fail("Authentication page is not wired to auth.js");
+if (!read("auth.js").includes("signInWithPassword") || !read("auth.js").includes("signUp") || !read("auth.js").includes("resetPasswordForEmail") || !read("auth.js").includes("onAuthStateChange")) fail("Authentication flows are incomplete");
+if (!read("supabase-config.js").includes('export const SUPABASE_URL = "";') || !read("supabase-config.js").includes('export const SUPABASE_ANON_KEY = "";')) fail("Supabase public config placeholders must remain empty until the owner configures them");
+if (/service[_-]?role\\s*[:=]/i.test(read("supabase-config.js"))) fail("A privileged service-role credential must never appear in browser config");
 const sitemap = read("sitemap.xml");
 for (const match of sitemap.matchAll(/<loc>(https:\/\/gkbusiness\.github\.io\/BusinessOS\/[^<]*)<\/loc>/g)) {
   const urlPath = new URL(match[1]).pathname.replace(/^\/BusinessOS\//, "");
