@@ -70,8 +70,17 @@ for (const file of htmlFiles.filter((p) => p !== "index.html" && p !== "auth.htm
 const authPage = read("auth.html");
 if (!authPage.includes('type="module" src="auth.js"')) fail("Authentication page is not wired to auth.js");
 if (!read("auth.js").includes("signInWithPassword") || !read("auth.js").includes("signUp") || !read("auth.js").includes("resetPasswordForEmail") || !read("auth.js").includes("onAuthStateChange")) fail("Authentication flows are incomplete");
-if (!read("supabase-config.js").includes('export const SUPABASE_URL = "";') || !read("supabase-config.js").includes('export const SUPABASE_ANON_KEY = "";')) fail("Supabase public config placeholders must remain empty until the owner configures them");
-if (/service[_-]?role\\s*[:=]/i.test(read("supabase-config.js"))) fail("A privileged service-role credential must never appear in browser config");
+const publicConfig = read("supabase-config.js");
+if (!publicConfig.includes("export const SUPABASE_URL =") || !publicConfig.includes("export const SUPABASE_ANON_KEY =")) fail("Supabase public config exports are missing");
+const configuredKey = publicConfig.match(/SUPABASE_ANON_KEY\\s*=\\s*["']([^"']*)["']/)?.[1] || "";
+if (configuredKey.startsWith("sb_secret_")) fail("A Supabase secret key must never appear in browser config");
+if (configuredKey.split(".").length === 3) {
+  try {
+    const payload = JSON.parse(Buffer.from(configuredKey.split(".")[1], "base64url").toString("utf8"));
+    if (payload.role !== "anon") fail("Only a Supabase anon public JWT is allowed in browser config");
+  } catch { fail("Supabase JWT public key could not be parsed"); }
+}
+
 const sitemap = read("sitemap.xml");
 for (const match of sitemap.matchAll(/<loc>(https:\/\/gkbusiness\.github\.io\/BusinessOS\/[^<]*)<\/loc>/g)) {
   const urlPath = new URL(match[1]).pathname.replace(/^\/BusinessOS\//, "");
