@@ -19,7 +19,7 @@ Status is evidence-based. The public website implementation is on the developmen
 | Accessibility | In Development | Skip link, semantic landmarks, focus styles and reduced motion; full audit pending |
 | Pricing / checkout | Deferred | No approved plan configuration or payment integration |
 | Portfolio / testimonials | Deferred | No verified client work; no fabricated case studies |
-| Registration / login | In Development — Point 2 | Supabase Auth UI and client flows added; project URL/key blank, so not live or end-to-end tested |
+| Registration / login | In Development — Point 2 | Supabase Auth UI, email sign-in, signup flow, recovery, session handling and bilingual UI added. Project URL/key blank; public signup intentionally gated pending legal approval and server-verified consent. Not live or end-to-end tested |
 | Admin, customer and staff portals | Planned | No complete authenticated application |
 | Database / RLS / tenancy | In Development | Initial schema plus tenant relationship integrity migration; not run against a live project |
 | CRM / projects / billing | Planned | No live workflows |
