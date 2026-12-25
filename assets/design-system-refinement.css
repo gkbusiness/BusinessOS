@@ -1,3 +1,4 @@
+@import url('uiux-pro-max.css');
 /* BusinessOS design system refinement — original visual language, not a vendor clone. */
 :root{
  --bos-motion-fast:160ms;--bos-motion-base:240ms;--bos-motion-slow:420ms;
