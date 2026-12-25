@@ -1,0 +1,24 @@
+:root {
+  --ux-color-primary: #0F172A;
+  --ux-color-primary-hover: #1E293B;
+  --ux-color-accent: #2563EB;
+  --ux-color-accent-hover: #1D4ED8;
+  --ux-color-positive: #0F766E;
+  --ux-color-canvas: #F8FAFC;
+  --ux-color-surface: #FFFFFF;
+  --ux-color-surface-muted: #F1F5F9;
+  --ux-color-text: #0F172A;
+  --ux-color-muted: #64748B;
+  --ux-color-border: #E2E8F0;
+  --ux-color-border-strong: #CBD5E1;
+  --ux-color-danger: #B91C1C;
+  --ux-color-focus: #2563EB;
+  --ux-radius-sm: 10px;
+  --ux-radius-md: 14px;
+  --ux-radius-lg: 20px;
+  --ux-radius-xl: 26px;
+  --ux-motion-fast: 160ms;
+  --ux-motion-base: 220ms;
+  --ux-font-heading: "Space Grotesk", sans-serif;
+  --ux-font-body: "DM Sans", sans-serif;
+}

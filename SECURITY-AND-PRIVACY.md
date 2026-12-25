@@ -1,42 +1,34 @@
-# Security and privacy baseline
+# BusinessOS — Security and Privacy Baseline
 
-## Repository safety
-- Never commit API keys, tokens, passwords, private keys, customer records or production database dumps.
-- Use environment variables and a secret manager in backend deployment.
-- Review commits before pushing; rotate any secret accidentally exposed.
-- GitHub Pages is static hosting, not a secure backend or database.
+**Status:** required controls; this document does not prove they are implemented.
 
-## Authentication and authorization
-- Use a maintained authentication library where possible.
-- Store passwords only with a modern password hashing function (never plaintext).
-- Use secure, HttpOnly, SameSite cookies for browser sessions where appropriate.
-- Enforce authorization server-side on every protected action.
-- Apply least privilege; owner, admin, customer and staff scopes are distinct.
-- Add MFA for privileged accounts where feasible.
+## Identity and access
+Use a proven password hash (Argon2id preferred); never store plaintext/reversible passwords. Use Secure, HttpOnly, SameSite browser cookies; rotate sessions after login/privilege changes and revoke on logout/recovery. Support MFA and safe recovery. Enforce authorization on every request and job; default deny and least privilege.
 
 ## Tenant isolation
-- Every tenant-owned record must carry a tenant/workspace boundary.
-- Enforce tenant scope in backend queries and authorization checks.
-- Never trust a tenant ID supplied by the browser without verifying membership.
-- Add automated tests attempting cross-tenant access.
+Derive tenant context from verified membership. Scope every query, write, export, file, cache, notification and queued job. Never trust a client tenant ID without membership validation. Add cross-tenant denial tests for every resource. Audit platform support access.
 
-## Sensitive operations
-Require explicit permission and, where appropriate, human confirmation for messaging, payment actions, pricing changes, exports, deletion, publishing and integrations.
+## Application and API
+Validate untrusted input; use CSRF protection where cookie-authenticated mutations require it; apply rate/request limits, secure headers and restrictive CORS. Use parameterized SQL, contextual output encoding and safe sanitization. Verify webhook signatures and make processing idempotent. Never expose stack traces or secrets.
 
-## Data protection
-- Define data categories, purposes, retention and deletion rules.
-- Collect only necessary data.
-- Provide access/export/deletion request processes.
-- Keep audit logs for privileged actions without logging secrets.
-- Encrypt data in transit and protect stored data according to deployment capabilities.
-- Establish backups and periodically test restoration.
+## Data and files
+TLS in transit; encryption at rest through platform/database/storage controls. Private object storage, short-lived signed links and tenant-scoped authorization. Define retention/export/correction/deletion. Keep production data out of fixtures/logs. Encrypt, restrict and restore-test backups.
 
-## AI safety and governance
-- Restrict tools by role and task.
-- Treat retrieved documents and external content as untrusted data.
-- Do not allow AI to independently move money, change prices, export sensitive records or send bulk messages.
-- Log tool execution and require human approval for consequential actions.
-- Evaluate grounding, hallucinations, prompt injection, privacy leakage and language quality.
+## AI and automation
+Treat prompts, retrieved documents and tool outputs as untrusted. Check user/tenant permissions before retrieval and tool execution. Use allowlists and least-privilege credentials. Require human approval for financial, external communication, deletion, publishing or permission changes. Avoid logging secrets or unnecessary personal data.
 
-## Release gate
-Threat review, dependency/license review, access-control tests, tenant-isolation tests, input validation, rate limits, backup/restore test, accessibility, mobile and human approval.
+## Supply chain and operations
+Pin/review dependencies; automate vulnerability alerts; run secret and dependency scans in CI. Store secrets in deployment secret stores and rotate exposures. Maintain audit logs, monitoring, incident response, rollback and tested recovery.
+
+## Release gates
+- [ ] Authentication/session tests pass.
+- [ ] Authorization covers each role/action.
+- [ ] Cross-tenant tests cover APIs, files, jobs, exports and caches.
+- [ ] Input validation, CSRF, XSS and rate limits reviewed.
+- [ ] Dependency/secret scans pass and findings triaged.
+- [ ] Backup restore drill complete.
+- [ ] AI tools have permission checks and approval gates.
+- [ ] Privacy, retention and deletion documented.
+- [ ] No unresolved critical/high issue without explicit risk sign-off.
+
+Do not claim penetration testing or compliance certification without a scoped assessment.

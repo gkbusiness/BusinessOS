@@ -1,53 +1,61 @@
-# Requirements register
+# BusinessOS — Requirements Register
 
-Use one row per independently testable requirement. Expand the register as implementation starts.
+Status: PLANNED (not implemented), IN-PROGRESS (active evidence), VERIFIED (code and tests reviewed), BLOCKED (dependency/decision missing).
 
-| ID | Area | Requirement | Initial status | Acceptance evidence |
-|---|---|---|---|---|
-| BOS-001 | Brand | Product name is BusinessOS | Approved direction | Brand review |
-| BOS-002 | Navigation | No permanent left sidebar | Approved direction | Desktop/mobile review |
-| BOS-003 | Localization | Full Hindi and English support | Planned | Translation coverage report |
-| BOS-004 | UI | Responsive top navigation and mobile navigation | Foundation prototype | Device tests |
-| BOS-005 | Design | Shared design tokens and component library | Planned | Component catalogue |
-| BOS-006 | Identity | Secure signup/login/session lifecycle | Planned | Auth and security tests |
-| BOS-007 | Access | Owner/Admin/Customer/Staff scoped permissions | Planned | Permission matrix tests |
-| BOS-008 | Tenancy | Strict tenant data isolation | Planned | Cross-tenant security tests |
-| BOS-009 | Customer | Customer portal and project tracking | Planned | End-to-end workflow tests |
-| BOS-010 | Admin | Scoped admin control center and audit | Planned | Role and audit tests |
-| BOS-011 | Staff | Assigned-work workspace | Planned | Permission/workflow tests |
-| BOS-012 | Website | Website Studio and publishing lifecycle | Planned | Published-site acceptance tests |
-| BOS-013 | Experience | Demo registry and quality gates | Planned | L5 review record |
-| BOS-014 | CRM | Lead capture and customer pipeline | Planned | CRM workflow tests |
-| BOS-015 | Billing | Quotes, invoices and provider integration | Planned | Provider sandbox and reconciliation tests |
-| BOS-016 | AI | Model gateway and specialist agents | Planned | Evaluation benchmark |
-| BOS-017 | AI | Verified knowledge retrieval with citations | Planned | Grounding evaluation |
-| BOS-018 | Growth | Authorized lead discovery and content workflows | Planned | API permission review |
-| BOS-019 | Sales | Ethical sales preparation and follow-up | Planned | Content approval |
-| BOS-020 | Academy | Separate internal and customer learning spaces | Planned | Access-boundary tests |
-| BOS-021 | Motion | Motion profiles and reduced-motion support | Planned | Accessibility/performance tests |
-| BOS-022 | Security | Audit, rate limits, backups and incident process | Planned | Security review and restore drill |
-| BOS-023 | Privacy | Consent, export and deletion workflows | Planned | Data lifecycle tests |
-| BOS-024 | Enterprise | Multi-branch, integrations and reporting | Planned | Enterprise acceptance suite |
-| BOS-025 | Governance | Feature flags, release approvals and rollback | Planned | Release drill |
+| ID | Requirement / acceptance condition | Priority | Status |
+|---|---|---|---|
+| BOS-001 | Hindi and English across product surfaces | P0 | PLANNED |
+| BOS-002 | No sidebar in any screen/state/demo/viewport | P0 | PLANNED |
+| BOS-003 | Light-first responsive UI; optional dark mode | P0 | PLANNED |
+| BOS-004 | Keyboard, focus, semantics and reduced motion | P0 | PLANNED |
+| BOS-005 | Modular monolith with domain boundaries | P0 | PLANNED |
+| BOS-006 | Secure registration, login, logout and recovery | P0 | IN-PROGRESS |
+| BOS-007 | Session rotation, expiry and revocation | P0 | PLANNED |
+| BOS-008 | MFA and recovery controls | P1 | PLANNED |
+| BOS-009 | Organizations, branches, memberships, invitations | P0 | IN-PROGRESS |
+| BOS-010 | Server-side role and permission enforcement | P0 | IN-PROGRESS |
+| BOS-011 | Tenant isolation across data, files and jobs | P0 | PLANNED |
+| BOS-012 | Versioned migrations, constraints and rollback | P0 | PLANNED |
+| BOS-013 | Versioned API, validation, pagination, stable errors | P0 | PLANNED |
+| BOS-014 | Auditable security and business events | P0 | PLANNED |
+| BOS-015 | Encrypted backup and tested restore | P0 | PLANNED |
+| BOS-016 | Private file storage and tenant-scoped access | P1 | PLANNED |
+| BOS-017 | CRM: leads, contacts, accounts, activities, pipeline | P1 | PLANNED |
+| BOS-018 | Projects, milestones, tasks, assignments, comments | P1 | PLANNED |
+| BOS-019 | Quotes, orders, invoices and expenses | P1 | PLANNED |
+| BOS-020 | Products, inventory, vendors and fulfillment | P2 | PLANNED |
+| BOS-021 | Customer portal and support requests | P1 | IN-PROGRESS |
+| BOS-022 | Website pages, forms, assets and publishing | P2 | PLANNED |
+| BOS-023 | Campaigns, lead capture and analytics | P2 | PLANNED |
+| BOS-024 | Staff lifecycle, knowledge base and academy | P2 | PLANNED |
+| BOS-025 | Provider-neutral AI gateway with policy/usage controls | P2 | PLANNED |
+| BOS-026 | Central application API and service layer | P0 | PLANNED |
+| BOS-027 | PostgreSQL schema and migrations | P0 | PLANNED |
+| BOS-028 | Session lifecycle and credential protection | P0 | PLANNED |
+| BOS-029 | Role, permission and scope engine | P0 | PLANNED |
+| BOS-030 | Automated cross-tenant isolation tests | P0 | PLANNED |
+| BOS-031 | OpenAPI contract and API integration tests | P1 | PLANNED |
+| BOS-032 | Audit events with actor, tenant and timestamp | P1 | PLANNED |
+| BOS-033 | Locale resources and translation completeness checks | P0 | PLANNED |
+| BOS-034 | Shared design tokens and accessible components | P0 | PLANNED |
+| BOS-035 | Owner/admin workspace with top navigation and tabs | P1 | IN-PROGRESS |
+| BOS-036 | Customer workspace with scoped data | P1 | IN-PROGRESS |
+| BOS-037 | Staff workspace with permission-limited tasks | P1 | PLANNED |
+| BOS-038 | CRM/project workflows with audit history | P1 | PLANNED |
+| BOS-039 | Plan entitlements and provider-backed billing | P2 | PLANNED |
+| BOS-040 | Backup, restore and recovery drills | P1 | PLANNED |
+| BOS-041 | AI tool permissions, approvals and telemetry | P2 | PLANNED |
+| BOS-042 | Durable workflows, retries and idempotency | P2 | PLANNED |
+| BOS-043 | Safe website publishing, revisions and rollback | P2 | PLANNED |
+| BOS-044 | CI, browser tests and security regression suite | P0 | PLANNED |
 
-## Status policy
-Do not move a requirement to Functional without implementation evidence. Do not move it to Tested without test results. Do not move it to Released without approval and a version.
+P0 items block production. VERIFIED requires code and test evidence. UI-only hiding never enforces permissions or plan limits. Every tenant-scoped endpoint needs positive and cross-tenant-denial tests.
 
-## Public website acceptance requirements (Point 1)
 
-| ID | Area | Requirement | Status | Acceptance evidence |
-|---|---|---|---|---|
-| PUB-001 | Public website | Home, About, Platform, Solutions and Industries pages/sections | Implemented | `index.html`; static validation |
-| PUB-002 | Public website | Honest pricing, portfolio and Experience Center availability states | Implemented | No fabricated prices, testimonials or customer work |
-| PUB-003 | Public website | Hindi and English language switching | Implemented | `app.js`, `public-pages.js`; human proofreading pending |
-| PUB-004 | Public website | Responsive desktop and mobile navigation | Implemented | `index.html`, `styles.css`, `app.js`; device QA pending |
-| PUB-005 | Public website | Help Center and product FAQ | Implemented (static) | `help/index.html`; no ticket backend |
-| PUB-006 | Public website | Journal / educational resources | Implemented (static) | `blog/`; no CMS |
-| PUB-007 | Public website | Project enquiry and website feedback | Functional (public) | GitHub issue forms; no private CRM persistence |
-| PUB-008 | Legal | Privacy, Terms, Service, Refund and Data Lifecycle documents | Drafted | Qualified legal review and verified business details required |
-| PUB-009 | SEO | Metadata, canonical, structured data, sitemap, robots and 404 | Implemented foundation | Static validation; custom domain must be reverified |
-| PUB-010 | Accessibility | Semantic structure, skip link, focus visibility and reduced motion | Foundation implemented | Full keyboard, screen-reader, contrast and device audit pending |
-| PUB-011 | Identity | Registration and login from public site | Deferred to Point 2 | Real Supabase Auth and session tests required |
-| PUB-012 | Release | Public website production release | Not Released | Browser/device QA, legal review, deployment verification and approval |
+## Role portal implementation note
 
-See `PUBLIC-WEBSITE-CHECKLIST.md` for the full implementation and release-blocker record.
+- Separate Owner, Admin and Customer sign-in entry pages are present.
+- Owner registration uses the existing server registration flow and creates an owner membership; Owner sign-in verifies that membership server-side.
+- Admin sign-in verifies the server-side `PLATFORM_OPERATOR_EMAILS` allowlist. Admin provisioning is not public.
+- Customer sign-in is intentionally unavailable until customer identity, invitation and project-to-customer mapping are implemented. Do not present the customer portal as functional.
+- The Admin Control Center UI and customer workspace UI are not yet implemented. Portal selection alone never grants permissions.

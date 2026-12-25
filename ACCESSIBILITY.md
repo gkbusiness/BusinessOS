@@ -1,3 +1,0 @@
-# BusinessOS Accessibility Standard
-
-Target WCAG 2.2 AA. Use semantic HTML, landmarks, one clear H1, logical heading order, descriptive links, accessible names, keyboard operation, visible focus, sufficient contrast, text resizing, reduced motion, captions/transcripts for media and labels/instructions for forms. Never communicate state by color alone. Touch targets should be comfortably sized. Test keyboard-only, screen reader basics, zoom/reflow and prefers-reduced-motion. Accessibility is a release criterion, not a later polish task.

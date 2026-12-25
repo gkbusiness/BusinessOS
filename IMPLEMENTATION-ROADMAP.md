@@ -1,15 +1,33 @@
-# BusinessOS Implementation Roadmap
+# BusinessOS — Implementation Roadmap
 
-0. Foundation: preserve files/prompts; consolidate requirements, roles, workflows, entities, constraints and acceptance criteria.
-1. Public site: original responsive landing page, top navigation, mobile bottom navigation, no sidebar, human-authored code, SEO/accessibility/browser QA.
-2. Design/motion: tokens, component contracts, motion utilities, reduced-motion support, performance budgets and visual regression.
-3. Backend/identity: PostgreSQL schema/migrations, Auth, profiles, roles, permissions, tenant model, RLS, server authorization, audit and secure storage.
-4. Admin Control Center: Owner/Super Admin/Admin/Manager configuration, scoped permissions, governance and audit.
-5. Customer/Staff: portals, staff workspace, files, support, tasks, approvals and collaboration.
-6. Business operations: CRM, lead pipeline, onboarding, quotations, orders, milestones, invoices, payments, expenses, booking and notifications.
-7. Website Studio/Experience Center: CMS, page builder, preview/publishing lifecycle, demo registry, design labs and Level 5 gates.
-8. Growth/Academies: Growth OS, sales intelligence, marketing workflows and learning platforms.
-9. AI/automation: secure provider-independent gateway, specialist agents, retrieval, evaluation, cost controls, workflow engine and human approvals.
-10. Enterprise readiness: security, accessibility, performance, monitoring, backups, disaster recovery, integration verification, rollback and owner approval.
+Dependency-driven delivery; do not skip security foundations.
 
-Definition of done: requirement ID, design, implementation, authorization, error states, tests, evidence, documentation and release approval. A mock screen is not functional delivery.
+## Phase 0 — Repository and product foundation
+Repository baseline, blueprint, architecture, requirements, security baseline, feature status and contribution workflow. Exit: documents align and owner reviews scope/open decisions.
+
+## Phase 1 — Technical proof-of-concept
+Compare frontend/API approaches; prove local Windows development and Android responsiveness; demonstrate Hindi/English switching, no-sidebar navigation, accessible forms/tables, migrations, API contract, CI and tests. Exit: stack/hosting decision recorded in ADR.
+
+## Phase 2 — Secure platform core
+PostgreSQL migrations; identity, sessions, recovery and MFA path; organizations/memberships; server-side RBAC and tenant context; audit, rate limits, secrets and backup/restore. Exit: auth and cross-tenant tests plus restore drill pass.
+
+## Phase 3 — First useful workspace
+Owner/admin and staff workspaces; customers/leads/contacts; projects/tasks/comments; tenant-isolated files; search, notifications and export. Exit: bilingual mobile/desktop E2E passes.
+
+## Phase 4 — Commercial operations
+Products/services, quotes, orders, invoices, expenses, hosted checkout, plan entitlements, verified webhooks, inventory and fulfillment. Exit: idempotency/reconciliation tests and tax/legal review.
+
+## Phase 5 — Customer, content and growth
+Customer portal/support, website/content studio, forms/publishing, campaigns, communications, analytics, knowledge base and academy. Exit: permission/privacy/publishing rollback checks pass.
+
+## Phase 6 — AI and automation
+Provider-neutral gateway, permission-scoped retrieval, tool allowlists, approvals, durable workflows, retries and monitoring. Exit: no unapproved consequential action; abuse and data-boundary tests pass.
+
+## Phase 7 — Enterprise readiness
+Multiple entities, advanced policies, SSO/SCIM where justified, retention/export, observability, incident response, disaster recovery, capacity and independent security assessment. Exit: operational readiness and owner release approval.
+
+Work in small branches and reviewable commits. Keep a working release at each milestone. No production launch while P0 requirements remain open.
+
+
+## Current execution checkpoint — 2026-12-21
+Phase 0 documentation baseline is committed. Phase 1 has a responsive, light-first bilingual browser prototype and CI. Development-only API foundations now cover auth, organization membership, CRM customers, projects, tasks, invoices, invoice payments, expenses, inventory products and stock adjustments, employees, support tickets, marketing campaigns and a business summary endpoint. These APIs require a separately hosted backend and configured PostgreSQL database; the public frontend is not yet integrated. This is a local prototype only: authentication, server persistence, tenant isolation and production hosting remain unimplemented. Automated checks have been authored but are not yet reported as passing until a workflow run confirms them.
