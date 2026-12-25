@@ -1,59 +1,288 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4faf5"><meta name="description" content="BusinessOS — a connected business operating system for customers, projects, websites and business operations.">
-<meta property="og:title" content="BusinessOS — Your business, connected"><meta property="og:description" content="A connected workspace for the work behind your business."><meta property="og:type" content="website"><meta property="og:url" content="https://gkbusiness.github.io/BusinessOS/"><link rel="canonical" href="https://gkbusiness.github.io/BusinessOS/"><meta name="robots" content="index,follow"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BusinessOS","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"An India-first business operating system project. The public website describes capabilities under development; it is not a claim that all features are live.","url":"https://gkbusiness.github.io/BusinessOS/"}</script>
-<title>BusinessOS — Your business, connected</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfcf9">
+<meta name="description" content="BusinessOS brings your business website, customers, projects, operations, finance and growth into one connected platform.">
+<title>BusinessOS — One platform to run and grow your business</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/landing.css?v=experience-cta-text-bold-2"><script src="assets/landing.js?v=ui-refresh-1" defer></script>
+<link rel="stylesheet" href="assets/ui-polish.css?v=ui-refresh-1">
+<link rel="stylesheet" href="assets/universal-search.css?v=search-4"><script src="assets/universal-search.js?v=search-5" defer></script>
+<link rel="stylesheet" href="assets/design-system-refinement.css?v=1"><script src="assets/design-motion.js?v=1" defer></script><link rel="stylesheet" href="assets/show-password.css?v=2"><script src="assets/show-password.js?v=2" defer></script></head>
 <body>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="announcement"><span data-i18n="announcement">A more connected way to run your business.</span> <a href="#platform" data-i18n="announcementLink">Explore BusinessOS ↗</a></div>
-<header class="header">
-<a class="brand" href="#home" aria-label="BusinessOS home"><span class="mark">B</span> BusinessOS</a>
+<header class="site-header">
+<a class="brand" href="#home" aria-label="BusinessOS home"><span class="brand-symbol">b<span>.</span></span><span>business<span class="brand-os">OS</span></span></a>
 <nav class="desktop-nav" aria-label="Main navigation">
-<a href="#platform" data-i18n="navPlatform">Platform</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="pages/">All pages</a><a href="#solutions" data-i18n="navSolutions">Solutions</a><a href="#industries" data-i18n="navIndustries">Industries</a><a href="#experience" data-i18n="navExperience">Experience</a><a href="#pricing" data-i18n="navPricing">Pricing</a><a href="#resources" data-i18n="navResources">Resources</a><a href="blog/" data-i18n="navBlog">Journal</a><a href="help/" data-i18n="navHelp">Help</a>
+<a href="#platform">Platform</a><a href="#solutions">Solutions</a><a href="#capabilities">Features</a><a href="experience-center.html">Experience Center</a><a href="#trust">Trust</a><a href="#support">Support</a><a href="#faq">FAQs</a>
 </nav>
-<div class="actions"><a class="auth-link" href="auth.html" data-i18n="Sign in">Sign in</a><a class="auth-link" href="admin.html">Admin</a><button id="language-toggle" class="lang-btn" type="button" aria-label="Switch language to Hindi">हिंदी</button><button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark theme">◐</button><a class="button dark-btn" href="#contact" data-i18n="talk">Talk to us ↗</a><button id="menu-toggle" class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">☰</button></div>
+<div class="header-actions"><button class="language" id="languageButton" type="button">हिंदी</button><a class="header-login" href="sign-in.html">Sign in <span>↗</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">☰</button></div>
 </header>
-<nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation"><a href="auth.html" data-i18n="Sign in">Sign in</a><a href="#platform">Platform</a><a href="#solutions">Solutions</a><a href="#industries">Industries</a><a href="#experience">Experience</a><a href="#pricing">Pricing</a><a href="#resources">Resources & FAQ</a><a href="blog/">Journal</a><a href="help/">Help Center</a><a href="#contact">Contact</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="pages/">All pages</a><a href="admin.html">Admin Control Center</a></nav>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+<a href="#platform">Platform</a><a href="#solutions">Solutions</a><a href="#capabilities">Features</a><a href="experience-center.html">Experience Center</a><a href="#trust">Trust &amp; security</a><a href="#support">Support</a><a href="#faq">FAQs &amp; help</a><a href="#resources">Resources</a><a href="sign-in.html">Sign in to a workspace ↗</a>
+</nav>
 <main id="main">
-<section class="hero shell" id="home">
-<div class="hero-copy reveal"><span class="eyebrow" data-i18n="eyebrow">● THE CONNECTED BUSINESS WORKSPACE</span><h1 data-i18n-html="heroTitle">All your business work.<br><span class="gradient">One clear direction.</span></h1><p class="lead" data-i18n="heroLead">Bring customers, projects, websites and everyday operations into one thoughtfully connected workspace.</p><div class="hero-actions"><a class="button primary-btn" href="#platform" data-i18n="explore">Explore BusinessOS ↗</a><a class="text-link" href="#solutions" data-i18n="discover">See what’s possible ↓</a></div><p class="note" data-i18n="heroNote">Designed for the people building businesses.</p></div>
-<div class="visual reveal" aria-label="Illustrative BusinessOS workspace preview"><div class="window"><div class="windowbar"><b><span class="mark small">B</span> BusinessOS</b><span>ILLUSTRATIVE PREVIEW · NOT LIVE DATA</span></div><div class="dash"><div class="dash-head"><span>WORKSPACE OVERVIEW</span><h3>Your work, in focus.</h3><p>A concept of how connected work may look.</p></div><div class="metrics"><article><small>Projects in progress</small><b>—</b><em>Live data not connected</em></article><article><small>Customer conversations</small><b>—</b><em>Live data not connected</em></article><article><small>Tasks completed</small><b>—</b><em>Live data not connected</em></article></div><div class="activity"><b>Workspace capabilities</b><p><i>↗</i> Customer relationships <small>Planned module</small></p><p><i>◎</i> Project delivery <small>Planned module</small></p><p><i>✓</i> Team collaboration <small>Planned module</small></p></div></div></div><div class="float-card">✳ <span><b>One connected workspace</b><small>Less switching. More clarity.</small></span></div></div>
+<section class="hero" id="home">
+<div class="hero-copy">
+<div class="announcement"><span class="announcement-dot"></span><span data-en="The connected operating platform for business" data-hi="व्यवसाय के लिए एक जुड़ा हुआ ऑपरेटिंग प्लेटफ़ॉर्म">The connected operating platform for business</span><span class="announcement-arrow">↗</span></div>
+<h1 data-en="Run your business.<br><em>Move it forward.</em>" data-hi="अपना व्यवसाय चलाएँ।<br><em>आगे बढ़ाएँ।</em>">Run your business.<br><em>Move it forward.</em></h1>
+<p class="hero-lede" data-en="BusinessOS brings your customers, work, money, people, digital presence and growth tools together — so every part of your business can move in the same direction." data-hi="BusinessOS आपके ग्राहक, काम, वित्त, टीम, डिजिटल उपस्थिति और विकास के टूल्स को एक जगह जोड़ता है — ताकि व्यवसाय का हर हिस्सा एक दिशा में आगे बढ़े।">BusinessOS brings your customers, work, money, people, digital presence and growth tools together — so every part of your business can move in the same direction.</p>
+<div class="hero-actions"><a class="button button-dark" href="sign-in.html"><span data-en="Explore workspace" data-hi="वर्कस्पेस खोलें">Explore workspace</span><span>↗</span></a><a class="button button-quiet" href="#capabilities"><span data-en="Explore all capabilities" data-hi="सभी सुविधाएँ देखें">Explore all capabilities</span><span>↓</span></a></div>
+<div class="hero-proof"><div class="proof-avatars"><span>CRM</span><span>OPS</span><span>WEB</span><span>+</span></div><p data-en="One connected platform.<br><strong>Built to grow with your business.</strong>" data-hi="एक जुड़ा हुआ प्लेटफ़ॉर्म।<br><strong>आपके व्यवसाय के साथ आगे बढ़ने के लिए।</strong>">One connected platform.<br><strong>Built to grow with your business.</strong></p></div>
+</div>
+<div class="hero-art" aria-label="Illustrative BusinessOS workspace interface"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="preview-window"><div class="preview-top"><div class="preview-brand"><span class="mini-brand">b.</span> BusinessOS</div><div class="preview-dots"><i></i><i></i><i></i></div></div><div class="preview-body"><aside class="preview-rail"><b>⌂</b><b>◎</b><b>▦</b><b>₹</b></aside><div class="preview-main"><div class="preview-greeting"><div><small>YOUR BUSINESS WORKSPACE</small><h3>Everything, in one place.</h3></div><span class="preview-avatar">B</span></div><div class="preview-stats"><div><small>CUSTOMERS</small><strong>CRM</strong><em>Relationships</em></div><div><small>OPERATIONS</small><strong>Work</strong><em>Projects &amp; tasks</em></div><div><small>GROWTH</small><strong>Web</strong><em>Digital presence</em></div></div><div class="preview-lower"><div class="preview-chart"><div class="chart-head"><b>Connected workflows</b><small>One platform</small></div><div class="chart-bars"><i style="height:32%"></i><i style="height:48%"></i><i style="height:41%"></i><i style="height:68%"></i><i style="height:56%"></i><i style="height:82%"></i><i style="height:100%"></i></div><div class="chart-days"><span>CRM</span><span>OPS</span><span>WEB</span><span>FIN</span><span>TEAM</span><span>AI</span><span>+</span></div></div><div class="preview-tasks"><b>One clear direction</b><p><i class="task-mark checked">✓</i>Customer context</p><p><i class="task-mark"></i>Team coordination</p><p><i class="task-mark"></i>Business growth</p></div></div></div></div></div><div class="float-note note-one"><span class="note-icon">↗</span><span><small>Connected</small><b>Work in one flow.</b></span></div><div class="float-note note-two"><span class="note-check">✓</span><span><small>Designed for clarity</small><b>Less tool switching.</b></span></div></div>
+<div class="hero-bottom"><span>ONE PLATFORM</span><span class="hero-bottom-line"></span><span>MANY CONNECTED WORKFLOWS</span></div>
 </section>
-<div class="trust"><div class="shell"><b>ONE WORKSPACE, MANY POSSIBILITIES</b><span>Customers · Projects · Websites · Workflows · Insights</span></div></div>
-<section class="section shell" id="platform"><div class="section-title reveal"><span class="eyebrow">A CONNECTED PLATFORM</span><h2>Business is connected.<br><span class="muted">Your tools should be too.</span></h2><p>BusinessOS is being built as a modular operating system for the people, projects and processes behind a growing business.</p></div>
-<div class="platform-grid"><article class="panel primary-panel reveal"><span class="eyebrow">01 / BUSINESS WORKSPACE</span><h3>A clearer view<br>of your business.</h3><p>Bring customer context, projects, tasks and operational activity into one organized experience.</p><div class="mock-ui"><b>Workspace structure · concept</b><div class="mock-metrics"><i></i><i></i><i></i></div><div class="mock-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
-<article class="panel ai-panel reveal"><span class="eyebrow">02 / AI WORKSPACE</span><div class="spark">✳</div><h3>Useful AI, close<br>to the work.</h3><p>Planned assistance for marketing, planning, customer support and business workflows.</p><a href="#ai">Explore planned AI capabilities ↗</a></article>
-<article class="panel studio-panel reveal"><span class="eyebrow">03 / WEBSITE STUDIO</span><h3>From first idea<br>to web experience.</h3><p>A planned workflow for requirements, design reviews, approvals and website delivery.</p><div class="page-art"><i></i><i></i></div></article></div></section>
-<section class="section soft" id="solutions"><div class="shell"><div class="section-title reveal"><span class="eyebrow">BUILT AROUND REAL WORK</span><h2>Every part of work<br><span class="muted">has a place.</span></h2><p>BusinessOS is planned as connected modules with clear roles, permissions and ownership.</p></div><div class="cap-grid">
-<article class="cap reveal"><b>◎</b><h3>Customer relationships</h3><p>Enquiries, leads, customer records, pipeline and follow-ups.</p><small>PLANNED · NOT LIVE</small></article>
-<article class="cap reveal"><b>▦</b><h3>Projects and delivery</h3><p>Milestones, tasks, files, reviews, approvals and handover.</p><small>PLANNED · NOT LIVE</small></article>
-<article class="cap reveal"><b>⌘</b><h3>Team workspace</h3><p>Assigned work for sales, delivery, design, support and finance roles.</p><small>PLANNED · NOT LIVE</small></article>
-<article class="cap reveal" id="ai"><b>✳</b><h3>AI business tools</h3><p>Business Assistant, Marketing Studio, Caption Generator and Website Studio assistance.</p><small>PLANNED · NOT LIVE</small></article>
-<article class="cap reveal"><b>↗</b><h3>Growth and sales</h3><p>Campaign planning, sales intelligence, customer guidance and insights.</p><small>PLANNED · NOT LIVE</small></article>
-<article class="cap reveal"><b>◇</b><h3>Operations and finance</h3><p>Orders, quotations, invoices, expenses, subscriptions and support.</p><small>PLANNED · NOT LIVE</small></article>
+<section class="logo-strip"><p>One connected foundation for every part of your business</p><div><span>CUSTOMERS</span><span>OPERATIONS</span><span>FINANCE</span><span>PEOPLE</span><span>DIGITAL</span><span>GROWTH</span></div></section>
+
+<section class="experience-spotlight section-wrap" id="experience-spotlight" aria-labelledby="experience-spotlight-title">
+ <div class="experience-spotlight-card">
+  <div class="experience-spotlight-glow" aria-hidden="true"></div>
+  <div class="experience-spotlight-copy">
+   <span class="experience-spotlight-kicker"><i></i> BUSINESSOS · INTERACTIVE SHOWROOM</span>
+   <h2 id="experience-spotlight-title" data-en="See your next website <em>before it is built.</em>" data-hi="अपनी अगली वेबसाइट को <em>बनने से पहले देखें।</em>">See your next website <em>before it is built.</em></h2>
+   <p data-en="Explore business-specific website demos, experience real page previews and discover the design and features that fit your business." data-hi="अपने व्यवसाय के अनुसार वेबसाइट डेमो देखें, पूरे पेज का प्रीव्यू अनुभव करें और अपने व्यवसाय के लिए सही डिज़ाइन व फीचर्स चुनें।">Explore business-specific website demos, experience real page previews and discover the design and features that fit your business.</p>
+   <a class="experience-spotlight-button" href="experience-center.html"><span class="spotlight-button-icon" aria-hidden="true">↗</span><span class="spotlight-button-label"><b data-en="Explore Experience Center" data-hi="Experience Center देखें">Explore Experience Center</b><small data-en="Open the interactive website showroom" data-hi="इंटरैक्टिव वेबसाइट डेमो देखें">Open the interactive website showroom</small></span><span class="spotlight-button-arrow" aria-hidden="true">→</span></a>
+   <span class="experience-spotlight-note">CHOOSE · PREVIEW · CUSTOMISE · ENQUIRE</span>
+  </div>
+  <div class="experience-spotlight-benefits" aria-label="Experience Center highlights">
+    <span><i>01</i> Live-style previews</span><span><i>02</i> Industry concepts</span><span><i>03</i> Customisation ideas</span>
+   </div>
+   <div class="spotlight-journey" aria-label="How the Experience Center works"><div><span>01</span><b>Choose your industry</b><small>Start with your business type</small></div><i aria-hidden="true">→</i><div><span>02</span><b>Explore real previews</b><small>See pages and layouts</small></div><i aria-hidden="true">→</i><div><span>03</span><b>Shape your website</b><small>Compare ideas and enquire</small></div></div>
+   <div class="experience-spotlight-visual" aria-hidden="true">
+   <div class="spotlight-window spotlight-window-back"><div class="spotlight-window-top"><i></i><i></i><i></i><span>YOUR BRAND WEBSITE</span></div><div class="spotlight-window-art"></div><div class="spotlight-window-lines"><i></i><i></i><i></i></div></div>
+   <div class="spotlight-window spotlight-window-front"><div class="spotlight-window-top"><i></i><i></i><i></i><span>LIVE WEBSITE PREVIEW</span></div><div class="spotlight-preview-nav"><b>YOUR BRAND</b><span>Home&nbsp;&nbsp; About&nbsp;&nbsp; Services</span></div><div class="spotlight-preview-hero"><small>MADE FOR YOUR BUSINESS</small><b>Make a<br>great first<br>impression.</b><i></i></div><div class="spotlight-preview-foot"><span>DESIGN</span><span>CONTENT</span><span>EXPERIENCE</span></div></div>
+   <span class="spotlight-float-tag"><i>✦</i> Industry-ready concepts</span>
+  </div>
+ </div>
+</section>
+
+<section class="delivery-proof section-wrap" id="delivery-proof" aria-labelledby="delivery-proof-title">
+<div class="section-kicker"><span>01 / DELIVERY EXPERIENCE</span><span>YOUR TRACK RECORD, FRONT AND CENTRE</span></div>
+<div class="delivery-proof-grid">
+<div class="delivery-proof-number"><span class="proof-overline">WEBSITES DELIVERED</span><strong>3,600<span>+</span></strong><p>Websites delivered through the platform, as reported by the BusinessOS founder.</p><span class="proof-source-note">Founder-reported figure · Updated December 2026</span></div>
+<div class="delivery-proof-copy"><span class="proof-eyebrow">EXPERIENCE THAT STARTS WITH THE BUSINESS</span><h2 id="delivery-proof-title">Every business has a story.<br><em>Give it a better place online.</em></h2><p>From first-time digital presence to a more complete customer experience, website delivery begins with understanding what the business needs to communicate, showcase and make easier for its customers.</p><div class="delivery-proof-points"><article><span>01</span><div><b>Understand the business</b><small>Start with its services, audience and goals.</small></div></article><article><span>02</span><div><b>Shape the digital experience</b><small>Organise information into a clear website journey.</small></div></article><article><span>03</span><div><b>Deliver with purpose</b><small>Keep the result focused on real customer needs.</small></div></article></div></div>
+</div>
+<div class="customer-voices" aria-labelledby="customer-voices-title">
+<div class="customer-voices-heading"><div><span class="proof-eyebrow">CUSTOMER STORIES / ILLUSTRATIVE EXAMPLES</span><h3 id="customer-voices-title">A clearer digital presence.<br><em>A stronger first impression.</em></h3></div><span class="voices-status">Illustrative samples · not verified reviews</span></div>
+<p>Below are professionally written example scenarios to demonstrate the kind of value a website project can deliver. These are fictional illustrations, not statements from actual customers or verified project outcomes.</p>
+<div class="voices-grid">
+<article class="voice-card"><div class="voice-card-top"><span class="voice-label">ILLUSTRATIVE EXAMPLE</span></div><blockquote>“We wanted one simple place where people could understand our services, see our work and contact us. The website structure in this example brings those essentials together in a clear, easy-to-follow journey.”</blockquote><div class="voice-person"><span class="voice-avatar">01</span><div><b>Local Business Scenario</b><small>Illustrative business profile · fictional example</small></div></div></article>
+<article class="voice-card"><div class="voice-card-top"><span class="voice-label">ILLUSTRATIVE EXAMPLE</span></div><blockquote>“Our priority was to explain what we offer and make enquiries easier. This sample project shows how service information, clear calls to action and contact options can work together.”</blockquote><div class="voice-person"><span class="voice-avatar">02</span><div><b>Service Provider Scenario</b><small>Illustrative business profile · fictional example</small></div></div></article>
+<article class="voice-card"><div class="voice-card-top"><span class="voice-label">ILLUSTRATIVE EXAMPLE</span></div><blockquote>“We needed a more organised way to present our products and business details. This example highlights how a structured catalogue and mobile-friendly layout can make information easier to browse.”</blockquote><div class="voice-person"><span class="voice-avatar">03</span><div><b>Growing Business Scenario</b><small>Illustrative business profile · fictional example</small></div></div></article>
+</div>
+<div class="voices-commitment"><span class="voices-mark">“</span><div><b>Real customer feedback will always be published with permission.</b><small>These examples are for presentation only. Replace them with approved customer words and attribution when genuine feedback is available.</small></div></div>
+</div>
+<section class="achievement-section" aria-labelledby="achievement-title">
+<div class="achievement-heading"><div><span class="proof-eyebrow">MILESTONES &amp; ACHIEVEMENTS</span><h3 id="achievement-title">Progress worth<br><em>putting on record.</em></h3></div><p>Current business-reported delivery figure and Experience Center catalogue milestones — with their status clearly labelled.</p></div>
+<div class="achievement-grid">
+<article class="achievement-card achievement-primary"><span class="achievement-index">01 / DELIVERY</span><strong>3,600<span>+</span></strong><b>Websites delivered</b><small>Founder-reported business figure · not independently audited.</small></article>
+<article class="achievement-card"><span class="achievement-index">02 / DISCOVERY</span><strong>43</strong><b>Business categories</b><small>Listed in the current Experience Center catalogue.</small></article>
+<article class="achievement-card"><span class="achievement-index">03 / CONCEPT LIBRARY</span><strong>20,904</strong><b>Curated demo combinations</b><small>Catalogue count shown in the Experience Center; not customer deployments.</small></article>
+<article class="achievement-card"><span class="achievement-index">04 / CAPABILITY LIBRARY</span><strong>95</strong><b>Feature concepts</b><small>Detailed concepts listed in the Special Features library.</small></article>
+</div>
+<p class="achievement-footnote">Delivery figures are founder-reported. Catalogue counts describe demo concepts and planning material, not live customer usage or production releases.</p>
+</section>
+</section>
+
+<section class="intro section-wrap" id="platform">
+<div class="section-kicker"><span>02 / THE PLATFORM</span><span>ONE BUSINESS. ONE CONNECTED SYSTEM.</span></div>
+<div class="intro-grid"><h2>All your business<br>workflows, <em>together.</em></h2><div><p>BusinessOS is designed as a central operating platform — combining the tools to attract customers, deliver work, manage operations and build a stronger digital business. Start with the workflows you need and expand as you grow.</p><a class="underlined-link" href="#capabilities">Explore the platform <b>↗</b></a></div></div>
+<div class="feature-band">
+<article><span class="feature-number">01</span><div class="feature-icon">◎</div><h3>One connected customer view</h3><p>Keep leads, contacts, projects, conversations and follow-ups connected.</p></article>
+<article><span class="feature-number">02</span><div class="feature-icon">⌁</div><h3>Operations that work together</h3><p>Bring projects, tasks, teams, service and everyday processes into one flow.</p></article>
+<article><span class="feature-number">03</span><div class="feature-icon">↗</div><h3>Built for the next stage</h3><p>Extend your platform with digital experiences, commerce, insights and automation.</p></article>
+</div>
+</section>
+
+<section class="workflow-section" id="workflow"><div class="section-wrap workflow-inner"><div class="section-kicker"><span>03 / HOW IT CONNECTS</span><span>FROM FIRST CONTACT TO LONG-TERM GROWTH</span></div><div class="workflow-grid"><div><h2>One journey.<br><em>Connected steps.</em></h2><p>Turn disconnected activities into a clearer business journey. Capture an enquiry, understand the customer, plan the work, coordinate delivery, manage the commercial details and learn from the results.</p><a class="button button-light" href="sign-in.html">Explore the workspace ↗</a></div><div class="workflow-visual"><div class="flow-card flow-back"><small>YOUR BUSINESS JOURNEY</small><div class="flow-back-line"></div><div class="flow-back-line short"></div><div class="flow-back-pills"><i></i><i></i><i></i></div></div><div class="flow-card flow-front"><span class="flow-check">✓</span><div><small>CONNECTED WORKFLOW</small><b>From enquiry to delivery</b><span>Customer · Project · Team · Finance</span></div><span class="flow-arrow">↗</span></div><div class="flow-caption">CONTEXT THAT MOVES WITH THE WORK</div></div></div></div></section>
+
+<section class="modules-section section-wrap" id="capabilities">
+<div class="section-kicker"><span>04 / THE BUSINESSOS PLATFORM</span><span>CAPABILITIES, SECTION BY SECTION</span></div>
+<div class="modules-heading"><h2>Every part of business<br><em>has a place.</em></h2><p>Explore the connected product areas planned for the BusinessOS platform. Availability varies by module; current workspace foundations are identified clearly.</p></div>
+<div class="capability-groups pillar-grid">
+<a class="pillar-card" href="platform/customer-growth.html"><div class="pillar-card-top"><span class="pillar-card-icon">◎</span><span class="pillar-card-index">01 / 05</span><span class="pillar-card-arrow">↗</span></div><small>RELATIONSHIPS · SALES · MARKETING · SERVICE</small><h3>Customer & Growth</h3><p>Bring customer relationships, sales activity, marketing campaigns and service experiences into one connected journey.</p><div class="pillar-card-bottom"><span>24 detailed features</span><b>Explore pillar ↗</b></div></a>
+<a class="pillar-card" href="platform/work-and-people.html"><div class="pillar-card-top"><span class="pillar-card-icon">▤</span><span class="pillar-card-index">02 / 05</span><span class="pillar-card-arrow">↗</span></div><small>PROJECTS · TEAM · OPERATIONS · GOVERNANCE</small><h3>Work & People</h3><p>Coordinate projects, everyday work, staff responsibilities, organisation structure and accountable administration.</p><div class="pillar-card-bottom"><span>24 detailed features</span><b>Explore pillar ↗</b></div></a>
+<a class="pillar-card" href="platform/finance-and-commerce.html"><div class="pillar-card-top"><span class="pillar-card-icon">₹</span><span class="pillar-card-index">03 / 05</span><span class="pillar-card-arrow">↗</span></div><small>FINANCE · BILLING · INVENTORY · ORDERS</small><h3>Finance & Commerce</h3><p>Connect estimates, invoices, payments, products, stock, vendors, purchasing and fulfilment operations.</p><div class="pillar-card-bottom"><span>24 detailed features</span><b>Explore pillar ↗</b></div></a>
+<a class="pillar-card" href="platform/website-and-digital.html"><div class="pillar-card-top"><span class="pillar-card-icon">◇</span><span class="pillar-card-index">04 / 05</span><span class="pillar-card-arrow">↗</span></div><small>WEBSITES · DESIGN · CONTENT · DIGITAL EXPERIENCE</small><h3>Website & Digital Studio</h3><p>Plan, design and manage customer-facing digital experiences, from site structure and brand systems to SEO and handover.</p><div class="pillar-card-bottom"><span>24 detailed features</span><b>Explore pillar ↗</b></div></a>
+<a class="pillar-card" href="platform/intelligence-and-automation.html"><div class="pillar-card-top"><span class="pillar-card-icon">✳</span><span class="pillar-card-index">05 / 05</span><span class="pillar-card-arrow">↗</span></div><small>AI · WORKFLOWS · ANALYTICS · INSIGHTS</small><h3>Intelligence & Automation</h3><p>Make repeatable work clearer and turn verified business records into useful operational insight with governed automation.</p><div class="pillar-card-bottom"><span>24 detailed features</span><b>Explore pillar ↗</b></div></a>
+</div>
+</section>
+
+<section class="solutions-section" id="solutions"><div class="section-wrap"><div class="section-kicker"><span>05 / WHO IT SERVES</span><span>FLEXIBLE FOR DIFFERENT BUSINESS MODELS</span></div><div class="modules-heading"><h2>Made for the way<br><em>your business works.</em></h2><p>Different businesses need different workflows. BusinessOS is planned to support a broad range of service, product and knowledge-led organisations.</p></div><div class="solution-grid">
+<a href="platform/customer-growth.html"><span>01</span><b>Small &amp; local businesses</b><small>Customers, bookings, billing and everyday operations.</small><i>Explore workflows ↗</i></a>
+<a href="platform/work-and-people.html"><span>02</span><b>Startups &amp; entrepreneurs</b><small>Projects, teams, planning and customer growth.</small><i>Explore workflows ↗</i></a>
+<a href="platform/website-and-digital.html"><span>03</span><b>Agencies &amp; freelancers</b><small>Leads, proposals, client projects and delivery.</small><i>Explore workflows ↗</i></a>
+<a href="platform/finance-and-commerce.html"><span>04</span><b>Retail &amp; e-commerce</b><small>Products, inventory, orders and customer records.</small><i>Explore workflows ↗</i></a>
+<a href="platform/customer-growth.html"><span>05</span><b>Restaurants &amp; hospitality</b><small>Bookings, service, customers and operations.</small><i>Explore workflows ↗</i></a>
+<a href="platform/work-and-people.html"><span>06</span><b>Education &amp; training</b><small>Enquiries, learners, schedules and service workflows.</small><i>Explore workflows ↗</i></a>
+<a href="platform/customer-growth.html"><span>07</span><b>Professional services</b><small>Client relationships, appointments and engagements.</small><i>Explore workflows ↗</i></a>
+<a href="platform/work-and-people.html"><span>08</span><b>Growing &amp; multi-branch teams</b><small>Roles, locations, governance and operational visibility.</small><i>Explore workflows ↗</i></a>
 </div></div></section>
-<section class="section shell" id="industries"><div class="section-title reveal"><span class="eyebrow">DESIGNED TO ADAPT</span><h2>Different industries.<br><span class="muted">One flexible foundation.</span></h2><p>Industry workflows and templates will be added only when their scope and behavior are implemented and reviewed.</p></div><div class="industry-grid"><article><b>01</b><h3>Professional services</h3><p>Enquiries, proposals, delivery and client approvals.</p><small>PLANNED EXPERIENCE</small></article><article><b>02</b><h3>Creative businesses</h3><p>Portfolio, project collaboration and design reviews.</p><small>PLANNED EXPERIENCE</small></article><article><b>03</b><h3>Retail and commerce</h3><p>Product catalogues, orders and customer support.</p><small>PLANNED EXPERIENCE</small></article><article><b>04</b><h3>Education and training</h3><p>Academy content, cohorts and learner progress.</p><small>PLANNED EXPERIENCE</small></article></div></section>
-<section class="section soft" id="experience"><div class="shell experience"><div class="reveal"><span class="eyebrow">BUSINESSOS EXPERIENCE CENTER</span><h2>Explore the possibilities.<br><span class="muted">Find your direction.</span></h2><p>A planned library of industry experiences, design systems, reusable components and interactive demonstrations.</p><ul><li>Industry-specific website concepts</li><li>Visual styles, typography and color exploration</li><li>Responsive previews and accessibility checks</li><li>Guided requirements and package comparison</li></ul><small>Live customization and demo engine are not available yet.</small></div><div class="gallery reveal"><span>CONCEPT COLLECTION · NOT CUSTOMER WORK</span><div class="gallery-grid"><div class="tile t1"><small>01 / CREATIVE</small><b>Make space<br>for ideas.</b></div><div class="tile t2"><small>02 / COMMERCE</small><b>Objects with<br>purpose.</b></div><div class="tile t3"><small>03 / SERVICES</small><b>Built around<br>people.</b></div><div class="tile t4"><small>04 / LEARNING</small><b>A place to<br>grow.</b></div></div></div></div></section>
-<section class="section shell" id="portfolio"><div class="section-title reveal"><span class="eyebrow">PORTFOLIO</span><h2>Honest progress.<br><span class="muted">No invented case studies.</span></h2><p>There are no verified customer projects published yet. This section will show approved work with clear project scope and outcomes.</p></div><div class="portfolio-note"><b>Customer portfolio is not published yet.</b><p>Concept artwork on this page is illustrative and is not presented as completed client work.</p></div></section>
-<section class="section dark-section" id="about"><div class="shell dark-content"><div><span class="eyebrow">ABOUT BUSINESSOS</span><h2>Powerful when you need it.<br><span>Clear when you don’t.</span></h2><p>BusinessOS is an India-first product initiative to connect business operations through modular software, transparent workflows and thoughtful design.</p></div><div class="principles"><p><b>01</b> Mobile-first by default</p><p><b>02</b> Security and permissions from the foundation</p><p><b>03</b> Useful integrations, not lock-in</p><p><b>04</b> Clear status; no fake feature claims</p></div></div></section>
-<section class="section shell" id="pricing"><div class="section-title reveal"><span class="eyebrow">PRICING & PLANS</span><h2>Start with clarity.<br><span class="muted">Grow with confidence.</span></h2><p>BusinessOS subscription plans, limits and billing are not active. Pricing will be published only after the included features and support commitments are verified.</p></div><div class="pricing reveal"><b>◇　BusinessOS plans are being designed.</b><p>No checkout, subscription or payment collection is active on this website.</p><a class="button dark-btn" href="#contact">Follow development ↗</a></div></section>
-<section class="section soft" id="resources"><div class="shell faq-layout"><div><span class="eyebrow">RESOURCES & HELP</span><h2>Questions,<br><span class="muted">answered.</span></h2><p>Explore product guidance, practical engineering notes and answers about current availability.</p><p><a class="text-link" href="faq.html">Open full FAQ ↗</a>　<a class="text-link" href="help/">Open Help Center ↗</a>　<a class="text-link" href="blog/">Read the BusinessOS Journal ↗</a></p></div><div class="faq">
-<details><summary>What is BusinessOS?</summary><p>An India-first project to build a connected business workspace for customers, projects, websites and operations.</p></details>
-<details><summary>Is this the complete live platform?</summary><p>No. This is the public website foundation. Admin, CRM, customer portals, AI, billing and other modules are still being built.</p></details>
-<details><summary>Will it work on phones?</summary><p>The product is being designed mobile-first, with responsive Android, iPhone, tablet and desktop layouts.</p></details>
-<details><summary>Are AI tools and integrations live?</summary><p>No. Providers, backend services, access controls and tests must be configured before these capabilities can be called live.</p></details>
-<details><summary>Can I create an account or make a payment?</summary><p>Account access is under development and requires a configured Supabase project. Checkout and payment processing are not active.</p></details>
-<details><summary>Where can I follow development or report an issue?</summary><p>Use the public GitHub repository to review progress and report a technical issue.</p></details>
-</div></div></section>
-<section class="section shell" id="legal"><div class="legal-strip"><div><b>Privacy, terms and service policies</b><p>Draft documents are available for review. They are not final legal commitments and must be reviewed before account registration, customer data collection or paid services are enabled.</p><div class="policy-links"><a href="privacy.html">Privacy draft</a><a href="terms.html">Terms draft</a><a href="service-policy.html">Service policy</a><a href="refund-policy.html">Refund policy</a><a href="data-policy.html">Data lifecycle</a></div></div><span>DRAFT · REVIEW REQUIRED</span></div></section>
-<section class="contact" id="contact"><div class="shell contact-inner"><div><span class="eyebrow">FOLLOW THE BUILD</span><h2>Build a clearer way<br>to work.</h2><p>Submit a project enquiry or website feedback through the public GitHub forms. Submissions are publicly visible; never include private or sensitive information.</p></div><div class="contact-actions"><a class="button light-btn" href="https://github.com/gkbusiness/BusinessOS/issues/new?template=project-enquiry.yml" target="_blank" rel="noopener noreferrer">Project enquiry ↗</a><a class="contact-secondary" href="https://github.com/gkbusiness/BusinessOS/issues/new?template=bug-report.yml" target="_blank" rel="noopener noreferrer">Report website issue</a></div></div></section>
+
+<section class="experience-section" id="experience"><div class="section-wrap experience-inner"><div class="section-kicker"><span>06 / BUSINESS WEBSITE SHOWROOM</span><span>SEE THE POSSIBILITIES BEFORE YOU DECIDE</span></div><div class="experience-grid"><div><span class="demo-overline"><i></i> BUSINESSOS EXPERIENCE CENTER</span><h2>Your business deserves<br>a <em>better website.</em></h2><p>Explore industry-specific website concepts, try interactive previews and understand every included feature — why it exists, how it works and what it can do for your business.</p><a class="button button-dark" href="experience-center.html">Explore website demos ↗</a></div><div class="experience-cards"><article><span>01</span><b>Made for your industry</b><small>Restaurants, retail, services, events, education and more.</small></article><article><span>02</span><b>Understand every feature</b><small>Clear benefits, customer value and step-by-step usage guidance.</small></article><article><span>03</span><b>Built to expand</b><small>25,000+ curated combinations is the long-term target, not a live count.</small></article></div></div></div></section>
+
+<section class="principles-section" id="trust"><div class="section-wrap"><div class="section-kicker"><span>07 / TRUST &amp; CONTROL</span><span>BUILT WITH INTENTION</span></div><div class="principles-grid"><h2>Powerful beneath.<br><em>Clear by design.</em></h2><div class="principle-list"><article><span>01</span><div><h3>Separate workspaces.</h3><p>Owner, Global Admin, Customer and Staff experiences must remain distinct, with access based on role and responsibility.</p></div></article><article><span>02</span><div><h3>Your business data stays contextual.</h3><p>Organisation-scoped records and verified information are foundational. No invented metrics, testimonials or performance claims.</p></div></article><article><span>03</span><div><h3>Security before scale.</h3><p>Permissions, auditability, secure configuration, data protection and recovery controls are essential production requirements.</p></div></article><article><span>04</span><div><h3>Built to expand responsibly.</h3><p>Start with a modular foundation and add integrations and advanced capabilities without promising unlimited free infrastructure.</p></div></article></div></div></div>
+<div class="release-readiness" aria-label="Current product readiness">
+ <div class="release-readiness-head"><span>PRODUCT READINESS</span><small>HONEST STATUS · DECEMBER 2026</small></div>
+ <div class="release-readiness-grid">
+  <article><span class="readiness-mark readiness-demo">01</span><div><b>Workspace experience</b><p>Interactive browser prototype. Some records and workflows remain local demonstrations.</p><small>DEMO / PARTIALLY IMPLEMENTED</small></div></article>
+  <article><span class="readiness-mark readiness-code">02</span><div><b>Backend foundation</b><p>API routes, database migrations and identity code exist in the repository; hosting and integration remain setup work.</p><small>CODE PRESENT / SETUP PENDING</small></div></article>
+  <article><span class="readiness-mark readiness-pending">03</span><div><b>Production release</b><p>Live authentication, tenant security verification, operational monitoring and end-to-end acceptance are still release gates.</p><small>NOT YET RELEASED</small></div></article>
+ </div>
+</div></section>
+
+
+<section class="support-hub" id="support" aria-labelledby="support-hub-title">
+<div class="section-wrap">
+<div class="section-kicker"><span>08 / BUSINESSOS SUPPORT</span><span>HELP THAT IS CLEAR ABOUT WHAT IS AVAILABLE</span></div>
+<div class="support-hub-head"><div><span class="faq-eyebrow">BUSINESSOS · SUPPORT CENTRE</span><h2 id="support-hub-title">Here when you<br><em>need clarity.</em></h2></div><p>Find answers before you start, understand your website project and review domain or hosting conditions. Choose the route that matches your question.</p></div>
+<div class="support-hub-grid">
+<a class="support-hub-card" href="#faq"><span class="support-hub-icon">?</span><small>01 / QUICK ANSWERS</small><b>Help centre &amp; FAQs</b><p>Read product guidance, common questions and transparent capability notes.</p><span>Browse FAQs ↗</span></a>
+<a class="support-hub-card" href="website-orders.html"><span class="support-hub-icon">↗</span><small>02 / WEBSITE PROJECTS</small><b>Requests &amp; order portal</b><p>Continue a saved website concept or open the customer order interface. Live tracking depends on API setup.</p><span>Open customer portal ↗</span></a>
+<a class="support-hub-card" href="terms.html#domain-services"><span class="support-hub-icon">⌘</span><small>03 / DOMAIN &amp; HOSTING</small><b>Service terms &amp; renewals</b><p>Understand domain ownership, registrar charges, renewal responsibility, hosting limits and transfers.</p><span>Read terms ↗</span></a>
+<a class="support-hub-card" href="https://github.com/gkbusiness/Me94/issues"><span class="support-hub-icon">✎</span><small>04 / PRODUCT FEEDBACK</small><b>Share feedback</b><p>Report a product issue or suggest an improvement through the public repository.</p><span>Send feedback ↗</span></a>
+</div>
+<p class="support-hub-note">A dedicated support ticket inbox, staffed contact channel and guaranteed response-time SLA are not active yet. The links above are the current available help routes.</p>
+</div>
+</section>
+<section class="faq-section" id="faq" aria-labelledby="faq-title">
+<div class="section-wrap">
+<div class="section-kicker"><span>09 / FAQ &amp; HELP CENTRE</span><span>CLEAR ANSWERS. NO HIDDEN PROMISES.</span></div>
+<div class="faq-intro"><div><span class="faq-eyebrow">BUSINESSOS · FREQUENTLY ASKED QUESTIONS</span><h2 id="faq-title">Good questions.<br><em>Clear answers.</em></h2></div><p>Get to know the platform, what is available today, how your workspace works and what to expect as BusinessOS develops. Product scope, availability and limitations should always be easy to understand.</p></div>
+<div class="faq-trust-strip" aria-label="Our product principles"><span><b>01</b> Transparent availability</span><span><b>02</b> Privacy-aware by design</span><span><b>03</b> Built in verified stages</span></div>
+<div class="faq-layout">
+<aside class="faq-aside"><span class="faq-aside-label">NEED A QUICK START?</span><h3>Start with the essentials.</h3><p>Explore the current workspace to understand its available foundations. Product capabilities are introduced and verified in stages.</p><a class="faq-aside-link" href="sign-in.html">Explore the workspace <span>↗</span></a><div class="faq-aside-note"><span class="faq-note-icon">i</span><span>Have a question that is not covered here? Share feedback through the project issue page.</span></div><a class="faq-text-link" href="https://github.com/gkbusiness/Me94/issues">Contact the project team ↗</a></aside>
+<div class="faq-content">
+<div class="faq-category"><span>01</span><div><h3>Platform &amp; availability</h3><p>What BusinessOS is and what is ready today.</p></div></div>
+<div class="faq-list">
+<details><summary>What is BusinessOS?</summary><p>BusinessOS is an AI-powered business management, website development, productivity and customer-experience platform being built to bring important business workflows into one connected environment. Its long-term direction includes customer relationships, projects, finance, team operations, digital experiences, marketing, analytics and automation.</p></details>
+<details><summary>Is every feature shown on this website available right now?</summary><p>No. The website describes the broader product direction and planned platform scope. The current workspace contains a limited set of implemented foundations; other modules are planned or in development. A feature should only be treated as functional when it has actually been implemented and verified.</p></details>
+<details><summary>Can I use the BusinessOS workspace today?</summary><p>You can open and explore the current browser-based workspace prototype. Some workflows may be demonstration-level. Unless a production backend is separately deployed and configured, demo records are stored locally in that browser and are not synchronised between different users or devices.</p></details>
+<details><summary>Is BusinessOS a website builder, a business management tool, or both?</summary><p>Both are core parts of the product direction. BusinessOS is intended to support a business's digital presence as well as its day-to-day operations, customer workflows and growth activities. The depth and availability of each capability will depend on its implementation stage.</p></details>
+<details><summary>Who is BusinessOS designed for?</summary><p>The platform is being designed for small and local businesses, startups, entrepreneurs, freelancers, agencies, service providers, retailers, restaurants, educational businesses, professional services and growing organisations. The aim is to let organisations start with relevant workflows and expand over time.</p></details>
+</div>
+<div class="faq-category"><span>02</span><div><h3>Plans, pricing &amp; getting started</h3><p>Practical expectations before adopting the platform.</p></div></div>
+<div class="faq-list">
+<details><summary>Is BusinessOS free forever?</summary><p>BusinessOS does not promise unlimited free access or permanently free infrastructure. The project prioritises free and open-source tools wherever practical, but hosting, databases, email delivery, AI inference, domains and third-party services can have usage limits or costs. Any future paid plans or charges should be communicated clearly before a user is asked to pay.</p></details>
+<details><summary>Do I need technical knowledge to use BusinessOS?</summary><p>The product is intended to make business workflows approachable for non-technical teams. The experience is being designed around clear navigation, guided setup and understandable controls. Some advanced configuration and integrations may still require technical assistance as those capabilities are developed.</p></details>
+<details><summary>How do I get started?</summary><p>Open the workspace and explore the areas currently available. For a real business rollout, first confirm which workflows are implemented, decide who should have access, and verify the data, backup and integration arrangements before entering important business records.</p></details>
+<details><summary>Can a business start small and add more modules later?</summary><p>That is a central product principle. BusinessOS is planned as a modular platform so an organisation can begin with the workflows it needs and expand as its requirements grow. The exact module activation and configuration experience will depend on the capabilities released at that time.</p></details>
+</div>
+<div class="faq-category"><span>03</span><div><h3>Data, access &amp; security</h3><p>How information and responsibilities are intended to be handled.</p></div></div>
+<div class="faq-list">
+<details><summary>Where is my workspace data stored?</summary><p>In the current demo experience, records may be stored in the browser's local storage on that device. This is not the same as a centrally hosted production database, and clearing browser data or changing devices can affect access to those demo records. Do not use a prototype as the only store for critical business information.</p></details>
+<details><summary>Does BusinessOS support different roles and permissions?</summary><p>Role separation is a foundational requirement. The intended model distinguishes Owner, Global Admin, Customer and Staff experiences, with access limited by role, organisation and assigned responsibility. Production-grade enforcement must be implemented and tested on the backend as well as reflected in the interface.</p></details>
+<details><summary>Can one business see another business's private records?</summary><p>Business data must be isolated by organisation, and users should only access records they are authorised to see. This is a security requirement, not a claim that every production control is already deployed. Tenant isolation and permission enforcement need to be verified before handling sensitive or live customer data.</p></details>
+<details><summary>Is BusinessOS ready for sensitive or critical business data?</summary><p>Do not assume that the current prototype is production-ready for sensitive, regulated or business-critical records. A production rollout requires verified authentication, server-side authorisation, secure configuration, backups, monitoring, recovery procedures and appropriate privacy controls.</p></details>
+</div>
+<div class="faq-category"><span>04</span><div><h3>Websites, integrations &amp; roadmap</h3><p>How the platform can connect with your wider business.</p></div></div>
+<div class="faq-list">
+<details><summary>Can BusinessOS help create a business website?</summary><p>Yes. Website and digital-experience creation is part of the core product direction. The planned studio includes responsive business pages and related digital experiences. The full website-builder scope should not be assumed to be available until each capability is released and verified.</p></details>
+<details><summary>Does BusinessOS connect with external apps and services?</summary><p>Integrations are part of the planned platform scope. Each connection will depend on the provider, supported API, permissions, configuration and any applicable service costs. No third-party integration should be considered active unless it is specifically listed as connected and tested.</p></details>
+<details><summary>Does BusinessOS include AI and automation?</summary><p>AI-assisted workflows and automation are part of the product direction. Their availability will depend on the specific feature, approved provider, configuration and operating costs. AI features are not represented as unlimited or automatically included in every workspace.</p></details>
+<details><summary>When will all planned modules be available?</summary><p>There is no single completion date promised for the entire platform. BusinessOS is being developed in stages, with implementation, testing and release verification required for each capability. The roadmap may evolve as requirements and technical dependencies are validated.</p></details>
+</div>
+</div></div>
+<div class="faq-bottom-cta"><div><span>STILL EXPLORING?</span><h3>See what is available in the workspace.</h3><p>Open the current experience and review the capabilities that are ready to explore.</p></div><a class="button button-dark" href="sign-in.html">Open BusinessOS <span>↗</span></a></div>
+</div></section>
+
+<section class="closing-cta" id="workspace"><div class="cta-orb"></div><div class="cta-content"><span>ONE PLATFORM. MANY POSSIBILITIES.</span><h2>Make room for<br><em>better business.</em></h2><p>Explore the current BusinessOS workspace and follow the platform as it grows.</p><a class="button button-white" href="sign-in.html">Open BusinessOS workspace <span>↗</span></a><small>Current workspace prototype · Product capabilities are released in stages.</small></div></section>
 </main>
-<footer><div class="shell footer-grid"><div><a class="brand footer-brand" href="#home"><span class="mark">B</span> BusinessOS</a><p>A connected workspace for the work behind your business.</p></div><div><b>PRODUCT</b><a href="#platform">Platform</a><a href="#solutions">Solutions</a><a href="#industries">Industries</a><a href="#experience">Experience Center</a></div><div><b>COMPANY</b><a href="about.html">About BusinessOS</a><a href="faq.html">FAQ</a><a href="admin.html">Admin Control Center</a><a href="#portfolio">Portfolio status</a><a href="help/">Help Center</a><a href="blog/">Journal</a><a href="#legal">Policies</a></div><div><b>PROJECT</b><a href="https://github.com/gkbusiness/BusinessOS" target="_blank" rel="noopener noreferrer">GitHub repository</a><a href="#pricing">Pricing status</a><a href="help/">Help Center</a><a href="#contact">Contact</a></div></div><div class="shell footer-bottom">© <span id="year"></span> BusinessOS <span>Built with clarity. Designed for growth.</span></div></footer>
-<nav class="bottom-nav" aria-label="Quick navigation"><a href="#home">⌂<small>Home</small></a><a href="#platform">▦<small>Platform</small></a><a href="#solutions">◇<small>Solutions</small></a><a href="#contact">↗<small>Contact</small></a></nav>
-</body></html>
+
+<footer class="mega-footer" id="resources">
+<div class="mega-footer-top"><div class="footer-brand-block"><a class="brand footer-brand" href="#home"><span class="brand-symbol">b<span>.</span></span><span>business<span class="brand-os">OS</span></span></a><p>One connected platform to manage, build and grow your business.</p><a class="footer-main-link" href="sign-in.html">Open workspace ↗</a></div>
+<div class="footer-column"><h3>Platform</h3><a href="#platform">Overview</a><a href="#capabilities">All capabilities</a><a href="#workflow">How it works</a><a href="platform/website-and-digital-studio.html">Website Studio</a><a href="experience-center.html">Experience Center</a><a href="sign-in.html">Product workspace</a></div>
+<div class="footer-column"><h3>Business tools</h3><a href="platform/customer-growth.html">CRM &amp; sales</a><a href="platform/work-and-people.html">Projects &amp; tasks</a><a href="platform/finance-and-commerce.html">Finance &amp; billing</a><a href="platform/finance-and-commerce.html">Inventory &amp; commerce</a><a href="platform/work-and-people.html">Team &amp; HR</a><a href="platform/customer-growth.html">Support &amp; service</a></div>
+<div class="footer-column"><h3>Build &amp; grow</h3><a href="platform/website-and-digital.html">Website builder</a><a href="platform/customer-growth.html">Marketing</a><a href="platform/intelligence-and-automation.html">AI &amp; automation</a><a href="platform/intelligence-and-automation.html">Analytics &amp; reports</a><a href="platform/work-and-people.html">Integrations</a><a href="#solutions">Business solutions</a></div>
+<div class="footer-column"><h3>Organisation</h3><a href="#trust">Security &amp; trust</a><a href="platform/work-and-people.html">Administration</a><a href="#faq">FAQs</a><a href="README.md">Developer information</a><a href="https://github.com/gkbusiness/Me94">GitHub repository ↗</a><a href="https://github.com/gkbusiness/Me94/issues">Feedback &amp; issues ↗</a></div>
+</div>
+<div class="mega-footer-bottom"><a class="brand footer-brand" href="#home"><span class="brand-symbol">b<span>.</span></span><span>business<span class="brand-os">OS</span></span></a><span>© 2026 BusinessOS. All rights reserved.</span><div><a href="terms.html">Terms &amp; Conditions</a><a href="terms.html#domain-services">Domain &amp; hosting</a><a href="#trust">Privacy &amp; data principles</a><a href="#trust">Security</a><a href="#faq">Help &amp; FAQs</a></div><span>Built for business clarity.</span>
+<div class="owner-pricing-footer" style="max-width:1350px;margin:12px auto 0;display:flex;justify-content:flex-end;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-size:10px;color:#afbeb2">OWNER CONTROL</span><a href="#owner-pricing-login" data-owner-pricing-login style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid #ffffff45;border-radius:10px;color:#d5edbf;text-decoration:none;font-size:11px;font-weight:800">Owner ↗</a></div>
+<div class="staff-playbook-footer" style="max-width:1350px;margin:18px auto 0;padding-top:16px;border-top:1px solid #ffffff20;display:flex;justify-content:flex-end;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-size:10px;color:#afbeb2">INTERNAL TEAM RESOURCE</span><a href="#staff-login" data-staff-login style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid #ffffff45;border-radius:10px;color:#d5edbf;text-decoration:none;font-size:11px;font-weight:800">Staff Marketing &amp; Sales Playbook ↗</a></div>
+</div>
+<div class="marketing-control-footer" style="max-width:1350px;margin:12px auto 0;padding-top:12px;border-top:1px solid #ffffff20;display:flex;justify-content:flex-end;align-items:center"><a href="marketing.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid #ffffff45;border-radius:10px;color:#d5edbf;text-decoration:none;font-size:11px;font-weight:800">Marketing Control Center ↗</a></div>
+
+<div class="website-demos-footer" style="max-width:1350px;margin:12px auto 0;padding-top:12px;border-top:1px solid #ffffff20;display:flex;justify-content:flex-end;align-items:center"><a href="website-demos.html" style="display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid #ffffff45;border-radius:10px;color:#d5edbf;text-decoration:none;font-size:11px;font-weight:800">Explore Website Demos ↗</a></div>
+</footer>
+<style>
+#staffLoginOverlay{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(8,20,14,.68);backdrop-filter:blur(7px)}
+#staffLoginOverlay.is-open{display:flex}
+#staffLoginBox{width:min(100%,370px);background:#fff;border:1px solid #dce7df;border-radius:18px;padding:23px;color:#172820;box-shadow:0 24px 80px #0005}
+#staffLoginBox h2{margin:0 0 5px;font-size:22px;letter-spacing:-.04em;color:#123e2c}
+#staffLoginBox p{margin:0 0 16px;color:#64736a;font-size:12px;line-height:1.6}
+#staffLoginBox label{display:block;font-size:11px;font-weight:800;margin:0 0 6px}
+#staffLoginPassword{width:100%;height:45px;border:1px solid #cbd9cf;border-radius:10px;padding:0 12px;font:inherit;font-size:14px;outline:none}
+#staffLoginPassword:focus{border-color:#176b45;box-shadow:0 0 0 3px #176b4520}
+.staff-login-actions{display:flex;gap:8px;margin-top:14px}
+.staff-login-actions button{flex:1;border:1px solid #176b45;border-radius:10px;padding:11px;background:#176b45;color:white;font-weight:850;cursor:pointer}
+.staff-login-actions button.secondary{background:#fff;color:#176b45}
+#staffLoginError{min-height:18px;margin-top:8px;color:#b42318;font-size:11px;font-weight:700}
+</style>
+<div id="staffLoginOverlay" role="dialog" aria-modal="true" aria-labelledby="staffLoginTitle">
+ <form id="staffLoginBox">
+  <div style="font-size:10px;letter-spacing:.13em;font-weight:900;color:#176b45;margin-bottom:9px">BUSINESSOS · STAFF ACCESS</div>
+  <h2 id="staffLoginTitle">Staff Playbook Login</h2>
+  <p>इस internal team resource को खोलने के लिए password दर्ज करें।</p>
+  <label for="staffLoginPassword">Password</label>
+  <div class="password-field"><input id="staffLoginPassword" type="password" autocomplete="current-password" placeholder="Enter staff password" required><button class="password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button></div>
+  <div class="staff-login-actions"><button type="submit">Login &amp; Continue</button><button class="secondary" type="button" id="staffLoginCancel">Cancel</button></div>
+  <div id="staffLoginError" role="status" aria-live="polite"></div>
+ </form>
+</div>
+<div id="ownerPricingLoginOverlay" role="dialog" aria-modal="true" aria-labelledby="ownerPricingLoginTitle" hidden>
+ <form id="ownerPricingLoginForm">
+  <span class="opl-kicker">BUSINESSOS · OWNER ACCESS</span><h2 id="ownerPricingLoginTitle">Owner Pricing Control Center</h2>
+  <p>Pricing settings kholne ke liye owner password enter karein.</p>
+  <label for="ownerPricingPassword">Password</label><div class="password-field"><input id="ownerPricingPassword" type="password" autocomplete="current-password" required placeholder="Enter owner password"><button class="password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button></div>
+  <div class="opl-actions"><button type="submit">Unlock control center ↗</button><button type="button" id="ownerPricingCancel">Cancel</button></div><small id="ownerPricingError" role="status"></small>
+ </form>
+</div>
+<style>
+#ownerPricingLoginOverlay[hidden]{display:none!important}#ownerPricingLoginOverlay{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;padding:18px;background:#07130edb;backdrop-filter:blur(8px)}
+#ownerPricingLoginForm{width:min(100%,430px);padding:30px;background:#fff;border:1px solid #e3e9e4;border-radius:18px;box-shadow:0 28px 90px #0005;color:#1d3023}
+#ownerPricingLoginForm .opl-kicker{font-size:10px;font-weight:900;letter-spacing:.14em;color:#46744c}
+#ownerPricingLoginForm h2{font-size:25px;letter-spacing:-.045em;margin:12px 0 7px}
+#ownerPricingLoginForm p{font-size:13px;line-height:1.6;color:#718075;margin:0 0 20px}
+#ownerPricingLoginForm label{display:block;font-size:12px;font-weight:800;margin-bottom:7px}
+#ownerPricingPassword{width:100%;height:48px;border:1px solid #d4dfd5;border-radius:10px;padding:0 13px;font:inherit}
+.opl-actions{display:flex;gap:9px;margin-top:14px}.opl-actions button{flex:1;border:1px solid #244c30;border-radius:10px;padding:12px;background:#244c30;color:#fff;font-weight:800;cursor:pointer}.opl-actions button+button{background:#fff;color:#244c30}
+#ownerPricingError{display:block;min-height:18px;margin-top:10px;color:#b42318;font-size:11px}
+</style>
+<script>
+(function(){
+ "use strict";
+ const staffOverlay=document.getElementById("staffLoginOverlay");
+ const staffForm=document.getElementById("staffLoginBox");
+ const staffInput=document.getElementById("staffLoginPassword");
+ const staffError=document.getElementById("staffLoginError");
+ const ownerOverlay=document.getElementById("ownerPricingLoginOverlay");
+ const ownerForm=document.getElementById("ownerPricingLoginForm");
+ const ownerInput=document.getElementById("ownerPricingPassword");
+ const ownerError=document.getElementById("ownerPricingError");
+ function openStaff(e){e.preventDefault();staffOverlay.classList.add("is-open");staffInput.focus();}
+ function closeStaff(){staffOverlay.classList.remove("is-open");staffForm.reset();staffError.textContent="";}
+ function openOwner(e){e.preventDefault();ownerOverlay.hidden=false;ownerInput.focus();}
+ function closeOwner(){ownerOverlay.hidden=true;ownerForm.reset();ownerError.textContent="";}
+ document.querySelectorAll("[data-staff-login]").forEach(el=>el.addEventListener("click",openStaff));
+ document.querySelectorAll("[data-owner-pricing-login]").forEach(el=>el.addEventListener("click",openOwner));
+ document.getElementById("staffLoginCancel").addEventListener("click",closeStaff);
+ document.getElementById("ownerPricingCancel").addEventListener("click",closeOwner);
+ staffOverlay.addEventListener("click",e=>{if(e.target===staffOverlay)closeStaff();});
+ ownerOverlay.addEventListener("click",e=>{if(e.target===ownerOverlay)closeOwner();});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeStaff();closeOwner();}});
+ staffForm.addEventListener("submit",e=>{e.preventDefault();if(staffInput.value==="Sagar94"){location.href="staff-marketing-playbook.html";return;}staffError.textContent="Incorrect password. Please try again.";staffInput.focus();staffInput.select();});
+ ownerForm.addEventListener("submit",async e=>{
+  e.preventDefault();ownerError.textContent="";
+  try{
+   if(!window.crypto||!crypto.subtle)throw new Error("Secure check unavailable");
+   const digest=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(ownerInput.value));
+   const hash=Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,"0")).join("");
+   if(hash==="87419933524246d39cf18650f3808d158170a51786dade63b2c2a373c0c1e2e9"){
+    sessionStorage.setItem("me94-owner-pricing-unlocked","1");location.href="owner-pricing.html";
+   }else{ownerError.textContent="Password incorrect. Dobara try karein.";ownerInput.focus();ownerInput.select();}
+  }catch(err){ownerError.textContent="Password verification unavailable. Please open the HTTPS website.";}
+ });
+})();
+</script></body></html>

@@ -1,128 +1,67 @@
-# BusinessOS — Evidence-based Feature Status
+# BusinessOS — Feature Status
 
-Last repository audit: 21 December 2026. This document distinguishes code present in GitHub from features activated on a live backend. A file or UI is not proof of an operational service.
+Last reviewed: 2026-12-21. Status refers only to code in this repository.
 
-## Status key
-- **Code present** — source/UI/schema exists in the repository.
-- **Setup blocked** — requires owner-controlled service configuration or deployment.
-- **In development** — incomplete workflow or acceptance tests.
-- **Planned** — no complete implementation.
-- **Released** — deployed and verified end-to-end. No backend module currently qualifies solely from repository inspection.
-
-## 1. Public BusinessOS website
-
-All 561 registry entries are now searchable in the public page directory. A shared route shell resolves the 557 unique route slugs, preserving the four documented duplicate routes with explicit page-ID selection. Because GitHub Pages serves missing paths through `404.html`, these route shells still return HTTP 404 and are not production/SEO-ready 200 routes. All business workflows remain separately tracked below; shell presence is not feature completion.
-
-| Requirement | Evidence-based status | Remaining acceptance work |
+| Feature | Status | Evidence |
 |---|---|---|
-| Home / Platform / Solutions / Industries | Code present | Android + desktop browser QA |
-| About page | Code present: `about.html` | Live Pages verification, content review |
-| FAQ page | Code present: `faq.html` | Live Pages verification, content review |
-| About / FAQ / Admin navigation links | Code present in desktop, mobile and footer | Verify deployed navigation on devices |
-| Help Center and Journal | Static content present | Search/CMS/support integration not built |
-| Pricing / checkout | Deferred | Approved commercial scope, taxes, billing provider and reconciliation |
-| Portfolio / testimonials | Deferred intentionally | Verified client permission and evidence |
-| Experience Center | Concept only | Interactive builder, registry, device preview and quality gates |
-| Contact / enquiry | Public GitHub issue forms | Private intake endpoint, consent, spam/rate limits, retention and CRM persistence |
-| Hindi / English | Translation layer present | Full translation coverage and human proofreading |
-| SEO / sitemap / robots / 404 | Code present | Verify deployed URL, canonical and search indexing |
-| Accessibility / responsive / motion | Foundation present | Keyboard, screen reader, contrast, zoom, reduced motion and real-device audit |
-| Legal pages | Draft only | Qualified legal review and verified business identity/contact |
+| Premium product landing page | IMPLEMENTED | index.html, assets/landing.css, assets/landing.js |
+| Responsive landing page and mobile navigation | IMPLEMENTED | assets/landing.css, assets/landing.js |
+| English/Hindi landing page switching | IMPLEMENTED | data-en/data-hi content and language control |
+| Separate workspace demo route | IMPLEMENTED | app.html |
+| Workspace horizontal navigation; no sidebar | IMPLEMENTED | app.html, assets/styles.css |
+| Hindi/English workspace switching | IMPLEMENTED | Locale dictionaries in assets/app.js |
+| Customer directory demo create/search | DEMO | Browser-local flow in assets/app.js |
+| Tenant-scoped CRM customer CRUD API | IMPLEMENTED (API only) | backend/src/business-routes.js, migration 002 |
+| Tenant-scoped projects create/read/update API | IMPLEMENTED (API only) | backend/src/business-routes.js, migration 002 |
+| Tenant-scoped tasks CRUD API | IMPLEMENTED (API only) | backend/src/business-routes.js, migration 002 |
+| CRM leads schema | SCHEMA ONLY | backend/migrations/002_business_data.sql |
+| Finance invoices and expenses APIs | CREATE/LIST/UPDATE API | backend/src/business-routes.js, migration 003 |
+| Invoice payment recording and balance validation | IMPLEMENTED (API only) | invoice payment endpoint |
+| Inventory products and stock adjustment | IMPLEMENTED (API only) | product endpoints and transactional stock movements |
+| HR employee directory API | CREATE/LIST/UPDATE API | employees endpoint, migration 003 |
+| Support ticket API | CREATE/LIST/UPDATE API | tickets endpoint, migration 003 |
+| Marketing campaign API | CREATE/LIST/UPDATE API | campaigns endpoint, migration 003 |
+| Analytics summary endpoint | IMPLEMENTED (API only) | reports/summary endpoint |
+| Database-backed frontend integration | NOT IMPLEMENTED | Public workspace remains browser-local demo |
+| Website Studio, AI workflows, billing/subscriptions | NOT IMPLEMENTED | No production integrations or execution engine |
+| Task demo create/complete/reopen | DEMO | Browser-local flow in assets/app.js |
+| Dashboard metrics and module catalogue | DEMO | app.html, assets/app.js |
+| PWA manifest and app icon | IMPLEMENTED | manifest.webmanifest, assets/icon.svg |
+| Offline shell for landing and workspace | IMPLEMENTED | service-worker.js |
+| Automated syntax and behavior checks | IMPLEMENTED | package.json, tests/app.test.js, .github/workflows/ci.yml |
+| Development authentication / sessions | IMPLEMENTED (API only) | backend/src/server.js; not hosted |
+| Production authentication / sessions | NOT IMPLEMENTED | Requires deployed backend and identity provider |
+| Development database schema / migrations | IMPLEMENTED (API only) | backend/migrations/001–003; requires local PostgreSQL |
+| Production database connection | NOT IMPLEMENTED | No production database is connected |
+| Organization membership guards | IMPLEMENTED (API only) | API checks membership for organization-scoped routes |
+| Complete production RBAC / RLS | NOT IMPLEMENTED | Role matrix and database row-level security remain incomplete |
+| Billing, backups and operational monitoring | NOT IMPLEMENTED | Not connected or deployed |
 
-## 2. Identity, database and workspace
+**Important:** frontend customer/task records use browser localStorage for demonstration only. This is not secure storage, not shared between users/devices and not suitable for real business data. A feature is marked implemented only for the exact scope described in its row.
 
-| Requirement | Evidence-based status | Remaining acceptance work |
-|---|---|---|
-| Supabase Auth UI | Code present | Project URL/key, Auth URL allowlist, email delivery and end-to-end tests |
-| Public signup | Intentionally disabled | Legal approval and server-verified consent workflow |
-| Profile, tenant and membership schema | Starter SQL present | Apply to fresh project; migration and RLS tests |
-| Tenant integrity migration | SQL present | Apply and verify cross-tenant denial |
-| Leads / Customers / Projects / Tasks | Starter schema and generic workspace CRUD UI present | Live database setup, workflow fields, assignment, validation, pagination, audit and tests |
-| Workspace creation / tenant switching | UI/source present | Live onboarding and membership verification |
-| Session lifecycle | Source present | Live Auth tests, expiry/recovery and abuse protection |
-| Notifications / file storage | Planned | Secure storage policies and notification service |
-| Monitoring / backups / restore | Planned | Operational configuration and restore drill |
+| Industry website Experience Center | DEMO | experience-center.html, assets/experience-center.css, assets/experience-center.js — 43 categories, 6 styles × 5 layouts × 10 architectures (12,900 calculated directions), 50-item capability library, responsive concept editor and sample feature guides. |\n| Customer Decision Journey | DEMO | experience-center.html, assets/experience-conversion.css, assets/experience-conversion.js — 10 decision-support principles, guided progress, personalized business brief, goal-based scope suggestions, transparent user-entered cost inputs, local save and text export. No server submission or official pricing is claimed. |\n| Interactive Experience Lab | DEMO | assets/experience-lab.js, assets/experience-lab.css — 26 browser-side planning tools covering guided discovery, moodboards, homepage structure, sitemap, typography, gallery, commerce/booking simulations, language/theme/motion/accessibility previews, SEO, lead/chat samples, comparison, feedback, timelines, domain ideas, hosting, maintenance, proposal and saved selections. No live AI, domain lookup, performance audit, payment, WhatsApp or backend service is claimed. |
 
-## 3. Tenant Admin Control Center
+| Website visual style combinations | DEMO | Six selectable design systems (editorial, luxury, minimal, corporate, bold, playful) applied to each of the 10 starter business concepts; not 300 independently completed production sites. |
+| Website photography & marketing visual showcase | DEMO | Four image placements per concept: landing-page hero, homepage feature, marketing campaign, service/portfolio; illustrative stock imagery pending asset licensing and customer-approved replacement. |
 
-| Requirement | Evidence-based status | Remaining acceptance work |
-|---|---|---|
-| Admin page and settings UI | Code present | Supabase setup and browser QA |
-| Member listing | Code present | Profile display, pagination and privacy review |
-| Invite member / role update Edge Functions | Source present | Deploy, configure secrets/email and test all role boundaries |
-| Settings audit trigger / audit viewer | SQL/UI present | Apply migration and verify audit integrity |
-| Global Super Admin console | Planned | Secure bootstrap, global permission model, audit and break-glass procedure |
-| Owner transfer / recovery | Planned | Verified multi-step ownership transfer and recovery |
-| MFA enforcement | Planned | Privileged MFA policy and tested recovery |
-| Invitation expiry / resend / revoke | Planned | Token lifecycle and email workflow |
-| Bulk operations / audit export | Planned | Scoped permissions, export logging and privacy review |
+| Customer website demo editor | DEMO | Category-specific feature toggles, up to 10 custom feature ideas, five layout choices, brand colour, typography, editable hero/About text and local image preview. Draft configuration is saved in same-origin browser storage and submitted to the authenticated order API when deployed; no website publishing yet. |
+| Category About and FAQ experience | DEMO | Each preview has business-specific About copy and seeded FAQ responses. FAQ is not live AI generation. |
+| Website price estimator | DEMO | Illustrative sample formula only; ₹8,000 base + ₹650 per selected feature. Not approved service pricing or a binding quote. |
+| Customer website request and order tracking | IMPLEMENTED (API + UI; deployment dependent) | website-orders.html, assets/website-orders.js, backend/src/website-orders.js, migration 004; requires hosted API/database and authenticated session. |
+| Platform team order queue and quotation updates | IMPLEMENTED (API + UI; setup dependent) | PLATFORM_OPERATOR_EMAILS allowlist, platform API routes and restricted queue on website-orders.html. |
+| Razorpay checkout and payment verification | IMPLEMENTED (API adapter; disabled until configured) | Server-side order creation, callback signature + captured-state verification, raw-body webhook signature and event idempotency. Requires provider credentials and adult business-account owner approval. |
 
-## 4. Customer, staff and business operations
+| BusinessOS Support hub | UI PRESENT — ROUTES ONLY | index.html#support and experience-center.html#support-center; FAQ, website order portal, domain terms and public product feedback links. No staffed ticket inbox or response-time SLA is active. |
+| Terms & Conditions | DRAFT — LEGAL REVIEW REQUIRED | terms.html; detailed website development, domain, hosting, content, payment, cancellation, support and dispute terms with verified-business placeholders. Not approved for customer contracts. |
+| Industry directory expansion | DEMO | 43 category-specific concept records, industry-specific feature guides and 4 illustrative Unsplash photo placements per category. 12,900 calculated selectable directions; not 12,900 production websites. |
 
-| Module | Status | Missing implementation |
-|---|---|---|
-| Customer portal | Planned | Customer-scoped dashboard, own orders/projects/files, approvals, tickets, export/deletion |
-| Staff workspace | Planned | Assigned work, scoped customer communication, workload and review queues |
-| CRM pipeline | Starter leads table only | New Lead → Contacted → Interested → Proposal Sent → Negotiation → Converted/Lost, scoring, source, owner, follow-up |
-| Customer onboarding | Planned | Requirements, assets, domain, checklist, consent and handoff |
-| Quotes / proposals | Planned | Line items, discounts, tax, milestones, PDF, approval, expiry |
-| Orders | Planned | Order lifecycle, validation and customer confirmation |
-| Project delivery | Starter projects/tasks only | Milestones, dependencies, assignments, time tracking, files and customer approvals |
-| Design approvals / revisions | Planned | Versioned assets, revision limits, approval history |
-| Invoices / payments | Planned | Invoice numbering, payment provider, webhook verification, reconciliation and refunds |
-| Expenses / finance | Planned | Categories, receipts, permissions and reports |
-| Support tickets / messages | Planned | Private intake, SLA, attachments, notifications and staff/customer scopes |
-| Booking | Planned | Availability, time zones, conflict handling and confirmations |
-| Subscriptions / entitlements | Planned | Plan catalogue, entitlement enforcement, billing and lifecycle |
-| Domain / hosting lifecycle | Planned | Ownership, provider metadata, renewals and handover; never store registrar passwords |
 
-## 5. Website Studio and Experience Center
+## Experience Center enterprise showroom redesign — 21 December 2026
+- Added a BusinessOS-branded enterprise visual layer inspired by modern enterprise product-showroom patterns: stronger horizontal navigation, scroll progress, refined hero and preview composition, image-led category cards, clearer content hierarchy, responsive demo/editor/lab/planner/support layouts, and consistent interaction states.
+- Added a dedicated motion controller for progressive scroll reveals, navigation section state, sticky-header feedback, reading progress and a user-controlled motion-off switch. System reduced-motion preferences are respected.
+- Existing 43 categories, 12,900 calculated selectable directions, 50 capability ideas, 26 local Experience Lab tools, demo editor, planner, terms and support routes are retained.
+- This is an original BusinessOS interface, not a pixel-identical Salesforce copy. Motion is original and intentionally restrained; it does not claim to reproduce every proprietary Salesforce animation.
+- CI syntax checks and unit tests are required before release. Visual verification on real desktop and mobile browsers remains a separate QA gate.
 
-| Module | Status | Missing implementation |
-|---|---|---|
-| Website Studio | Planned | Visual editor, component library, responsive preview, validation, version history and publishing |
-| CMS / blog editor | Planned | Authenticated content workflow, draft/review/publish and SEO |
-| Forms / products / booking widgets | Planned | Configurable components and secure submission APIs |
-| Staging / production publishing | Planned | Build pipeline, preview URLs, approval, rollback and domain handover |
-| Experience Center | Concept only | Demo registry, real interactions, role/device/language variants and quality certification |
-| 25,000+ combinations | Future target only | Curated content pipeline; never claim achieved until measured |
 
-## 6. Growth, sales, academy and AI
-
-| Module | Status | Missing implementation |
-|---|---|---|
-| Growth OS / marketing | Planned | Campaigns, content calendar, approvals, attribution and consent |
-| Sales intelligence | Planned | Pipeline analytics, forecast methodology and source data validation |
-| Smart Order guidance | Planned | Requirements wizard, quote validation and customer approval |
-| Academies | Planned | Course content, enrollment, progress, assessments and role separation |
-| AI gateway / agents | Planned | Server-side provider adapter, budgets, access controls, prompt safety, logs and evaluation |
-| AI knowledge retrieval | Planned | Approved sources, citations, freshness and grounding tests |
-| AI usage accounting | Planned | Per-tenant quotas, cost tracking and abuse limits |
-| Automation engine | Planned | Rule builder, triggers, queues, retries, idempotency and audit |
-| Analytics | Planned | Event definitions, privacy, verified database-backed metrics and reporting |
-
-## 7. Governance, security and release
-
-| Requirement | Status | Acceptance evidence still required |
-|---|---|---|
-| Tenant RLS | Starter policies present | Live tests for every table and cross-tenant denial |
-| Server-side authorization | Some admin functions present | Full permission matrix and endpoint-by-endpoint tests |
-| Audit logs | Starter schema and settings trigger present | Tamper-resistance, coverage, retention and export |
-| Feature flags | Planned | Server-enforced entitlements and release controls |
-| Consent / privacy requests | Planned | Consent ledger, access/export/deletion and retention jobs |
-| Rate limits / abuse protection | Planned | Tested limits on public and authenticated endpoints |
-| Backups / disaster recovery | Planned | Scheduled backups and successful restore drill |
-| CI / static validation | Existing workflow source | Latest main-branch run must be checked after each merge |
-| Automated tests | Incomplete | Unit, integration, RLS, E2E, accessibility and performance suites |
-| Dev / staging / production | Not configured as full environments | Separate projects, secrets and migration promotion |
-| Production release | Not released | Legal, security, accessibility, browser, performance, operations and owner sign-off |
-
-## External prerequisites that cannot be truthfully fabricated
-1. A real Supabase project and its public Project URL + publishable/anon key.
-2. Owner-run SQL migrations and Edge Function deployment with secrets stored only in Supabase.
-3. Verified email delivery and redirect allowlist.
-4. Legal entity/contact information and qualified review before collecting customer data or enabling signup.
-5. Provider choices/credentials for payments, email, AI or other integrations if those services are activated. Keep integrations optional and free-tier-first.
-6. Real-device testing and explicit production release approval.
-
-**Release rule:** do not label a module Functional, Tested or Released until its acceptance evidence exists. The goal is complete implementation, not a large dashboard full of non-working buttons.
+| Dedicated Experience Lab workspace | DEMO | experience-lab.html, assets/experience-lab-page.css, assets/experience-lab-page.js — searchable/filterable 26-tool directory and detailed per-tool guides; existing browser-local simulations retained. No live integrations implied. |

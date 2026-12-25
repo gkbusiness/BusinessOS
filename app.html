@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfcf9">
+<meta name="description" content="BusinessOS workspace prototype"><title>BusinessOS — Workspace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/workspace-premium-v3.css?v=businessos-ui-15"><script src="assets/app.js" defer></script><script src="assets/account.js" defer></script>
+<link rel="stylesheet" href="assets/ui-polish.css?v=20261221-premium-ui">
+<link rel="stylesheet" href="assets/universal-search.css?v=search-4"><script src="assets/universal-search.js?v=search-4" defer></script>
+<link rel="stylesheet" href="assets/design-system-refinement.css?v=1"><script src="assets/design-motion.js?v=1" defer></script><link rel="stylesheet" href="assets/show-password.css?v=1"><script src="assets/show-password.js?v=1" defer></script></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="BusinessOS home"><span class="brand-symbol">b<span>.</span></span><span>business<span class="brand-os">OS</span></span></a>
+  <div class="workspace-switch"><span class="workspace-switch-icon">N</span><span><small>WORKSPACE</small><strong>Northstar Studio</strong></span><span class="switch-chevron">⌄</span></div>
+  <div class="topbar-actions"><span class="demo-pill" data-i18n="demoMode">DEMO MODE</span><button class="icon-button" id="languageButton" type="button">हिंदी</button><button class="avatar" aria-label="Demo workspace profile">G</button></div>
+</header>
+<nav class="primary-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <button class="nav-link active" data-view="overview" data-i18n="overview">Overview</button>
+    <button class="nav-link" data-view="customers" data-i18n="customers">Customers</button>
+    <button class="nav-link" data-view="projects">Projects</button>
+    <button class="nav-link" data-view="tasks" data-i18n="tasks">Tasks</button>
+    <button class="nav-link" data-view="modules" data-i18n="modules">Modules</button>
+    <button class="nav-link" data-view="experience" data-i18n="experience">Experience Center</button>
+    <button class="nav-link" data-view="finance">Finance</button>
+    <button class="nav-link" data-view="inventory">Inventory</button>
+    <button class="nav-link" data-view="people">Team</button>
+    <button class="nav-link" data-view="support">Support</button>
+    <button class="nav-link" data-view="marketing">Marketing</button>
+    <button class="nav-link" data-view="analytics">Reports</button>
+    <a class="nav-home" href="./">Back to site ↗</a>
+  </div>
+</nav>
+<main id="main" class="page-shell">
+  <div class="notice" role="note"><span class="notice-dot"></span><span><strong data-i18n="prototypeNotice">Local prototype:</strong> <span data-i18n="prototypeText">Sample records are stored only in this browser. This is not a secure multi-user service.</span></span></div>
+  <section class="view active" id="view-overview" aria-labelledby="pageTitle">
+    <div class="workspace-context"><div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong>Overview</strong></div><div class="context-actions"><span class="sync-state"><i></i> All changes saved</span><button class="secondary-button" type="button" data-go="customers">＋ New customer</button><button class="primary-button" type="button" data-go="tasks">＋ Create task</button></div></div>
+    <div class="page-heading dashboard-heading"><div><p class="eyebrow" id="dashboardEyebrow">YOUR BUSINESS, AT A GLANCE</p><h1 id="pageTitle">Good morning, Gangaram.</h1><p class="muted">Here’s what’s happening across your workspace today.</p></div><div class="heading-meta"><span class="date-chip" id="todayLabel"></span></div></div>
+    <div class="metric-grid dashboard-metrics">
+      <article class="metric-card revenue-card"><div class="metric-top"><span class="metric-label">Total invoiced</span><span class="metric-icon revenue-icon">₹</span></div><strong id="revenueMetric">—</strong><div class="metric-bottom"><span class="metric-change neutral">Connected data</span><span class="metric-foot">from workspace invoices</span></div><div class="metric-accent"></div></article>
+      <article class="metric-card"><div class="metric-top"><span class="metric-label" data-i18n="totalCustomers">Total customers</span><span class="metric-icon customers-icon">◎</span></div><strong id="customerMetric">0</strong><div class="metric-bottom"><span class="metric-change positive">Active relationships</span><span class="metric-foot">in this workspace</span></div></article>
+      <article class="metric-card"><div class="metric-top"><span class="metric-label" data-i18n="openTasks">Open tasks</span><span class="metric-icon tasks-icon">◷</span></div><strong id="taskMetric">0</strong><div class="metric-bottom"><span class="metric-change neutral">Needs attention</span><span class="metric-foot">across your team</span></div></article>
+      <article class="metric-card"><div class="metric-top"><span class="metric-label" data-i18n="completedTasks">Completed tasks</span><span class="metric-icon completed-icon">✓</span></div><strong id="doneMetric">0</strong><div class="metric-bottom"><span class="metric-change positive">Moving forward</span><span class="metric-foot">tasks completed</span></div></article>
+    </div>
+    <div class="dashboard-main-grid">
+      <article class="panel performance-panel"><div class="panel-heading"><div><p class="eyebrow">PERFORMANCE</p><h2>Business overview</h2><p class="panel-subtitle">A snapshot of activity across your business.</p></div><button class="period-chip" type="button">Last 7 days <span>⌄</span></button></div>
+        <div class="performance-summary"><div><span class="summary-label">Workspace activity</span><strong>Steady momentum</strong></div><div class="activity-legend"><i></i> Activity</div></div>
+        <div class="activity-chart dashboard-chart" aria-label="Illustrative weekly activity chart"><div class="chart-y"><span>High</span><span>Medium</span><span>Low</span></div><div class="chart-plot"><div class="chart-gridlines"><i></i><i></i><i></i></div><div class="chart-columns"><div><i style="height:38%"></i><span>Mon</span></div><div><i style="height:58%"></i><span>Tue</span></div><div><i style="height:46%"></i><span>Wed</span></div><div><i style="height:76%"></i><span>Thu</span></div><div><i style="height:62%"></i><span>Fri</span></div><div><i style="height:88%"></i><span>Sat</span></div><div><i style="height:69%"></i><span>Sun</span></div></div></div></div>
+        <div class="chart-footer"><span><i class="chart-dot"></i> Sample activity data</span><span>Updated just now</span></div>
+      </article>
+      <article class="panel priority-panel"><div class="panel-heading"><div><p class="eyebrow">YOUR WORK QUEUE</p><h2>Priority focus</h2><p class="panel-subtitle">The next things to move forward.</p></div><button class="text-button" data-go="tasks">View all ↗</button></div><div id="overviewTasks" class="task-list"></div><div class="priority-footer"><span class="priority-footer-icon">✦</span><span>Small steps make meaningful progress.</span></div></article>
+    </div>
+    <div class="dashboard-bottom-grid">
+      <article class="panel customers-panel"><div class="panel-heading"><div><p class="eyebrow">RELATIONSHIPS</p><h2>Recent customers</h2><p class="panel-subtitle">Stay close to the people you work with.</p></div><button class="text-button" data-go="customers">All customers ↗</button></div><div class="overview-customer-list" id="overviewCustomers"></div></article>
+      <article class="panel getting-started-panel"><div class="getting-started-icon">✳</div><p class="eyebrow">MAKE IT YOURS</p><h2>Your workspace, your way.</h2><p>Bring customer relationships and daily work together in one calm, focused place.</p><div class="getting-started-links"><button type="button" data-go="customers">Manage customers <span>↗</span></button><button type="button" data-go="modules">Explore modules <span>↗</span></button></div></article>
+    </div>
+
+    <section class="dashboard-intelligence" aria-labelledby="operationsTitle">
+      <div class="section-heading operations-heading"><div><p class="eyebrow">OPERATIONS · CONTROL CENTRE</p><h2 id="operationsTitle">The details behind the day.</h2><p>Understand momentum across sales, delivery and customer relationships.</p></div><span class="sample-data-label"><i></i> Illustrative workspace data</span></div>
+      <div class="operations-grid">
+        <article class="panel pipeline-panel">
+          <div class="panel-heading"><div><p class="eyebrow">SALES · PIPELINE</p><h2>Opportunity flow</h2><p class="panel-subtitle">A clear view from first contact to close.</p></div><span class="panel-icon">↗</span></div>
+          <div class="pipeline-total"><strong>₹12.8L</strong><span>Potential pipeline value</span></div>
+          <div class="pipeline-stages">
+            <div class="pipeline-stage"><div class="stage-meta"><span>New enquiries</span><strong>42 <small>₹4.2L</small></strong></div><div class="stage-track"><i style="width:100%"></i></div></div>
+            <div class="pipeline-stage"><div class="stage-meta"><span>Qualified</span><strong>28 <small>₹3.6L</small></strong></div><div class="stage-track"><i style="width:68%"></i></div></div>
+            <div class="pipeline-stage"><div class="stage-meta"><span>Proposal sent</span><strong>16 <small>₹2.9L</small></strong></div><div class="stage-track"><i style="width:43%"></i></div></div>
+            <div class="pipeline-stage"><div class="stage-meta"><span>Negotiation</span><strong>8 <small>₹2.1L</small></strong></div><div class="stage-track"><i style="width:—%"></i></div></div>
+          </div>
+          <p class="panel-footnote">Sample pipeline stages and values · not connected to a live CRM.</p>
+        </article>
+        <article class="panel delivery-panel">
+          <div class="panel-heading"><div><p class="eyebrow">DELIVERY · PROJECTS</p><h2>Execution health</h2><p class="panel-subtitle">Progress across active workstreams.</p></div><span class="panel-icon">◎</span></div>
+          <div class="delivery-score"><div><strong>78<span>%</span></strong><small>Portfolio progress</small></div><div class="score-ring"><span>On track</span></div></div>
+          <div class="delivery-workstreams">
+            <div><span><b>Website redesign</b><small>Due 24 Dec</small></span><strong>92%</strong><i><em style="width:92%"></em></i></div>
+            <div><span><b>Customer onboarding</b><small>Due 27 Dec</small></span><strong>74%</strong><i><em style="width:74%"></em></i></div>
+            <div><span><b>Q1 growth plan</b><small>Due 04 Jan</small></span><strong>48%</strong><i><em style="width:48%"></em></i></div>
+          </div>
+          <p class="panel-footnote">Sample project progress · connect Projects to show live delivery.</p>
+        </article>
+        <article class="panel activity-panel">
+          <div class="panel-heading"><div><p class="eyebrow">WORKSPACE · ACTIVITY</p><h2>Recent movement</h2><p class="panel-subtitle">A timeline of the work getting done.</p></div><span class="panel-icon">⌁</span></div>
+          <div class="activity-timeline">
+            <div class="timeline-item"><span class="timeline-avatar avatar-green">AS</span><span><b>Aarav Sharma</b><small>Added a new customer record</small><time>Today · 09:42 AM</time></span><i class="timeline-dot"></i></div>
+            <div class="timeline-item"><span class="timeline-avatar avatar-sand">MP</span><span><b>Meera Patel</b><small>Completed a project milestone</small><time>Today · 09:18 AM</time></span><i class="timeline-dot"></i></div>
+            <div class="timeline-item"><span class="timeline-avatar avatar-lilac">GS</span><span><b>Gangaram</b><small>Updated the weekly business plan</small><time>Yesterday · 05:36 PM</time></span><i class="timeline-dot"></i></div>
+            <div class="timeline-item"><span class="timeline-avatar avatar-blue">KF</span><span><b>Kabir Foods</b><small>Shared a new customer enquiry</small><time>Yesterday · 03:12 PM</time></span><i class="timeline-dot"></i></div>
+          </div>
+          <p class="panel-footnote">Illustrative activity feed · actual audit events are not yet connected.</p>
+        </article>
+        <article class="panel health-panel">
+          <div class="panel-heading"><div><p class="eyebrow">BUSINESS · PULSE</p><h2>Business health</h2><p class="panel-subtitle">A balanced view of operating fundamentals.</p></div><span class="panel-icon">✳</span></div>
+          <div class="health-score"><div><strong>Good</strong><span>Overall workspace pulse</span></div><span class="health-pill">On track</span></div>
+          <div class="health-checks">
+            <div><span class="health-check-icon">✓</span><span><b>Customer relationships</b><small>Records are organised</small></span><em>Healthy</em></div>
+            <div><span class="health-check-icon">✓</span><span><b>Team execution</b><small>Priorities are visible</small></span><em>Healthy</em></div>
+            <div><span class="health-check-icon warning">!</span><span><b>Financial visibility</b><small>Connect Finance module</small></span><em class="health-pending">Setup</em></div>
+            <div><span class="health-check-icon warning">!</span><span><b>Automation coverage</b><small>Workflows not configured</small></span><em class="health-pending">Setup</em></div>
+          </div>
+          <p class="panel-footnote">Readiness checklist only · not a financial or security assessment.</p>
+        </article>
+      </div>
+    </section>
+    <section class="dashboard-focus-strip"><div><span class="focus-icon">✦</span><span><b>Build a more complete operating picture</b><small>Connect your live data sources to replace sample indicators with real business intelligence.</small></span></div><button class="secondary-button" type="button" data-go="experience">Explore the platform ↗</button></section>
+    <section class="quick-row dashboard-quick-row"><div><span class="quick-icon">＋</span><span><strong>Ready for your next move?</strong><small>Create a task or add a customer in seconds.</small></span></div><button class="secondary-button" data-go="customers" data-i18n="manageCustomers">Manage customers</button><button class="primary-button" data-go="tasks">Open task list <span>↗</span></button></section>
+  </section>
+  <section class="view" id="view-customers" aria-labelledby="customersTitle"><div class="page-heading"><div><p class="eyebrow" data-i18n="relationships">RELATIONSHIPS</p><h1 id="customersTitle" data-i18n="customers">Customers</h1><p class="muted" data-i18n="customersSubtitle">Keep important customer details close at hand.</p></div><button class="primary-button" id="addCustomerButton" data-i18n="addCustomer">＋ Add customer</button></div><article class="panel table-panel"><div class="table-toolbar"><div><h2>All customers</h2><p class="panel-subtitle">Your customer relationships in one place.</p></div><div class="table-tools"><input id="customerSearch" type="search" data-i18n-placeholder="searchCustomers" placeholder="Search customers…" aria-label="Search customers"><span class="muted" id="customerCount"></span></div></div><div class="table-wrap"><table><thead><tr><th data-i18n="name">Name</th><th data-i18n="company">Company</th><th data-i18n="email">Email</th><th data-i18n="status">Status</th><th>Portal access</th></tr></thead><tbody id="customerRows"></tbody></table></div><p class="empty-state hidden" id="customerEmpty" data-i18n="noCustomers">No customers yet. Add your first customer.</p></article></section>
+  <section class="view" id="view-projects" aria-labelledby="projectsTitle"><div class="page-heading"><div><p class="eyebrow">DELIVERY · PROJECTS</p><h1 id="projectsTitle">Projects</h1><p class="muted">Create projects, keep delivery details together and update project status.</p></div><button class="primary-button" id="addProjectButton" type="button">＋ New project</button></div><div class="table-toolbar"><div><h2>Project portfolio</h2><p class="panel-subtitle">Projects saved in this workspace.</p></div><span class="muted" id="projectCount">0</span></div><div id="projectRows" class="project-grid"></div><p class="empty-state" id="projectEmpty">No projects yet. Create your first project.</p></section>
+  <section class="view" id="view-tasks" aria-labelledby="tasksTitle"><div class="page-heading"><div><p class="eyebrow" data-i18n="execution">EXECUTION</p><h1 id="tasksTitle" data-i18n="tasks">Tasks</h1><p class="muted" data-i18n="tasksSubtitle">A simple list to keep the next action visible.</p></div><button class="primary-button" id="addTaskButton" data-i18n="addTask">＋ Add task</button></div><article class="panel table-panel"><div class="table-toolbar"><div><h2 data-i18n="yourTasks">Your tasks</h2><p class="panel-subtitle">Priorities, one clear next step at a time.</p></div><span class="muted" id="taskCount"></span></div><div id="taskRows" class="task-list"></div><p class="empty-state hidden" id="taskEmpty" data-i18n="noTasks">No tasks yet. Add a task to get started.</p></article></section>
+  <section class="view" id="view-finance" aria-labelledby="financeTitle"><div class="page-heading"><div><p class="eyebrow">BUSINESS OPERATIONS</p><h1 id="financeTitle">Finance</h1><p class="muted">Invoices and expenses in one financial workspace.</p></div></div><div class="resource-section"><div class="resource-heading"><div><h2>Invoices</h2><p id="invoicesCount" class="muted"></p></div><button class="primary-button" data-resource-add="invoices">＋ New invoice</button></div><div id="invoicesRows" class="resource-list"></div><p id="invoicesEmpty" class="empty-state hidden">No invoices yet.</p></div><div class="resource-section"><div class="resource-heading"><div><h2>Expenses</h2><p id="expensesCount" class="muted"></p></div><button class="primary-button" data-resource-add="expenses">＋ Add expense</button></div><div id="expensesRows" class="resource-list"></div><p id="expensesEmpty" class="empty-state hidden">No expenses yet.</p></div></section>
+  <section class="view" id="view-inventory" aria-labelledby="inventoryTitle"><div class="page-heading"><div><p class="eyebrow">BUSINESS OPERATIONS</p><h1 id="inventoryTitle">Inventory</h1><p class="muted">Manage products, pricing and on-hand stock.</p></div></div><div class="resource-heading"><div><h2>Product catalogue</h2><p id="productsCount" class="muted"></p></div><button class="primary-button" data-resource-add="products">＋ Add product</button></div><div id="productsRows" class="resource-list"></div><p id="productsEmpty" class="empty-state hidden">No products yet.</p></section>
+  <section class="view" id="view-people" aria-labelledby="peopleTitle"><div class="page-heading"><div><p class="eyebrow">BUSINESS OPERATIONS</p><h1 id="peopleTitle">Team</h1><p class="muted">Maintain employee records and employment status.</p></div></div><div class="resource-heading"><div><h2>Team directory</h2><p id="employeesCount" class="muted"></p></div><button class="primary-button" data-resource-add="employees">＋ Add team member</button></div><div id="employeesRows" class="resource-list"></div><p id="employeesEmpty" class="empty-state hidden">No team members yet.</p></section>
+  <section class="view" id="view-support" aria-labelledby="supportTitle"><div class="page-heading"><div><p class="eyebrow">BUSINESS OPERATIONS</p><h1 id="supportTitle">Support</h1><p class="muted">Track customer support requests and resolution status.</p></div></div><div class="resource-heading"><div><h2>Support tickets</h2><p id="ticketsCount" class="muted"></p></div><button class="primary-button" data-resource-add="tickets">＋ New ticket</button></div><div id="ticketsRows" class="resource-list"></div><p id="ticketsEmpty" class="empty-state hidden">No tickets yet.</p></section>
+  <section class="view" id="view-marketing" aria-labelledby="marketingTitle"><div class="page-heading"><div><p class="eyebrow">BUSINESS OPERATIONS</p><h1 id="marketingTitle">Marketing</h1><p class="muted">Plan campaigns, channels, budgets and delivery status.</p></div></div><div class="resource-heading"><div><h2>Campaigns</h2><p id="campaignsCount" class="muted"></p></div><button class="primary-button" data-resource-add="campaigns">＋ New campaign</button></div><div id="campaignsRows" class="resource-list"></div><p id="campaignsEmpty" class="empty-state hidden">No campaigns yet.</p></section>
+  <section class="view" id="view-analytics" aria-labelledby="analyticsTitle"><div class="page-heading"><div><p class="eyebrow">BUSINESS OPERATIONS</p><h1 id="analyticsTitle">Reports</h1><p class="muted">Live operational summary from your connected workspace.</p></div></div><div id="reportMetrics" class="metric-grid report-grid"></div><p class="muted report-note">Reports use organization-scoped API totals. No sample values are presented as real business results.</p></section>
+  <section class="view" id="view-modules" aria-labelledby="modulesTitle"><div class="page-heading"><div><p class="eyebrow" data-i18n="platform">PLATFORM</p><h1 id="modulesTitle" data-i18n="modules">Modules</h1><p class="muted" data-i18n="modulesSubtitle">Explore connected workspace areas and product capabilities.</p></div></div><div class="module-grid" id="moduleGrid"></div></section>
+  <section class="view" id="view-experience" aria-labelledby="experienceTitle">
+    <div class="page-heading"><div><p class="eyebrow">BUSINESSOS EXPERIENCE CENTER</p><h1 id="experienceTitle" data-i18n="experienceTitle">Explore what your business can become.</h1><p class="muted" data-i18n="experienceSubtitle">Discover, compare and preview business experiences before you build.</p></div><span class="live-indicator"><i></i> Interactive lab</span></div>
+    <div class="experience-intro"><div><span class="experience-kicker">DISCOVER · EXPERIENCE · DESIGN · IMPACT</span><h2>One place to explore the entire BusinessOS ecosystem.</h2><p>Choose an industry, audience, device and visual direction. The live preview responds instantly—no sign-in required.</p></div><div class="experience-stats"><strong>20</strong><span>product domains</span><strong>10</strong><span>experience labs</span></div></div>
+    <div class="experience-layout">
+      <aside class="experience-controls">
+        <label>Industry<select id="expIndustry"><option>Professional services</option><option>Retail & commerce</option><option>Food & hospitality</option><option>Healthcare</option><option>Education</option><option>Manufacturing</option><option>Real estate</option><option>Agency & creative</option></select></label>
+        <label>Experience<select id="expAudience"><option>Owner dashboard</option><option>Admin workspace</option><option>Staff workspace</option><option>Customer portal</option><option>Public website</option><option>Industry dashboard</option></select></label>
+        <label>Device<select id="expDevice"><option value="desktop">Desktop</option><option value="tablet">Tablet</option><option value="mobile">Mobile</option></select></label>
+        <label>Design direction<select id="expStyle"><option value="editorial">Editorial / Premium</option><option value="minimal">Minimal / Calm</option><option value="bold">Bold / Expressive</option></select></label>
+        <label>Language<select id="expLanguage"><option>English</option><option>हिन्दी</option></select></label>
+        <div class="experience-color"><span>Color system</span><button type="button" data-exp-color="forest" class="swatch selected" aria-label="Forest"></button><button type="button" data-exp-color="ocean" class="swatch ocean" aria-label="Ocean"></button><button type="button" data-exp-color="plum" class="swatch plum" aria-label="Plum"></button></div>
+        <button class="primary-button" id="expReset" type="button">Reset experience ↺</button>
+      </aside>
+      <div class="experience-preview-wrap"><div class="preview-toolbar"><span><i></i> LIVE PREVIEW</span><span id="expPreviewLabel">Owner dashboard · Desktop</span></div>
+        <div class="experience-preview" id="experiencePreview" data-device="desktop" data-style="editorial" data-color="forest">
+          <div class="preview-top"><b><span class="preview-mark">b.</span> BusinessOS</b><span>Workspace　⌄</span><span class="preview-user">GS</span></div>
+          <div class="preview-body"><div class="preview-welcome"><small>MONDAY, YOUR BUSINESS AT A GLANCE</small><h3 id="previewHeading">Good morning, Gangaram.</h3><p>Your business, in one clear view.</p></div>
+            <div class="preview-kpis"><div><small>REVENUE</small><b>—</b><em>Illustrative</em></div><div><small>ACTIVE CLIENTS</small><b>—</b><em>Illustrative</em></div><div><small>PROJECTS</small><b>24</b><em>Illustrative</em></div></div>
+            <div class="preview-panels"><div class="preview-chart"><b>Business performance</b><div class="preview-bars"><i style="height:38%"></i><i style="height:58%"></i><i style="height:49%"></i><i style="height:76%"></i><i style="height:64%"></i><i style="height:90%"></i><i style="height:72%"></i></div></div><div class="preview-tasks"><b>Priority focus</b><p>● Follow up with new leads</p><p>● Review project milestones</p><p>● Approve team timesheets</p></div></div>
+          </div>
+        </div>
+        <p class="preview-disclaimer">Illustrative preview with sample values—not connected to live business data.</p>
+      </div>
+    </div>
+    <div class="experience-labs"><div class="section-heading"><div><p class="eyebrow">THE EXPERIENCE TOOLKIT</p><h2>Explore every dimension</h2></div><p>Ten connected labs to shape a complete business experience.</p></div><div class="lab-grid" id="experienceLabs"></div></div>
+    <div class="ecosystem-section"><div class="section-heading"><div><p class="eyebrow">THE FULL ECOSYSTEM</p><h2>20 connected product domains</h2></div><p>Explore the complete product map. Availability labels distinguish shipped foundations from planned capabilities.</p></div><div class="ecosystem-grid" id="ecosystemGrid"></div></div>
+  </section>
+</main>
+<footer class="footer"><a href="./">BusinessOS</a><span data-i18n="footerNote">Built for clarity. Prototype build.</span><span>© 2026 BusinessOS</span></footer>
+<dialog id="customerDialog" class="modal"><form id="customerForm" method="dialog"><div class="modal-heading"><h2 data-i18n="newCustomer">New customer</h2><button class="icon-button" type="button" data-close="customerDialog" aria-label="Close">×</button></div><label><span data-i18n="name">Name</span><input name="name" required maxlength="80" autocomplete="name"></label><label><span data-i18n="company">Company</span><input name="company" maxlength="100" autocomplete="organization"></label><label><span data-i18n="email">Email</span><input name="email" type="email" maxlength="120" autocomplete="email"></label><div class="modal-actions"><button class="secondary-button" type="button" data-close="customerDialog" data-i18n="cancel">Cancel</button><button class="primary-button" type="submit" data-i18n="saveCustomer">Save customer</button></div></form></dialog>
+<dialog id="taskDialog" class="modal"><form id="taskForm" method="dialog"><div class="modal-heading"><h2 data-i18n="newTask">New task</h2><button class="icon-button" type="button" data-close="taskDialog" aria-label="Close">×</button></div><label><span data-i18n="taskTitle">Task title</span><input name="title" required maxlength="120"></label><label><span data-i18n="dueDate">Due date</span><input name="due" type="date"></label><div class="modal-actions"><button class="secondary-button" type="button" data-close="taskDialog" data-i18n="cancel">Cancel</button><button class="primary-button" type="submit" data-i18n="saveTask">Save task</button></div></form></dialog>
+<dialog id="projectDialog" class="modal"><form id="projectForm" method="dialog"><div class="modal-heading"><h2>New project</h2><button class="icon-button" type="button" data-close="projectDialog" aria-label="Close">×</button></div><label><span>Project name</span><input name="name" required maxlength="160"></label><label><span>Description</span><textarea name="description" rows="3" maxlength="10000"></textarea></label><label><span>Start date</span><input name="startDate" type="date"></label><label><span>Due date</span><input name="dueDate" type="date"></label><div class="modal-actions"><button class="secondary-button" type="button" data-close="projectDialog">Cancel</button><button class="primary-button" type="submit">Create project</button></div></form></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body></html>
