@@ -4,10 +4,10 @@ A premium, bilingual (Hindi + English) business platform with a responsive produ
 
 ## Live frontend
 
-- Product landing page: https://gkbusiness.github.io/Me94/
-- Experience Center: https://gkbusiness.github.io/Me94/experience-center.html\n- Interactive Experience Lab: https://gkbusiness.github.io/Me94/experience-lab.html
-- Customer website requests and order tracking: https://gkbusiness.github.io/Me94/website-orders.html
-- Workspace demo: https://gkbusiness.github.io/Me94/app.html
+- Product landing page: https://gkbusiness.github.io/BusinessOS/
+- Experience Center: https://gkbusiness.github.io/BusinessOS/experience-center.html\n- Interactive Experience Lab: https://gkbusiness.github.io/BusinessOS/experience-lab.html
+- Customer website requests and order tracking: https://gkbusiness.github.io/BusinessOS/website-orders.html
+- Workspace demo: https://gkbusiness.github.io/BusinessOS/app.html
 
 GitHub Pages serves static files only. It does not host the API or database.
 
@@ -141,7 +141,7 @@ A server-side Razorpay adapter is included. It creates provider orders only from
 - Responsive demo editor with feature guides, local customization and sample interactions.
 - New Interactive Experience Lab with 26 browser-side planning tools: business discovery, moodboards, homepage structure, sitemap, typography, gallery, cart/booking samples, language/theme/motion/accessibility previews, SEO, lead/chat samples, comparison, feedback, indicative timeline, domain ideas, hosting, maintenance, proposal and saved favorites.
 - Customer Decision Journey adds guided progress, goal-based scope suggestions, transparent user-entered cost inputs, local plan saving and text export.\n- Local simulations are not production integrations. AI recommendations are rule-based, domain availability is not checked, performance is not measured, and WhatsApp/chat/payment/booking/lead workflows are not live unless separately connected and verified.
-- Experience Center entry: https://gkbusiness.github.io/Me94/experience-center.html
+- Experience Center entry: https://gkbusiness.github.io/BusinessOS/experience-center.html
 
 
 ### Experience Center enterprise redesign
@@ -149,7 +149,7 @@ The Experience Center now has a BusinessOS-branded enterprise showroom layer wit
 
 
 ### Dedicated Experience Lab
-The 26 concept tools now have a separate responsive workspace with searchable and category-filtered tool discovery. Each tool includes an individual guide for purpose, inputs, expected output and limitations, while retaining the existing local interactive preview. Open https://gkbusiness.github.io/Me94/experience-lab.html.
+The 26 concept tools now have a separate responsive workspace with searchable and category-filtered tool discovery. Each tool includes an individual guide for purpose, inputs, expected output and limitations, while retaining the existing local interactive preview. Open https://gkbusiness.github.io/BusinessOS/experience-lab.html.
 
 ## Separate role portals
 
@@ -168,7 +168,7 @@ The 26 concept tools now have a separate responsive workspace with searchable an
 
 When the public frontend is GitHub Pages and the API is hosted separately, set these server-only API variables so copied invitation links open the correct page and know which API to contact:
 
-- `PUBLIC_APP_URL=https://gkbusiness.github.io/Me94`
+- `PUBLIC_APP_URL=https://gkbusiness.github.io/BusinessOS`
 - `PUBLIC_API_URL=https://YOUR-API-HOST` (the real HTTPS API origin; no trailing slash)
 
 The invitation URL contains a short-lived, single-use activation token and the public API origin. Do not put database credentials or session secrets in that URL. For cross-site cookie sessions, configure `APP_ORIGIN=https://gkbusiness.github.io`, `COOKIE_SAME_SITE=none`, HTTPS and secure cookies. Browser third-party-cookie restrictions can still affect cross-site sessions; a same-site custom domain/reverse proxy is preferable for production.
