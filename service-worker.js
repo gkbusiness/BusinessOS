@@ -1,6 +1,6 @@
 "use strict";
 // Previous cache generation retained in history: businessos-shell-v79
-const CACHE_NAME = "businessos-shell-v95";
+const CACHE_NAME = "businessos-shell-v97";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -75,6 +75,27 @@ const APP_SHELL = [
   "./assets/ui-polish.css?v=ui-refresh-1",
   "./assets/design-system-refinement.css?v=2",
   "./assets/design-motion.js?v=2",
+  "./assets/landing.css?v=experience-cta-text-bold-2",
+  "./assets/landing.js?v=ui-refresh-1",
+  "./assets/ui-polish.css?v=ui-refresh-1",
+  "./assets/design-system-refinement.css?v=1",
+  "./assets/design-system-refinement.css?v=2",
+  "./assets/design-motion.js?v=1",
+  "./assets/experience-center.css?v=ec-uipx-tab-6",
+  "./assets/experience-center.js?v=ec-uipx-tab-6",
+  "./assets/experience-live-studio.css?v=live-restored-1",
+  "./assets/experience-live-studio.js?v=live-restored-1",
+  "./assets/special-features.js?v=sf-3",
+  "./assets/experience-lab.js?v=20261223-tools-fix",
+  "./assets/experience-enterprise.js?v=mobile-category-repair-6",
+  "./assets/uiux-pro-max-data.js?v=uiux-editor-80-4",
+  "./assets/uiux-pro-max-industry-data.js?v=uiux-editor-80-4",
+  "./assets/experience-conversion.js?v=conv-1",
+  "./assets/website-orders.css?v=orders-25",
+  "./assets/website-orders.js?v=orders-11",
+  "./assets/website-order-enhancements.js?v=order-3",
+  "./assets/website-pricing.css?v=pricing-6",
+  "./assets/website-pricing.js?v=owner-pricing-2",
 ];
 
 self.addEventListener("install", event => {

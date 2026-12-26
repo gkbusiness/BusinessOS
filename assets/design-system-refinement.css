@@ -154,3 +154,80 @@ body{overflow-x:clip}
   -webkit-backdrop-filter:none;backdrop-filter:none;background:#fff;
  }
 }
+
+
+/* UI UX PRO MAX — BUSINESSOS GLOBAL THEME
+   Product fit: B2B SaaS + business services.
+   Direction: Minimalism & Swiss Style, restrained Bento layout.
+   Palette: trust navy / accessible blue / neutral slate. */
+:root{
+  --bos-ink:#0f172a;--bos-ink-soft:#1e293b;--bos-muted:#64748b;--bos-subtle:#94a3b8;
+  --bos-line:#e2e8f0;--bos-line-strong:#cbd5e1;--bos-canvas:#f8fafc;--bos-surface:#ffffff;--bos-surface-soft:#f1f5f9;
+  --bos-brand:#0f172a;--bos-brand-dark:#1e293b;--bos-brand-deep:#0f172a;--bos-brand-soft:#eff6ff;--bos-accent:#0369a1;
+  --bos-success:#0f766e;--bos-warning:#a16207;--bos-danger:#b91c1c;
+  --bos-radius-sm:8px;--bos-radius-md:12px;--bos-radius-lg:16px;--bos-radius-xl:22px;
+  --bos-shadow-sm:0 1px 2px rgba(15,23,42,.035),0 5px 16px rgba(15,23,42,.035);
+  --bos-shadow-md:0 8px 24px rgba(15,23,42,.06);--bos-shadow-lg:0 18px 48px rgba(15,23,42,.10);
+  --bos-ease:cubic-bezier(.2,.7,.2,1);
+  --ux-color-primary:#0f172a;--ux-color-primary-hover:#1e293b;--ux-color-accent:#0369a1;--ux-color-accent-hover:#075985;
+  --ux-color-positive:#0f766e;--ux-color-canvas:#f8fafc;--ux-color-surface:#fff;--ux-color-surface-muted:#f1f5f9;
+  --ux-color-text:#0f172a;--ux-color-muted:#64748b;--ux-color-border:#e2e8f0;--ux-color-border-strong:#cbd5e1;
+  --ux-color-danger:#b91c1c;--ux-color-focus:#0369a1;
+}
+body{color:var(--bos-ink);background:var(--bos-canvas);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+:where(h1,h2,h3,h4,h5,h6,.brand,.brand-mark,.brand-symbol,.button,.primary-button,.secondary-button,.nav-link){font-family:"Space Grotesk","DM Sans",sans-serif}
+::selection{background:#dbeafe;color:#0f172a}
+:where(.site-header,.ec-header,.wo-header,.topbar,.portal-top,.suite-nav,.top){
+  background:rgba(255,255,255,.96)!important;border-color:var(--bos-line)!important;
+  box-shadow:0 4px 18px rgba(15,23,42,.045)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);
+}
+:where(.brand-symbol,.brand-mark,.ec-mark,.wo-mark){background:#0f172a!important;color:#fff!important}
+:where(.desktop-nav a,.ec-nav a,.wo-header nav a,.suite-nav-links a,.nav a,.header-login,.back-link){color:#475569}
+:where(.desktop-nav a,.ec-nav a,.wo-header nav a,.suite-nav-links a,.nav a):hover{color:#0369a1!important}
+:where(.button-dark,.primary-button,.primary,.cta-button,.action-button,.submit-button,.wo-button-dark,.suite-button:not(.secondary),.sf-primary,.nav-cta){
+  color:#fff!important;background:#0f172a!important;border-color:#0f172a!important;
+  border-radius:10px!important;box-shadow:0 4px 12px rgba(15,23,42,.12)!important;
+}
+:where(.button-dark,.primary-button,.primary,.cta-button,.action-button,.submit-button,.wo-button-dark,.suite-button:not(.secondary),.sf-primary,.nav-cta):hover{
+  background:#1e293b!important;border-color:#1e293b!important;box-shadow:0 7px 18px rgba(15,23,42,.16)!important;
+}
+:where(.button-quiet,.secondary-button,.secondary,.header-login,.ec-back,.ec-outline,.wo-button:not(.wo-button-dark),.suite-button.secondary){
+  border-color:#cbd5e1!important;border-radius:10px!important;color:#334155!important;
+}
+:where(input,select,textarea,.ec-search input,.wo-field input,.wo-field select,.wo-field textarea){
+  border-color:#cbd5e1;color:#0f172a;border-radius:9px;
+}
+:where(input,select,textarea):focus{border-color:#0369a1!important;box-shadow:0 0 0 3px rgba(3,105,161,.13)!important;outline:0}
+:where(.metric-card,.panel,.feature-card,.solution-card,.platform-card,.ec-card,.tool-card,.demo-card,.showcase-card,.workspace-card,.portal-card,.pillar-card,.support-hub-card,.wo-panel,.wo-side-card,.suite-feature,.suite-outcome){
+  background:#fff;border-color:#e2e8f0!important;border-radius:16px!important;box-shadow:var(--bos-shadow-sm);
+}
+:where(.metric-card,.panel,.feature-card,.solution-card,.platform-card,.ec-card,.tool-card,.demo-card,.showcase-card,.workspace-card,.portal-card,.pillar-card,.support-hub-card,.wo-panel,.wo-side-card,.suite-feature,.suite-outcome):hover{
+  border-color:#cbd5e1!important;box-shadow:var(--bos-shadow-md);
+}
+:where(.hero h1,.ec-hero h1,.wo-hero h1,.suite-hero h1,.auth-intro h1){font-family:"Space Grotesk","DM Sans",sans-serif;letter-spacing:-.055em;text-wrap:balance}
+:where(.hero h1 em,.ec-hero h1 em,.wo-hero h1 em,.suite-hero h1 em){color:#0369a1}
+:where(.hero-lede,.ec-hero p,.wo-hero p,.suite-hero p){color:#64748b;line-height:1.75}
+body:has(.site-header){--ink:#0f172a;--muted:#64748b;--paper:#f8fafc;--line:#e2e8f0;--green:#0f172a;--deep:#0f172a}
+body:has(.ec-header){--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--paper:#f8fafc;--soft:#eff6ff;--green:#2563eb;--dark:#0f172a;--shadow:0 12px 34px rgba(15,23,42,.07)}
+body:has(.wo-header){--wo-ink:#0f172a;--wo-muted:#64748b;--wo-line:#e2e8f0;--wo-green:#0f172a;--wo-green-2:#0369a1;--wo-paper:#f8fafc;--wo-soft:#eff6ff;--wo-gold:#0369a1}
+body:has(.topbar){--canvas:#f8fafc;--surface:#fff;--surface-2:#f1f5f9;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--line-strong:#cbd5e1;--brand:#0f172a;--brand-hover:#1e293b;--brand-soft:#eff6ff;--blue:#2563eb;--blue-dark:#1d4ed8;--green:#0f766e}
+body:has(.top){--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--paper:#f8fafc;--green:#0f172a;--dark:#0f172a;--soft:#eff6ff;--lime:#dbeafe;--amber:#a16207}
+.top{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #e2e8f0!important}
+:where(.eyebrow,.section-kicker,.wo-eyebrow,.ec-eyebrow){color:#64748b}
+:where(.page-heading h1,.dashboard-heading h1,.intro h1,.hero h1){color:#0f172a}
+:where(.status-tag,.customer-status,.health-pill){border-radius:999px}
+:where(button,a,[role=button]){-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:where(button,input,select,textarea){font-family:"DM Sans",system-ui,sans-serif}
+:where(a,button,input,select,textarea,[role=button],[tabindex]):focus-visible{outline:3px solid rgba(3,105,161,.45)!important;outline-offset:3px!important;box-shadow:0 0 0 4px rgba(3,105,161,.12)!important}
+@media(max-width:760px){
+  :where(button,.button,.primary-button,.secondary-button,.ec-cta,.wo-button,.suite-button,.header-login){min-height:44px}
+  :where(input,select,textarea){font-size:16px}
+  :where(.site-header,.ec-header,.wo-header,.topbar,.portal-top,.suite-nav){min-height:64px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+@media(prefers-reduced-transparency:reduce){
+  :where(.site-header,.ec-header,.wo-header,.topbar,.portal-top,.suite-nav,.top){background:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+}

@@ -1,53 +1,52 @@
 # BusinessOS — UI UX Pro Max Design System
 
-Status: Applied to the Me94 baseline in the BusinessOS destination branch.
-Product: BusinessOS, an integrated business operating system and digital business platform.
+Status: Global theme migration implemented on branch `feat/uipromax-global-redesign-2026-12-26`; visual QA and regression verification pending.
+Product: BusinessOS, an integrated B2B business operating system and digital business platform.
 Audience: Small-business owners, growing teams, customers, sales and operations staff.
-Surface: Public website, Experience Center, project/order journeys, authentication and workspace.
+Surfaces: Public landing, platform pages, Experience Center, project/order journeys, authentication, owner/admin/customer portals and workspace.
 
 ## Research basis
-Applied the UI UX Pro Max skill's searchable product, style, palette, typography and UX guidance. Product fit is a hybrid of SaaS (General) and B2B Service. The selected visual direction is Minimalism & Swiss Style, with restrained Bento grouping where it improves scanning. The landing pattern is Hero + Features + CTA, supported by a product preview and clear trust/availability messaging.
+Applied the open-source UI UX Pro Max design intelligence for the hybrid product category **SaaS (General) + B2B Service**. The selected direction is **Minimalism & Swiss Style**, with restrained Bento grouping for complex capability discovery and data-dense workspace screens. This is a new coherent theme for BusinessOS, not a pixel-for-pixel copy of another company's product.
 
-The skill prioritizes accessibility, touch/interaction, performance, style selection, responsive layout, typography/color, animation, forms, navigation, then charts. This implementation keeps existing HTML/JS workflows and applies a progressive CSS layer rather than replacing functional page markup.
-
-## Design decisions
-- Brand character: calm, precise, capable, dependable; premium without decorative overload.
-- Primary: deep navy #0F172A; hover #1E293B.
-- Action accent: blue #2563EB; hover #1D4ED8.
-- Positive state: teal #0F766E.
-- Canvas: #F8FAFC; surfaces #FFFFFF; muted surface #F1F5F9.
-- Text: #0F172A; secondary text #64748B.
-- Borders: #E2E8F0; stronger border #CBD5E1.
-- Typography: Space Grotesk for display/headings; DM Sans for body and controls.
-- Shape: 10px control radius, 14px component radius, 20px cards, 26px large surfaces.
-- Elevation: light border and restrained shadows; stronger elevation only on hover/focus.
-- Motion: 160–220ms feedback, contextual easing, no layout-shifting animation; reduced-motion respected.
-- Navigation: horizontal top navigation on desktop; compact menu patterns on mobile; no persistent sidebar.
+## Design system
+- Primary: `#0F172A` (trust navy); hover: `#1E293B`.
+- CTA/accent: `#0369A1`; hover: `#075985`.
+- Positive: `#0F766E`; destructive: `#B91C1C`; warning: `#A16207`.
+- Canvas: `#F8FAFC`; surfaces: `#FFFFFF`; muted surface: `#F1F5F9`.
+- Text: `#0F172A`; secondary: `#64748B`; border: `#E2E8F0`; strong border: `#CBD5E1`.
+- Typography: Space Grotesk for headings/display; DM Sans for body, forms and controls.
+- Shape: 8px compact controls, 12px controls, 16px cards, 22px large surfaces.
+- Elevation: restrained slate shadows; use borders and spacing before shadows.
+- Motion: 160–220ms feedback, contextual easing, no layout-shifting animation; honor reduced-motion and reduced-transparency.
+- Navigation: horizontal top navigation on desktop; compact, operable mobile navigation; no permanent sidebar.
 - Responsive targets: 375/390px phone, 768px tablet, 1024px laptop, 1440px desktop.
 
-## Component rules
-1. Keep all existing routes, forms, IDs, data attributes and JavaScript hooks intact.
-2. Primary CTA uses navy fill; secondary actions remain outlined or quiet.
-3. Inputs keep visible labels, clear focus, readable errors and at least 16px mobile text.
-4. Interactive controls target at least 44×44px where practical.
-5. Cards use consistent border, radius and spacing; avoid decorative overload.
-6. Do not use emoji as structural icons; prefer SVG/vector icons for new controls.
-7. Keep text wrapping natural; no fixed-width text that clips at narrow viewports.
-8. Maintain visible keyboard focus, skip links, semantic landmarks and accessible names.
-9. Motion must communicate state or hierarchy and honor prefers-reduced-motion.
-10. Preserve truthful feature-status labels and clearly label demo/sample data.
+## UX and implementation rules
+1. Preserve every existing route, form, ID, data attribute, JavaScript hook, API contract and business workflow.
+2. Reuse semantic tokens; do not add a parallel theme system or scatter new hard-coded colors.
+3. Use one clear primary action per section; secondary actions remain outlined or quiet.
+4. Inputs retain visible labels, clear validation, visible focus and 16px minimum mobile text.
+5. Touch targets should be at least 44×44px where practical.
+6. No emoji as structural icons; use existing icons or SVG/vector assets.
+7. Text, chips, badges and long identifiers must wrap without clipping at narrow widths or zoom.
+8. Maintain keyboard focus, skip links, semantic landmarks and accessible names.
+9. Motion communicates state/hierarchy and respects `prefers-reduced-motion`.
+10. Keep demo/sample data explicitly labelled; never add fabricated reviews, customer logos, metrics or capability claims.
+11. Preserve industry-specific styling inside embedded website demos; the global BusinessOS shell must not flatten customer demo themes.
 
-## Implementation
-- assets/uiux-pro-max.css: shared design tokens and progressive component overrides.
-- design-system/businessos/tokens.css: reusable CSS custom properties.
-- design-system/businessos/pages/landing.md: public landing-page composition.
-- assets/design-system-refinement.css and public-pages.css load the shared layer for existing page families.
+## Implementation map
+- `assets/uiux-pro-max.css`: core UI UX Pro Max tokens and shared primitives.
+- `assets/ui-polish.css`: global theme tokens and overrides for public pages and portals.
+- `assets/design-system-refinement.css`: final shared overrides for pages with the refinement layer.
+- `design-system/businessos/tokens.css`: canonical semantic token reference.
+- `design-system/businessos/pages/landing.md`: landing composition and content constraints.
 
 ## Validation checklist
-- [ ] 375px phone: no horizontal overflow; menus and CTAs remain operable.
-- [ ] 768px tablet: content grids collapse cleanly and preserve reading order.
+- [ ] 375px phone: no horizontal overflow; menus, forms and CTAs remain operable.
+- [ ] 768px tablet: grids collapse in reading order.
 - [ ] 1024px and 1440px: max-width and spacing remain balanced.
-- [ ] Keyboard: skip link, visible focus, logical tab order.
-- [ ] Motion: reduced-motion removes nonessential animation.
-- [ ] Forms: labels and errors remain visible; controls remain usable on touch.
-- [ ] Existing interactions and routes: compare against baseline tests and feature register.
+- [ ] Keyboard: visible focus, logical tab order and working skip links.
+- [ ] Motion/transparency: reduced-motion and reduced-transparency preferences respected.
+- [ ] Forms: labels, errors and entered values remain visible.
+- [ ] Existing routes, language switching, forms, API hooks and workspace interactions pass regression tests.
+- [ ] Visual screenshot review completed across public, workspace, Experience Center and portal page families.
