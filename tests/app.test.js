@@ -244,7 +244,7 @@ test("Experience Center removes exactly 1800 category-specific overlapping combi
  assert.doesNotMatch(script,/28 visual systems|Explore 516 combinations/);
 });
 
-test("Experience Center includes additive preview workbench tools",()=>{const page=read("experience-center.html"),script=read("assets/experience-preview-plus.js"),css=read("assets/experience-preview-plus.css"),sw=read("service-worker.js");for(const token of ["Quality checklist","Compare designs","Page map","Test interactions","Design DNA","Presentation mode"])assert.ok(script.includes(token));assert.match(script,/Before \/ after design direction/);assert.match(script,/RULE-BASED DESIGN RECOMMENDATION/);for(const token of ["data-apply-look","data-jump-page","data-run-check","ecpx-presentation"])assert.ok(script.includes(token)||css.includes(token));assert.match(script,/local concept checklist only/);assert.match(script,/No external service was contacted/);assert.ok(page.includes("experience-preview-plus.js?v=epx-6"));assert.ok(page.includes("experience-preview-plus.css?v=epx-6"));assert.match(sw,/businessos-shell-v95/)});
+test("Experience Center includes additive preview workbench tools",()=>{const page=read("experience-center.html"),script=read("assets/experience-preview-plus.js"),css=read("assets/experience-preview-plus.css"),sw=read("service-worker.js");for(const token of ["Quality checklist","Compare designs","Page map","Test interactions","Design DNA","Presentation mode"])assert.ok(script.includes(token));assert.match(script,/Before \/ after design direction/);assert.match(script,/RULE-BASED DESIGN RECOMMENDATION/);for(const token of ["data-apply-look","data-jump-page","data-run-check","ecpx-presentation"])assert.ok(script.includes(token)||css.includes(token));assert.match(script,/local concept checklist only/);assert.match(script,/No external service was contacted/);assert.ok(page.includes("experience-preview-plus.js?v=epx-6"));assert.ok(page.includes("experience-preview-plus.css?v=epx-6"));assert.match(sw,/businessos-shell-v96/)});
 
 test("Website Experience Playground keeps local-only and testing limitations explicit",()=>{const script=read("assets/experience-playground.js"),doc=read("docs/EXPERIENCE-PLAYGROUND.md");for(const phrase of ["not a Lighthouse score","They do not represent a real cross-browser test matrix.","not shared client approvals","not a deployed XML sitemap","not a production build"])assert.ok(script.includes(phrase),"Missing honest boundary: "+phrase);assert.match(doc,/no remote browser farm/);assert.match(doc,/does not publish client websites/);});
 
@@ -321,8 +321,8 @@ test("Website Project Studio retains the current guided request form", () => {
   assert.ok(page.includes('id="orderForm"'));
   assert.ok(page.includes('id="nextStep"'));
   assert.ok(page.includes('id="prevStep"'));
-  assert.ok(page.includes('id="sendWhatsApp"'));
-  assert.ok(page.includes('id="sendEmail"'));
+  assert.ok(script.includes("Continue to WhatsApp"));
+  assert.ok(script.includes("Continue to Email"));
   assert.ok(script.includes("function setStep"));
   assert.ok(script.includes("function renderOrdersFromApi") || script.includes("renderOrdersFromApi"));
   assert.ok(css.includes("prefers-reduced-motion"));
